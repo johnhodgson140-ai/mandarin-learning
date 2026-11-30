@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "level": 2,
   "plan": {
-    "focus_en": "也许 (maybe) for guesses, and 永远 (forever, always) for strong feelings.",
+    "focus_en": "Comparisons with 比…更… (even more … than): 网上比商店更好.",
     "items": [
       {
         "kind": "cards",
@@ -14,416 +14,424 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 妈妈的生日",
-        "ref": "2026-11-29-s2"
+        "title_en": "Read and read aloud: 换衣服",
+        "ref": "2026-11-30-s1"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: signing up for a school event",
-        "ref": "2026-11-29-m1"
+        "title_en": "Guided mission: a birthday party invite",
+        "ref": "2026-11-30-m2"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-11-29-s1",
+      "id": "2026-11-30-s1",
       "level": 2,
-      "topic": "football",
-      "title_zh": "我们组的方法",
-      "title_en": "Our group's plan",
+      "topic": "archive fashion",
+      "title_zh": "换衣服",
+      "title_en": "The swap",
       "paragraphs": [
         [
-          "下午",
+          "最近",
           "，",
-          "老师",
-          "让",
-          "我们",
-          "分",
-          "组",
-          "打球",
-          "。"
-        ],
-        [
           "我",
-          "和",
-          "五",
-          "个",
-          "同学",
-          "一",
-          "组",
-          "。",
-          "别的",
-          "同学",
-          "都",
-          "很",
-          "高",
-          "，",
-          "跑",
-          "得",
-          "也",
-          "很",
-          "快",
+          "在",
+          "网上",
+          "卖",
+          "老",
+          "衣服",
           "。"
         ],
         [
-          "我们",
-          "想",
-          "了",
+          "有",
+          "一",
+          "天",
+          "，",
           "一",
           "个",
-          "方法",
-          "：",
-          "大家",
-          "不",
-          "要",
-          "自己",
-          "跑",
-          "，",
-          "要",
-          "一起",
-          "打",
-          "。"
-        ],
-        [
-          "最后",
-          "，",
-          "我们",
-          "进",
-          "了",
-          "三",
-          "个",
-          "球",
-          "，",
-          "是",
-          "第一",
-          "！"
-        ],
-        [
-          "老师",
-          "说",
-          "：",
-          "“",
-          "你们",
-          "打",
-          "得",
-          "很",
-          "好",
-          "！",
-          "”",
-          "大家",
-          "都",
-          "很",
-          "高兴",
-          "。",
-          "明天",
-          "我们",
-          "还",
-          "要",
-          "一起",
-          "打",
-          "。"
-        ]
-      ],
-      "translations": [
-        "In the afternoon the teacher split us into groups to play football.",
-        "I was in a group with five classmates. The others were all tall and fast.",
-        "We came up with a plan: nobody runs off alone — we play as a team.",
-        "In the end we scored three goals and came first!",
-        "The teacher said: “You played really well!” Everyone was thrilled. We're playing together again tomorrow."
-      ],
-      "names": [],
-      "new_words": [
-        "组",
-        "方法"
-      ],
-      "glossary": [
-        {
-          "word": "组",
-          "english": "group"
-        },
-        {
-          "word": "方法",
-          "english": "method; plan"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-s2",
-      "level": 2,
-      "topic": "daily life",
-      "title_zh": "妈妈的生日",
-      "title_en": "Mum's birthday",
-      "paragraphs": [
-        [
-          "今天",
-          "是",
-          "妈妈",
+          "来自",
+          "中国",
           "的",
-          "生日",
-          "。",
+          "网友",
+          "问",
           "我",
-          "想",
-          "给",
-          "她",
-          "做",
-          "一",
-          "份",
-          "早饭",
-          "。"
-        ],
-        [
-          "早上",
-          "六",
-          "点",
-          "，",
-          "我",
-          "就",
-          "起床",
-          "了",
-          "。",
-          "我",
-          "做",
-          "了",
-          "面条儿",
-          "，",
-          "还有",
-          "鸡蛋",
-          "和",
-          "牛奶",
-          "。"
-        ],
-        [
-          "我",
-          "想",
-          "：",
-          "也许",
-          "不",
-          "好吃",
-          "，",
-          "可是",
-          "妈妈",
-          "一定",
-          "会",
-          "高兴",
-          "。"
-        ],
-        [
-          "妈妈",
-          "吃",
-          "了",
-          "，",
-          "笑",
-          "着",
-          "说",
           "：",
           "“",
-          "真",
-          "好吃",
-          "！",
-          "这",
-          "是",
+          "你",
+          "想",
+          "换",
+          "衣服",
+          "吗",
+          "？",
+          "”"
+        ],
+        [
+          "他",
+          "有",
+          "一",
+          "件",
+          "很",
+          "有名",
+          "的",
+          "中国",
+          "老",
+          "衣服",
+          "，",
+          "我",
+          "很",
+          "喜欢",
+          "。"
+        ],
+        [
+          "我",
+          "选",
+          "了",
           "我",
           "最",
           "好",
           "的",
-          "生日",
+          "一",
+          "件",
+          "衣服",
+          "，",
+          "和",
+          "他",
+          "换",
+          "了",
+          "。"
+        ],
+        [
+          "现在",
+          "，",
+          "我",
+          "有",
+          "了",
+          "一",
+          "件",
+          "中国",
+          "的",
+          "老",
+          "衣服",
+          "。",
+          "他",
+          "也",
+          "很",
+          "高兴",
+          "。",
+          "我们",
+          "都",
+          "觉得",
+          "很",
+          "好",
+          "。"
+        ]
+      ],
+      "translations": [
+        "Lately I've been selling vintage clothes online.",
+        "One day an online friend from China asked me: “Do you want to swap clothes?”",
+        "He had a famous old Chinese jacket, and I loved it.",
+        "I picked my best piece and swapped with him.",
+        "Now I've got an old Chinese jacket. He's happy too. We both think it's a great deal."
+      ],
+      "names": [],
+      "new_words": [
+        "最近",
+        "来自",
+        "换"
+      ],
+      "glossary": [
+        {
+          "word": "最近",
+          "english": "lately; recently"
+        },
+        {
+          "word": "来自",
+          "english": "to come from"
+        },
+        {
+          "word": "换",
+          "english": "to swap; to exchange"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-s2",
+      "level": 2,
+      "topic": "business & finance",
+      "title_zh": "网上卖手机",
+      "title_en": "Selling phones online",
+      "paragraphs": [
+        [
+          "我",
+          "朋友",
+          "的",
+          "公司",
+          "卖",
+          "手机",
+          "。"
+        ],
+        [
+          "以前",
+          "，",
+          "他们",
+          "只",
+          "在",
+          "商店",
+          "里",
+          "卖",
+          "，",
+          "卖",
+          "得",
+          "不",
+          "多",
+          "。"
+        ],
+        [
+          "去年",
+          "，",
+          "他们",
+          "使用",
+          "了",
+          "一",
+          "个",
+          "新",
+          "方法",
+          "：",
+          "在",
+          "网上",
+          "卖",
+          "。"
+        ],
+        [
+          "现在",
+          "，",
+          "他们",
+          "一",
+          "个",
+          "月",
+          "能",
+          "卖",
+          "一万",
+          "个",
+          "手机",
+          "。"
+        ],
+        [
+          "朋友",
+          "说",
+          "：",
+          "“",
+          "在",
+          "卖",
+          "东西",
+          "方面",
+          "，",
+          "网上",
+          "比",
+          "商店",
+          "更",
+          "好",
           "。",
           "”"
         ],
         [
-          "我",
+          "可是",
+          "他",
+          "也",
           "说",
-          "：",
-          "“",
-          "妈妈",
           "，",
-          "我",
-          "永远",
-          "爱",
-          "你",
-          "！",
-          "”"
+          "他",
+          "现在",
+          "更",
+          "忙",
+          "了",
+          "，",
+          "没有",
+          "时间",
+          "休息",
+          "。"
         ]
       ],
       "translations": [
-        "Today is Mum's birthday. I wanted to make her breakfast.",
-        "I got up at six in the morning. I made noodles, plus eggs and milk.",
-        "I thought: maybe it won't taste great, but Mum will definitely be happy.",
-        "Mum ate it and said with a smile: “Delicious! This is my best birthday ever.”",
-        "I said: “Mum, I'll always love you!”"
+        "My friend's company sells phones.",
+        "They used to sell them only in shops, and didn't sell many.",
+        "Last year they tried a new approach: selling online.",
+        "Now they can sell ten thousand phones a month.",
+        "My friend says: “When it comes to selling, online is even better than shops.”",
+        "But he also says he's busier now and has no time to rest."
       ],
       "names": [],
       "new_words": [
-        "份",
-        "也许",
-        "永远"
+        "使用",
+        "方面"
       ],
       "glossary": [
         {
-          "word": "份",
-          "english": "(measure word for portions, gifts)"
+          "word": "使用",
+          "english": "to use"
         },
         {
-          "word": "也许",
-          "english": "maybe"
-        },
-        {
-          "word": "永远",
-          "english": "forever; always"
+          "word": "方面",
+          "english": "aspect (在…方面 = when it comes to…)"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-11-29-m1",
+      "id": "2026-11-30-m1",
       "level": 2,
-      "title": "Signing up for a school event",
-      "role": "老师",
-      "goal": "Ask your teacher about this weekend's school event and sign up.",
+      "title": "Walking a friend's dog",
+      "role": "朋友",
+      "goal": "Your friend is going away and asks you to look after their dog.",
       "new_words": [
+        {
+          "word": "狗",
+          "english": "dog"
+        },
+        {
+          "word": "脸",
+          "english": "face"
+        },
+        {
+          "word": "靠",
+          "english": "to lean on"
+        }
+      ],
+      "steps": [
+        {
+          "partner_zh": "明天我不在家，你能帮我看我的狗吗？",
+          "partner_en": "I'm away tomorrow — could you look after my dog?",
+          "prompt_en": "Say sure, and ask what its name is.",
+          "answers_zh": [
+            "可以！它叫什么名字？",
+            "没问题，它叫什么？"
+          ],
+          "answers_en": [
+            "Sure! What's its name?",
+            "No problem — what's it called?"
+          ]
+        },
+        {
+          "partner_zh": "它叫小白。它的脸是白的。",
+          "partner_en": "It's called Xiaobai. Its face is white.",
+          "prompt_en": "Ask how it eats.",
+          "answers_zh": [
+            "它怎么吃饭？",
+            "它一天吃几次？"
+          ],
+          "answers_en": [
+            "How does it eat?",
+            "How many times a day does it eat?"
+          ]
+        },
+        {
+          "partner_zh": "它吃得不多，早上一次，晚上一次。它也要出去走走。",
+          "partner_en": "It doesn't eat much — once in the morning, once in the evening. It needs a walk too.",
+          "prompt_en": "Say OK, you'll take it out in the afternoon.",
+          "answers_zh": [
+            "好，我下午带它出去。",
+            "没问题，下午我带它走走。"
+          ],
+          "answers_en": [
+            "OK, I'll take it out in the afternoon.",
+            "No problem, I'll walk it in the afternoon."
+          ]
+        },
+        {
+          "partner_zh": "它很喜欢靠着人睡觉。",
+          "partner_en": "It loves to sleep leaning against people.",
+          "prompt_en": "Say that's fine, you love dogs.",
+          "answers_zh": [
+            "没关系，我很喜欢狗。",
+            "太好了，我也喜欢狗。"
+          ],
+          "answers_en": [
+            "That's fine, I love dogs.",
+            "Great, I like dogs too."
+          ]
+        }
+      ],
+      "closing_zh": "谢谢你！",
+      "closing_en": "Thank you!"
+    },
+    {
+      "id": "2026-11-30-m2",
+      "level": 2,
+      "title": "A birthday party invite",
+      "role": "朋友",
+      "goal": "Your friend messages you about their birthday party. Reply and find out the details.",
+      "new_words": [
+        {
+          "word": "信息",
+          "english": "message"
+        },
+        {
+          "word": "快乐",
+          "english": "happy"
+        },
         {
           "word": "活动",
           "english": "event; activity"
-        },
-        {
-          "word": "信息",
-          "english": "information; message"
-        },
-        {
-          "word": "直接",
-          "english": "directly"
         }
       ],
       "steps": [
         {
-          "partner_zh": "这个星期天，学校有一个活动。",
-          "partner_en": "This Sunday the school has an event on.",
-          "prompt_en": "Ask what kind of event.",
+          "partner_zh": "你收到我的信息了吗？",
+          "partner_en": "Did you get my message?",
+          "prompt_en": "Say yes — and happy birthday!",
           "answers_zh": [
-            "什么活动？",
-            "是什么活动？"
+            "收到了！生日快乐！",
+            "收到了，生日快乐！"
           ],
           "answers_en": [
-            "What sort of event?",
-            "What's the event?"
+            "Got it! Happy birthday!",
+            "Yes — happy birthday!"
           ]
         },
         {
-          "partner_zh": "大家一起去山里走路。",
-          "partner_en": "Everyone's going walking in the mountains together.",
-          "prompt_en": "Say great, you'd like to take part.",
+          "partner_zh": "谢谢！星期天晚上我家有一个活动，你来吗？",
+          "partner_en": "Thanks! I'm having a do at my place on Sunday evening — are you coming?",
+          "prompt_en": "Say of course, and ask what time.",
           "answers_zh": [
-            "太好了，我想参加！",
-            "我也想去。"
+            "当然来！几点？",
+            "一定去！几点开始？"
           ],
           "answers_en": [
-            "Brilliant, I'd like to take part!",
-            "I want to go too."
+            "Of course! What time?",
+            "I'll definitely be there! What time does it start?"
           ]
         },
         {
-          "partner_zh": "好。你写一下名字。",
-          "partner_en": "Good. Write your name down.",
-          "prompt_en": "Ask what time and where to meet.",
+          "partner_zh": "七点。我们一起吃饭，唱歌。",
+          "partner_en": "Seven. We'll eat and sing together.",
+          "prompt_en": "Ask what you should bring.",
           "answers_zh": [
-            "几点？在哪儿见？",
-            "我们在哪儿见面？"
+            "我应该带什么？",
+            "要我带什么东西吗？"
           ],
           "answers_en": [
-            "What time? Where do we meet?",
-            "Where are we meeting?"
+            "What should I bring?",
+            "Do you want me to bring anything?"
           ]
         },
         {
-          "partner_zh": "早上八点，你直接来学校门口。我给你发信息。",
-          "partner_en": "Eight in the morning — just come straight to the school gate. I'll send you a message with the details.",
-          "prompt_en": "Thank them.",
+          "partner_zh": "什么都不用带，你来就好！",
+          "partner_en": "Nothing at all — just come!",
+          "prompt_en": "Say OK, see you Sunday.",
           "answers_zh": [
-            "好的，谢谢老师！",
-            "知道了，谢谢！"
+            "好，星期天见！",
+            "好的，星期天晚上见。"
           ],
           "answers_en": [
-            "OK, thank you!",
-            "Got it, thanks!"
+            "OK, see you Sunday!",
+            "Great, see you Sunday evening."
           ]
         }
       ],
-      "closing_zh": "不客气，星期天见。",
-      "closing_en": "You're welcome. See you on Sunday."
-    },
-    {
-      "id": "2026-11-29-m2",
-      "level": 2,
-      "title": "Rain plans",
-      "role": "朋友",
-      "goal": "It might rain tomorrow. Decide with your friend whether to play football or stay in.",
-      "new_words": [
-        {
-          "word": "也许",
-          "english": "maybe"
-        },
-        {
-          "word": "影响",
-          "english": "to affect"
-        }
-      ],
-      "steps": [
-        {
-          "partner_zh": "明天也许会下雨。",
-          "partner_en": "It might rain tomorrow.",
-          "prompt_en": "Ask if you can still play football.",
-          "answers_zh": [
-            "那我们还能打球吗？",
-            "下雨还打球吗？"
-          ],
-          "answers_en": [
-            "Can we still play football, then?",
-            "Are we still playing if it rains?"
-          ]
-        },
-        {
-          "partner_zh": "下雨会影响打球。",
-          "partner_en": "Rain will mess up the game.",
-          "prompt_en": "Suggest watching a film at home instead.",
-          "answers_zh": [
-            "那我们在家看电影吧。",
-            "我们去看电影吧？"
-          ],
-          "answers_en": [
-            "Let's watch a film at home then.",
-            "Shall we go and see a film?"
-          ]
-        },
-        {
-          "partner_zh": "好！看什么？",
-          "partner_en": "Good idea! What shall we watch?",
-          "prompt_en": "Say a Chinese film — it helps your Chinese.",
-          "answers_zh": [
-            "看中国电影吧，能学中文。",
-            "中国电影，对我的中文有帮助。"
-          ],
-          "answers_en": [
-            "A Chinese film — I can learn some Chinese.",
-            "A Chinese film — it'll help my Chinese."
-          ]
-        },
-        {
-          "partner_zh": "好，明天下午来我家。",
-          "partner_en": "OK, come to mine tomorrow afternoon.",
-          "prompt_en": "Say great, see you tomorrow.",
-          "answers_zh": [
-            "好，明天见！",
-            "没问题，明天见。"
-          ],
-          "answers_en": [
-            "OK, see you tomorrow!",
-            "No problem, see you tomorrow."
-          ]
-        }
-      ],
-      "closing_zh": "明天见！",
-      "closing_en": "See you tomorrow!"
+      "closing_zh": "星期天见！",
+      "closing_en": "See you Sunday!"
     }
   ]
 }
