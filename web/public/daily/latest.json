@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "level": 2,
   "plan": {
-    "focus_en": "Comparisons with 比…更… (even more … than): 网上比商店更好.",
+    "focus_en": "Result complements with 懂 (听懂 = to understand what you hear) and 用了 + time (it took…).",
     "items": [
       {
         "kind": "cards",
@@ -14,33 +14,53 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 换衣服",
-        "ref": "2026-11-30-s1"
+        "title_en": "Read and read aloud: 能听懂人话的狗",
+        "ref": "2026-12-01-s1"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: a birthday party invite",
-        "ref": "2026-11-30-m2"
+        "title_en": "Guided mission: my phone keeps freezing",
+        "ref": "2026-12-01-m1"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-11-30-s1",
+      "id": "2026-12-01-s1",
       "level": 2,
-      "topic": "archive fashion",
-      "title_zh": "换衣服",
-      "title_en": "The swap",
+      "topic": "anime",
+      "title_zh": "能听懂人话的狗",
+      "title_en": "The dog who understands people",
       "paragraphs": [
         [
           "最近",
           "，",
           "我",
           "在",
-          "网上",
-          "卖",
-          "老",
-          "衣服",
+          "看",
+          "一",
+          "个",
+          "中国",
+          "电视",
+          "。"
+        ],
+        [
+          "里边",
+          "有",
+          "一",
+          "只",
+          "狗",
+          "，",
+          "它",
+          "能",
+          "听",
+          "懂",
+          "人",
+          "说话",
+          "。",
+          "它",
+          "很",
+          "好玩儿",
           "。"
         ],
         [
@@ -50,388 +70,372 @@
           "，",
           "一",
           "个",
-          "来自",
-          "中国",
-          "的",
-          "网友",
-          "问",
-          "我",
-          "：",
-          "“",
-          "你",
-          "想",
-          "换",
-          "衣服",
-          "吗",
-          "？",
-          "”"
-        ],
-        [
-          "他",
-          "有",
-          "一",
-          "件",
-          "很",
-          "有名",
-          "的",
-          "中国",
-          "老",
-          "衣服",
+          "小",
+          "女孩儿",
+          "不",
+          "开心",
           "，",
-          "我",
-          "很",
-          "喜欢",
+          "一直",
+          "在",
+          "想",
+          "家",
           "。"
         ],
         [
-          "我",
-          "选",
-          "了",
-          "我",
-          "最",
-          "好",
-          "的",
-          "一",
-          "件",
-          "衣服",
+          "狗",
+          "就",
+          "来",
+          "到",
+          "她",
+          "旁边",
           "，",
           "和",
-          "他",
-          "换",
-          "了",
+          "她",
+          "一起",
+          "玩",
           "。"
         ],
         [
-          "现在",
+          "最后",
           "，",
-          "我",
-          "有",
+          "女孩儿",
+          "笑",
           "了",
-          "一",
-          "件",
-          "中国",
-          "的",
-          "老",
-          "衣服",
           "。",
-          "他",
+          "我",
           "也",
           "很",
           "高兴",
           "。",
-          "我们",
-          "都",
-          "觉得",
-          "很",
-          "好",
+          "我",
+          "也",
+          "想",
+          "要",
+          "一",
+          "只",
+          "这样",
+          "的",
+          "狗",
+          "！",
+          "明天",
+          "我",
+          "还",
+          "要",
+          "看",
           "。"
         ]
       ],
       "translations": [
-        "Lately I've been selling vintage clothes online.",
-        "One day an online friend from China asked me: “Do you want to swap clothes?”",
-        "He had a famous old Chinese jacket, and I loved it.",
-        "I picked my best piece and swapped with him.",
-        "Now I've got an old Chinese jacket. He's happy too. We both think it's a great deal."
+        "Lately I've been watching a Chinese show.",
+        "There's a dog in it that can understand what people say. It's really funny.",
+        "One day a little girl was sad and kept thinking about home.",
+        "The dog came over to her and played with her.",
+        "In the end the girl smiled. I was happy too. I want a dog like that! I'm watching more tomorrow."
       ],
       "names": [],
       "new_words": [
-        "最近",
-        "来自",
-        "换"
+        "狗",
+        "懂",
+        "开心"
       ],
       "glossary": [
         {
-          "word": "最近",
-          "english": "lately; recently"
+          "word": "狗",
+          "english": "dog"
         },
         {
-          "word": "来自",
-          "english": "to come from"
+          "word": "懂",
+          "english": "to understand"
         },
         {
-          "word": "换",
-          "english": "to swap; to exchange"
+          "word": "开心",
+          "english": "happy"
         }
       ]
     },
     {
-      "id": "2026-11-30-s2",
+      "id": "2026-12-01-s2",
       "level": 2,
-      "topic": "business & finance",
-      "title_zh": "网上卖手机",
-      "title_en": "Selling phones online",
+      "topic": "travel",
+      "title_zh": "到北京中心",
+      "title_en": "Into central Beijing",
       "paragraphs": [
         [
-          "我",
-          "朋友",
-          "的",
-          "公司",
-          "卖",
-          "手机",
-          "。"
-        ],
-        [
-          "以前",
-          "，",
-          "他们",
-          "只",
-          "在",
-          "商店",
-          "里",
-          "卖",
-          "，",
-          "卖",
-          "得",
-          "不",
-          "多",
-          "。"
-        ],
-        [
-          "去年",
-          "，",
-          "他们",
-          "使用",
-          "了",
-          "一",
-          "个",
-          "新",
-          "方法",
-          "：",
-          "在",
-          "网上",
-          "卖",
-          "。"
-        ],
-        [
-          "现在",
-          "，",
-          "他们",
-          "一",
+          "上",
           "个",
           "月",
-          "能",
-          "卖",
-          "一万",
-          "个",
-          "手机",
+          "，",
+          "我",
+          "坐",
+          "飞机",
+          "去",
+          "北京",
           "。"
         ],
         [
-          "朋友",
-          "说",
-          "：",
-          "“",
           "在",
-          "卖",
-          "东西",
-          "方面",
+          "机场",
           "，",
-          "网上",
-          "比",
-          "商店",
-          "更",
-          "好",
+          "他们",
+          "检查",
+          "了",
+          "我",
+          "的",
+          "东西",
+          "，",
+          "用",
+          "了",
+          "半",
+          "个",
+          "小时",
           "。",
-          "”"
+          "我",
+          "很",
+          "累",
+          "。"
         ],
         [
-          "可是",
-          "他",
-          "也",
-          "说",
+          "然后",
           "，",
-          "他",
-          "现在",
-          "更",
-          "忙",
+          "我",
+          "坐",
+          "火车",
+          "去",
+          "北京",
+          "中心",
+          "。"
+        ],
+        [
+          "我",
+          "住",
+          "的",
+          "地方",
+          "在",
+          "火车站",
+          "旁边",
+          "，",
+          "只",
+          "要",
+          "走",
+          "五百",
+          "米",
+          "。"
+        ],
+        [
+          "我",
+          "很",
+          "高兴",
+          "，",
+          "因为",
+          "不",
+          "用",
+          "打车",
+          "。",
+          "晚上",
+          "，",
+          "我",
+          "去",
+          "吃",
           "了",
+          "北京",
+          "的",
+          "包子",
+          "。",
+          "包子",
+          "很",
+          "好吃",
           "，",
-          "没有",
-          "时间",
-          "休息",
+          "也",
+          "不",
+          "贵",
           "。"
         ]
       ],
       "translations": [
-        "My friend's company sells phones.",
-        "They used to sell them only in shops, and didn't sell many.",
-        "Last year they tried a new approach: selling online.",
-        "Now they can sell ten thousand phones a month.",
-        "My friend says: “When it comes to selling, online is even better than shops.”",
-        "But he also says he's busier now and has no time to rest."
+        "Last month I flew to Beijing.",
+        "At the airport they checked my things — it took half an hour. I was tired.",
+        "Then I took the train into central Beijing.",
+        "Where I was staying was right next to the station — only five hundred metres' walk.",
+        "I was really pleased, because I didn't need a taxi. In the evening I went and had some Beijing buns. They were delicious, and cheap too."
       ],
-      "names": [],
+      "names": [
+        "北京"
+      ],
       "new_words": [
-        "使用",
-        "方面"
+        "检查",
+        "中心",
+        "米"
       ],
       "glossary": [
         {
-          "word": "使用",
-          "english": "to use"
+          "word": "北京",
+          "english": "Beijing"
         },
         {
-          "word": "方面",
-          "english": "aspect (在…方面 = when it comes to…)"
+          "word": "检查",
+          "english": "to check; to inspect"
+        },
+        {
+          "word": "中心",
+          "english": "centre"
+        },
+        {
+          "word": "米",
+          "english": "metre"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-11-30-m1",
+      "id": "2026-12-01-m1",
       "level": 2,
-      "title": "Walking a friend's dog",
-      "role": "朋友",
-      "goal": "Your friend is going away and asks you to look after their dog.",
+      "title": "My phone keeps freezing",
+      "role": "服务员",
+      "goal": "Take your phone to a shop because it keeps freezing, and see what they can do.",
       "new_words": [
         {
-          "word": "狗",
-          "english": "dog"
+          "word": "卡",
+          "english": "to freeze; to get stuck"
         },
         {
-          "word": "脸",
-          "english": "face"
+          "word": "检查",
+          "english": "to check"
         },
         {
-          "word": "靠",
-          "english": "to lean on"
+          "word": "换",
+          "english": "to change; to replace"
         }
       ],
       "steps": [
         {
-          "partner_zh": "明天我不在家，你能帮我看我的狗吗？",
-          "partner_en": "I'm away tomorrow — could you look after my dog?",
-          "prompt_en": "Say sure, and ask what its name is.",
+          "partner_zh": "你好，手机有什么问题？",
+          "partner_en": "Hello, what's wrong with the phone?",
+          "prompt_en": "Say it keeps freezing.",
           "answers_zh": [
-            "可以！它叫什么名字？",
-            "没问题，它叫什么？"
+            "我的手机常常卡。",
+            "手机老是卡。"
           ],
           "answers_en": [
-            "Sure! What's its name?",
-            "No problem — what's it called?"
+            "My phone keeps freezing.",
+            "It's always freezing."
           ]
         },
         {
-          "partner_zh": "它叫小白。它的脸是白的。",
-          "partner_en": "It's called Xiaobai. Its face is white.",
-          "prompt_en": "Ask how it eats.",
+          "partner_zh": "我帮你检查一下。你用了几年了？",
+          "partner_en": "Let me check it for you. How long have you had it?",
+          "prompt_en": "Say three years.",
           "answers_zh": [
-            "它怎么吃饭？",
-            "它一天吃几次？"
+            "三年了。",
+            "用了三年了。"
           ],
           "answers_en": [
-            "How does it eat?",
-            "How many times a day does it eat?"
+            "Three years.",
+            "I've had it three years."
           ]
         },
         {
-          "partner_zh": "它吃得不多，早上一次，晚上一次。它也要出去走走。",
-          "partner_en": "It doesn't eat much — once in the morning, once in the evening. It needs a walk too.",
-          "prompt_en": "Say OK, you'll take it out in the afternoon.",
+          "partner_zh": "手机太老了。你可以换一个新的。",
+          "partner_en": "The phone's too old. You could get a new one.",
+          "prompt_en": "Ask how much a new one is.",
           "answers_zh": [
-            "好，我下午带它出去。",
-            "没问题，下午我带它走走。"
+            "新的多少钱？",
+            "换一个要多少钱？"
           ],
           "answers_en": [
-            "OK, I'll take it out in the afternoon.",
-            "No problem, I'll walk it in the afternoon."
+            "How much is a new one?",
+            "How much would a new one cost?"
           ]
         },
         {
-          "partner_zh": "它很喜欢靠着人睡觉。",
-          "partner_en": "It loves to sleep leaning against people.",
-          "prompt_en": "Say that's fine, you love dogs.",
+          "partner_zh": "这个两千块，很不错。",
+          "partner_en": "This one's two thousand — it's very good.",
+          "prompt_en": "Say that's a bit expensive; you'll think about it.",
           "answers_zh": [
-            "没关系，我很喜欢狗。",
-            "太好了，我也喜欢狗。"
+            "有点儿贵，我再想想。",
+            "太贵了，我想一想。"
           ],
           "answers_en": [
-            "That's fine, I love dogs.",
-            "Great, I like dogs too."
+            "A bit pricey — I'll think about it.",
+            "Too expensive, let me think."
           ]
         }
       ],
-      "closing_zh": "谢谢你！",
-      "closing_en": "Thank you!"
+      "closing_zh": "好的，欢迎再来！",
+      "closing_en": "No problem — come back any time!"
     },
     {
-      "id": "2026-11-30-m2",
+      "id": "2026-12-01-m2",
       "level": 2,
-      "title": "A birthday party invite",
-      "role": "朋友",
-      "goal": "Your friend messages you about their birthday party. Reply and find out the details.",
+      "title": "Meeting a new classmate",
+      "role": "新同学",
+      "goal": "Chat with a new classmate: where they're from and how they're finding it.",
       "new_words": [
         {
-          "word": "信息",
-          "english": "message"
+          "word": "来自",
+          "english": "to come from"
         },
         {
-          "word": "快乐",
+          "word": "开心",
           "english": "happy"
-        },
-        {
-          "word": "活动",
-          "english": "event; activity"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你收到我的信息了吗？",
-          "partner_en": "Did you get my message?",
-          "prompt_en": "Say yes — and happy birthday!",
+          "partner_zh": "你好！我是新来的。",
+          "partner_en": "Hi! I'm new here.",
+          "prompt_en": "Say hello and ask where they're from.",
           "answers_zh": [
-            "收到了！生日快乐！",
-            "收到了，生日快乐！"
+            "你好！你来自哪里？",
+            "你好，你是哪国人？"
           ],
           "answers_en": [
-            "Got it! Happy birthday!",
-            "Yes — happy birthday!"
+            "Hi! Where are you from?",
+            "Hello, which country are you from?"
           ]
         },
         {
-          "partner_zh": "谢谢！星期天晚上我家有一个活动，你来吗？",
-          "partner_en": "Thanks! I'm having a do at my place on Sunday evening — are you coming?",
-          "prompt_en": "Say of course, and ask what time.",
+          "partner_zh": "我来自北京。你呢？",
+          "partner_en": "I'm from Beijing. And you?",
+          "prompt_en": "Say you're from England.",
           "answers_zh": [
-            "当然来！几点？",
-            "一定去！几点开始？"
+            "我来自英国。",
+            "我是英国人。"
           ],
           "answers_en": [
-            "Of course! What time?",
-            "I'll definitely be there! What time does it start?"
+            "I'm from England.",
+            "I'm English."
           ]
         },
         {
-          "partner_zh": "七点。我们一起吃饭，唱歌。",
-          "partner_en": "Seven. We'll eat and sing together.",
-          "prompt_en": "Ask what you should bring.",
+          "partner_zh": "你的中文很好！你学了多长时间？",
+          "partner_en": "Your Chinese is great! How long have you been learning?",
+          "prompt_en": "Say a few months — and thank them.",
           "answers_zh": [
-            "我应该带什么？",
-            "要我带什么东西吗？"
+            "几个月，谢谢！",
+            "学了几个月，谢谢你！"
           ],
           "answers_en": [
-            "What should I bring?",
-            "Do you want me to bring anything?"
+            "A few months — thanks!",
+            "A few months, thank you!"
           ]
         },
         {
-          "partner_zh": "什么都不用带，你来就好！",
-          "partner_en": "Nothing at all — just come!",
-          "prompt_en": "Say OK, see you Sunday.",
+          "partner_zh": "在这里你开心吗？",
+          "partner_en": "Are you happy here?",
+          "prompt_en": "Say yes, very happy — and you've made lots of friends.",
           "answers_zh": [
-            "好，星期天见！",
-            "好的，星期天晚上见。"
+            "很开心，我有很多朋友。",
+            "开心！大家都很好。"
           ],
           "answers_en": [
-            "OK, see you Sunday!",
-            "Great, see you Sunday evening."
+            "Very happy — I've got lots of friends.",
+            "Yes! Everyone's lovely."
           ]
         }
       ],
-      "closing_zh": "星期天见！",
-      "closing_en": "See you Sunday!"
+      "closing_zh": "太好了，我们也是朋友了！",
+      "closing_en": "Great — now we're friends too!"
     }
   ]
 }
