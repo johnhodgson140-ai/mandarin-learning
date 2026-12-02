@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "level": 2,
   "plan": {
-    "focus_en": "Result complements with 懂 (听懂 = to understand what you hear) and 用了 + time (it took…).",
+    "focus_en": "Directional 过来 (come over): 我马上过来; measure word 辆 for vehicles.",
     "items": [
       {
         "kind": "cards",
@@ -14,138 +14,136 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 能听懂人话的狗",
-        "ref": "2026-12-01-s1"
+        "title_en": "Read and read aloud: 我病了",
+        "ref": "2026-12-02-s2"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: my phone keeps freezing",
-        "ref": "2026-12-01-m1"
+        "title_en": "Guided mission: at the pharmacy",
+        "ref": "2026-12-02-m1"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-01-s1",
+      "id": "2026-12-02-s1",
       "level": 2,
-      "topic": "anime",
-      "title_zh": "能听懂人话的狗",
-      "title_en": "The dog who understands people",
+      "topic": "football",
+      "title_zh": "爱打球的家",
+      "title_en": "A football family",
       "paragraphs": [
         [
-          "最近",
-          "，",
           "我",
-          "在",
-          "看",
-          "一",
-          "个",
-          "中国",
-          "电视",
-          "。"
-        ],
-        [
-          "里边",
-          "有",
-          "一",
-          "只",
-          "狗",
-          "，",
-          "它",
-          "能",
-          "听",
-          "懂",
-          "人",
-          "说话",
-          "。",
-          "它",
-          "很",
-          "好玩儿",
-          "。"
-        ],
-        [
-          "有",
-          "一",
-          "天",
-          "，",
-          "一",
-          "个",
-          "小",
-          "女孩儿",
-          "不",
-          "开心",
-          "，",
-          "一直",
-          "在",
-          "想",
           "家",
-          "。"
-        ],
-        [
-          "狗",
-          "就",
-          "来",
-          "到",
-          "她",
-          "旁边",
-          "，",
-          "和",
-          "她",
-          "一起",
-          "玩",
-          "。"
-        ],
-        [
-          "最后",
-          "，",
-          "女孩儿",
-          "笑",
-          "了",
-          "。",
-          "我",
-          "也",
-          "很",
-          "高兴",
-          "。",
-          "我",
-          "也",
-          "想",
-          "要",
+          "是",
           "一",
-          "只",
-          "这样",
+          "个",
+          "爱",
+          "打球",
           "的",
-          "狗",
-          "！",
-          "明天",
-          "我",
-          "还",
-          "要",
-          "看",
+          "家庭",
           "。"
+        ],
+        [
+          "爸爸",
+          "、",
+          "弟弟",
+          "和",
+          "我",
+          "都",
+          "在",
+          "一",
+          "个",
+          "队",
+          "里",
+          "打球",
+          "。"
+        ],
+        [
+          "星期天",
+          "，",
+          "我们",
+          "开",
+          "一",
+          "辆",
+          "车",
+          "去",
+          "别的",
+          "学校",
+          "打球",
+          "。"
+        ],
+        [
+          "爸爸",
+          "跑",
+          "得",
+          "不",
+          "快",
+          "，",
+          "可是",
+          "他",
+          "进",
+          "了",
+          "一",
+          "个",
+          "球",
+          "！",
+          "大家",
+          "都",
+          "很",
+          "开心",
+          "。"
+        ],
+        [
+          "回家",
+          "的",
+          "时候",
+          "，",
+          "妈妈",
+          "问",
+          "：",
+          "“",
+          "今天",
+          "打",
+          "得",
+          "好",
+          "吗",
+          "？",
+          "”",
+          "我们",
+          "说",
+          "：",
+          "“",
+          "爸爸",
+          "是",
+          "最",
+          "好",
+          "的",
+          "！",
+          "”"
         ]
       ],
       "translations": [
-        "Lately I've been watching a Chinese show.",
-        "There's a dog in it that can understand what people say. It's really funny.",
-        "One day a little girl was sad and kept thinking about home.",
-        "The dog came over to her and played with her.",
-        "In the end the girl smiled. I was happy too. I want a dog like that! I'm watching more tomorrow."
+        "We're a family that loves football.",
+        "Dad, my little brother and I all play in the same team.",
+        "On Sunday we drove over to another school to play.",
+        "Dad's not a fast runner, but he scored a goal! Everyone was delighted.",
+        "When we got home, Mum asked: “Did you play well today?” We said: “Dad was the best!”"
       ],
       "names": [],
       "new_words": [
-        "狗",
-        "懂",
+        "家庭",
+        "辆",
         "开心"
       ],
       "glossary": [
         {
-          "word": "狗",
-          "english": "dog"
+          "word": "家庭",
+          "english": "family"
         },
         {
-          "word": "懂",
-          "english": "to understand"
+          "word": "辆",
+          "english": "(measure word for vehicles)"
         },
         {
           "word": "开心",
@@ -154,288 +152,287 @@
       ]
     },
     {
-      "id": "2026-12-01-s2",
+      "id": "2026-12-02-s2",
       "level": 2,
-      "topic": "travel",
-      "title_zh": "到北京中心",
-      "title_en": "Into central Beijing",
+      "topic": "daily life",
+      "title_zh": "我病了",
+      "title_en": "Under the weather",
       "paragraphs": [
         [
-          "上",
-          "个",
-          "月",
-          "，",
-          "我",
-          "坐",
-          "飞机",
-          "去",
-          "北京",
-          "。"
-        ],
-        [
-          "在",
-          "机场",
-          "，",
-          "他们",
-          "检查",
-          "了",
-          "我",
-          "的",
-          "东西",
-          "，",
-          "用",
-          "了",
-          "半",
-          "个",
-          "小时",
-          "。",
-          "我",
-          "很",
-          "累",
-          "。"
-        ],
-        [
-          "然后",
-          "，",
-          "我",
-          "坐",
-          "火车",
-          "去",
-          "北京",
-          "中心",
-          "。"
-        ],
-        [
-          "我",
-          "住",
-          "的",
-          "地方",
-          "在",
-          "火车站",
-          "旁边",
-          "，",
-          "只",
-          "要",
-          "走",
-          "五百",
-          "米",
-          "。"
-        ],
-        [
-          "我",
-          "很",
-          "高兴",
-          "，",
-          "因为",
-          "不",
-          "用",
-          "打车",
-          "。",
+          "昨天",
           "晚上",
           "，",
           "我",
-          "去",
-          "吃",
+          "病",
           "了",
-          "北京",
-          "的",
-          "包子",
-          "。",
-          "包子",
-          "很",
-          "好吃",
           "，",
-          "也",
-          "不",
-          "贵",
+          "身体",
+          "很",
+          "冷",
+          "。"
+        ],
+        [
+          "我",
+          "给",
+          "朋友",
+          "打电话",
+          "。",
+          "他",
+          "说",
+          "：",
+          "“",
+          "你",
+          "别",
+          "动",
+          "，",
+          "我",
+          "马上",
+          "过来",
+          "。",
+          "”"
+        ],
+        [
+          "他",
+          "带",
+          "了",
+          "药",
+          "和",
+          "水果",
+          "来",
+          "。",
+          "他",
+          "说",
+          "：",
+          "“",
+          "你",
+          "要",
+          "多",
+          "喝",
+          "水",
+          "，",
+          "多",
+          "休息",
+          "。",
+          "”"
+        ],
+        [
+          "那",
+          "天",
+          "晚上",
+          "，",
+          "他",
+          "留",
+          "在",
+          "我",
+          "家",
+          "，",
+          "还",
+          "给",
+          "我",
+          "做",
+          "了",
+          "面条儿",
+          "。"
+        ],
+        [
+          "第二",
+          "天",
+          "，",
+          "我",
+          "好",
+          "多",
+          "了",
+          "。",
+          "有",
+          "这样",
+          "的",
+          "朋友",
+          "，",
+          "我",
+          "很",
+          "高兴",
           "。"
         ]
       ],
       "translations": [
-        "Last month I flew to Beijing.",
-        "At the airport they checked my things — it took half an hour. I was tired.",
-        "Then I took the train into central Beijing.",
-        "Where I was staying was right next to the station — only five hundred metres' walk.",
-        "I was really pleased, because I didn't need a taxi. In the evening I went and had some Beijing buns. They were delicious, and cheap too."
+        "Last night I fell ill and felt really cold.",
+        "I phoned my friend. He said: “Stay put — I'll come right over.”",
+        "He brought medicine and fruit. He said: “Drink lots of water and get plenty of rest.”",
+        "That night he stayed at my place, and even made me noodles.",
+        "The next day I felt much better. I'm lucky to have a friend like that."
       ],
-      "names": [
-        "北京"
-      ],
+      "names": [],
       "new_words": [
-        "检查",
-        "中心",
-        "米"
+        "过来",
+        "药",
+        "留"
       ],
       "glossary": [
         {
-          "word": "北京",
-          "english": "Beijing"
+          "word": "过来",
+          "english": "to come over"
         },
         {
-          "word": "检查",
-          "english": "to check; to inspect"
+          "word": "药",
+          "english": "medicine"
         },
         {
-          "word": "中心",
-          "english": "centre"
-        },
-        {
-          "word": "米",
-          "english": "metre"
+          "word": "留",
+          "english": "to stay"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-01-m1",
+      "id": "2026-12-02-m1",
       "level": 2,
-      "title": "My phone keeps freezing",
-      "role": "服务员",
-      "goal": "Take your phone to a shop because it keeps freezing, and see what they can do.",
+      "title": "At the pharmacy",
+      "role": "医生",
+      "goal": "You've caught a cold. Ask the pharmacist for medicine and how to take it.",
       "new_words": [
         {
-          "word": "卡",
-          "english": "to freeze; to get stuck"
+          "word": "药",
+          "english": "medicine"
         },
         {
           "word": "检查",
           "english": "to check"
         },
         {
-          "word": "换",
-          "english": "to change; to replace"
+          "word": "算",
+          "english": "to count as"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你好，手机有什么问题？",
-          "partner_en": "Hello, what's wrong with the phone?",
-          "prompt_en": "Say it keeps freezing.",
+          "partner_zh": "你好，你哪儿不好？",
+          "partner_en": "Hello, what's wrong?",
+          "prompt_en": "Say you feel cold and your head hurts.",
           "answers_zh": [
-            "我的手机常常卡。",
-            "手机老是卡。"
+            "我很冷，头也疼。",
+            "我身体不好，很冷。"
           ],
           "answers_en": [
-            "My phone keeps freezing.",
-            "It's always freezing."
+            "I feel cold and my head hurts.",
+            "I'm not well — I feel cold."
           ]
         },
         {
-          "partner_zh": "我帮你检查一下。你用了几年了？",
-          "partner_en": "Let me check it for you. How long have you had it?",
-          "prompt_en": "Say three years.",
+          "partner_zh": "我检查一下。……不算大病。",
+          "partner_en": "Let me check. … It's nothing serious.",
+          "prompt_en": "Ask if you need medicine.",
           "answers_zh": [
-            "三年了。",
-            "用了三年了。"
+            "我要吃药吗？",
+            "要吃什么药？"
           ],
           "answers_en": [
-            "Three years.",
-            "I've had it three years."
+            "Do I need medicine?",
+            "What medicine should I take?"
           ]
         },
         {
-          "partner_zh": "手机太老了。你可以换一个新的。",
-          "partner_en": "The phone's too old. You could get a new one.",
-          "prompt_en": "Ask how much a new one is.",
+          "partner_zh": "吃这个药，早上一次，晚上一次。",
+          "partner_en": "Take this — once in the morning and once in the evening.",
+          "prompt_en": "Repeat: morning and evening, once each.",
           "answers_zh": [
-            "新的多少钱？",
-            "换一个要多少钱？"
+            "早上一次，晚上一次，对吗？",
+            "好，早上晚上都吃。"
           ],
           "answers_en": [
-            "How much is a new one?",
-            "How much would a new one cost?"
+            "Once in the morning, once in the evening — right?",
+            "OK, morning and evening."
           ]
         },
         {
-          "partner_zh": "这个两千块，很不错。",
-          "partner_en": "This one's two thousand — it's very good.",
-          "prompt_en": "Say that's a bit expensive; you'll think about it.",
+          "partner_zh": "对。多喝水，多休息。",
+          "partner_en": "That's right. Drink lots of water and rest.",
+          "prompt_en": "Thank them.",
           "answers_zh": [
-            "有点儿贵，我再想想。",
-            "太贵了，我想一想。"
+            "好的，谢谢医生！",
+            "知道了，谢谢！"
           ],
           "answers_en": [
-            "A bit pricey — I'll think about it.",
-            "Too expensive, let me think."
+            "OK, thank you, doctor!",
+            "Got it, thanks!"
           ]
         }
       ],
-      "closing_zh": "好的，欢迎再来！",
-      "closing_en": "No problem — come back any time!"
+      "closing_zh": "不客气，早点好！",
+      "closing_en": "You're welcome — get well soon!"
     },
     {
-      "id": "2026-12-01-m2",
+      "id": "2026-12-02-m2",
       "level": 2,
-      "title": "Meeting a new classmate",
-      "role": "新同学",
-      "goal": "Chat with a new classmate: where they're from and how they're finding it.",
+      "title": "Leaving a message",
+      "role": "公司前台",
+      "goal": "Call a company to speak to Mr Wang. He's out, so leave a message.",
       "new_words": [
         {
-          "word": "来自",
-          "english": "to come from"
+          "word": "留",
+          "english": "to leave (a message)"
         },
         {
-          "word": "开心",
-          "english": "happy"
+          "word": "办",
+          "english": "to handle; to do"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你好！我是新来的。",
-          "partner_en": "Hi! I'm new here.",
-          "prompt_en": "Say hello and ask where they're from.",
+          "partner_zh": "你好，这里是公司前台。",
+          "partner_en": "Hello, front desk.",
+          "prompt_en": "Say you'd like to speak to Mr Wang.",
           "answers_zh": [
-            "你好！你来自哪里？",
-            "你好，你是哪国人？"
+            "你好，我找王先生。",
+            "请问王先生在吗？"
           ],
           "answers_en": [
-            "Hi! Where are you from?",
-            "Hello, which country are you from?"
+            "Hello, I'm looking for Mr Wang.",
+            "Is Mr Wang there, please?"
           ]
         },
         {
-          "partner_zh": "我来自北京。你呢？",
-          "partner_en": "I'm from Beijing. And you?",
-          "prompt_en": "Say you're from England.",
+          "partner_zh": "对不起，他出去办事了。",
+          "partner_en": "Sorry, he's out on business.",
+          "prompt_en": "Ask when he'll be back.",
           "answers_zh": [
-            "我来自英国。",
-            "我是英国人。"
+            "他什么时候回来？",
+            "他几点回来？"
           ],
           "answers_en": [
-            "I'm from England.",
-            "I'm English."
+            "When will he be back?",
+            "What time is he back?"
           ]
         },
         {
-          "partner_zh": "你的中文很好！你学了多长时间？",
-          "partner_en": "Your Chinese is great! How long have you been learning?",
-          "prompt_en": "Say a few months — and thank them.",
+          "partner_zh": "下午三点。你要留话吗？",
+          "partner_en": "Three this afternoon. Would you like to leave a message?",
+          "prompt_en": "Say yes — ask him to call you back.",
           "answers_zh": [
-            "几个月，谢谢！",
-            "学了几个月，谢谢你！"
+            "好，请他给我打电话。",
+            "要，请他回来以后给我打电话。"
           ],
           "answers_en": [
-            "A few months — thanks!",
-            "A few months, thank you!"
+            "Yes — please ask him to call me.",
+            "Yes, ask him to call me when he's back."
           ]
         },
         {
-          "partner_zh": "在这里你开心吗？",
-          "partner_en": "Are you happy here?",
-          "prompt_en": "Say yes, very happy — and you've made lots of friends.",
+          "partner_zh": "好的。你叫什么名字？",
+          "partner_en": "Sure. What's your name?",
+          "prompt_en": "Give your name.",
           "answers_zh": [
-            "很开心，我有很多朋友。",
-            "开心！大家都很好。"
+            "我叫李明。",
+            "我是李明，谢谢。"
           ],
           "answers_en": [
-            "Very happy — I've got lots of friends.",
-            "Yes! Everyone's lovely."
+            "I'm Li Ming.",
+            "Li Ming — thanks."
           ]
         }
       ],
-      "closing_zh": "太好了，我们也是朋友了！",
-      "closing_en": "Great — now we're friends too!"
+      "closing_zh": "好的，我会告诉他。",
+      "closing_en": "OK, I'll let him know."
     }
   ]
 }
