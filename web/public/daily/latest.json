@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "level": 2,
   "plan": {
-    "focus_en": "Directional 过来 (come over): 我马上过来; measure word 辆 for vehicles.",
+    "focus_en": "刚刚 (just now) for something that has just happened: 我刚刚买了….",
     "items": [
       {
         "kind": "cards",
@@ -14,425 +14,415 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 我病了",
-        "ref": "2026-12-02-s2"
+        "title_en": "Read and read aloud: 朋友的小店",
+        "ref": "2026-12-03-s2"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: at the pharmacy",
-        "ref": "2026-12-02-m1"
+        "title_en": "Guided mission: paying the bill",
+        "ref": "2026-12-03-m2"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-02-s1",
+      "id": "2026-12-03-s1",
       "level": 2,
-      "topic": "football",
-      "title_zh": "爱打球的家",
-      "title_en": "A football family",
+      "topic": "archive fashion",
+      "title_zh": "黑色的一套",
+      "title_en": "The black suit",
       "paragraphs": [
         [
           "我",
-          "家",
-          "是",
-          "一",
-          "个",
-          "爱",
-          "打球",
-          "的",
-          "家庭",
-          "。"
-        ],
-        [
-          "爸爸",
-          "、",
-          "弟弟",
-          "和",
-          "我",
-          "都",
+          "刚刚",
           "在",
-          "一",
-          "个",
-          "队",
-          "里",
-          "打球",
-          "。"
-        ],
-        [
-          "星期天",
-          "，",
-          "我们",
-          "开",
-          "一",
-          "辆",
-          "车",
-          "去",
-          "别的",
-          "学校",
-          "打球",
-          "。"
-        ],
-        [
-          "爸爸",
-          "跑",
-          "得",
-          "不",
-          "快",
-          "，",
-          "可是",
-          "他",
-          "进",
+          "网上",
+          "买",
           "了",
           "一",
-          "个",
-          "球",
-          "！",
-          "大家",
-          "都",
-          "很",
-          "开心",
+          "套",
+          "老",
+          "衣服",
           "。"
         ],
         [
-          "回家",
-          "的",
-          "时候",
-          "，",
-          "妈妈",
-          "问",
-          "：",
-          "“",
-          "今天",
-          "打",
-          "得",
-          "好",
-          "吗",
-          "？",
-          "”",
-          "我们",
-          "说",
-          "：",
-          "“",
-          "爸爸",
+          "这",
+          "套",
+          "衣服",
           "是",
-          "最",
-          "好",
+          "黑",
           "的",
-          "！",
-          "”"
-        ]
-      ],
-      "translations": [
-        "We're a family that loves football.",
-        "Dad, my little brother and I all play in the same team.",
-        "On Sunday we drove over to another school to play.",
-        "Dad's not a fast runner, but he scored a goal! Everyone was delighted.",
-        "When we got home, Mum asked: “Did you play well today?” We said: “Dad was the best!”"
-      ],
-      "names": [],
-      "new_words": [
-        "家庭",
-        "辆",
-        "开心"
-      ],
-      "glossary": [
-        {
-          "word": "家庭",
-          "english": "family"
-        },
-        {
-          "word": "辆",
-          "english": "(measure word for vehicles)"
-        },
-        {
-          "word": "开心",
-          "english": "happy"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-s2",
-      "level": 2,
-      "topic": "daily life",
-      "title_zh": "我病了",
-      "title_en": "Under the weather",
-      "paragraphs": [
+          "，",
+          "很",
+          "有名",
+          "。"
+        ],
         [
-          "昨天",
-          "晚上",
+          "可是",
+          "衣服",
+          "来",
+          "了",
+          "以后",
           "，",
           "我",
-          "病",
-          "了",
-          "，",
-          "身体",
-          "很",
-          "冷",
+          "发现",
+          "它",
+          "有",
+          "一点儿",
+          "小",
           "。"
         ],
         [
           "我",
           "给",
-          "朋友",
+          "卖",
+          "衣服",
+          "的",
+          "人",
           "打电话",
           "。",
           "他",
           "说",
           "：",
           "“",
-          "你",
-          "别",
-          "动",
+          "没关系",
           "，",
-          "我",
-          "马上",
-          "过来",
+          "你",
+          "可以",
+          "换",
+          "一",
+          "套",
+          "大",
+          "的",
           "。",
           "”"
         ],
         [
-          "他",
-          "带",
+          "现在",
+          "，",
+          "我",
+          "穿",
+          "着",
+          "大",
+          "的",
+          "，",
+          "觉得",
+          "很",
+          "好看",
+          "。",
+          "朋友",
+          "们",
+          "都",
+          "说",
+          "很",
+          "好看",
+          "。"
+        ]
+      ],
+      "translations": [
+        "I've just bought a vintage suit online.",
+        "It's black, and a famous piece.",
+        "But when it arrived, I found it was a bit small.",
+        "I phoned the seller. He said: “No problem, you can swap it for a bigger one.”",
+        "Now I'm wearing the bigger one and I think it looks great. My friends all say so too."
+      ],
+      "names": [],
+      "new_words": [
+        "刚刚",
+        "套",
+        "黑"
+      ],
+      "glossary": [
+        {
+          "word": "刚刚",
+          "english": "just (now)"
+        },
+        {
+          "word": "套",
+          "english": "(measure word for a set, a suit)"
+        },
+        {
+          "word": "黑",
+          "english": "black"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-s2",
+      "level": 2,
+      "topic": "business & finance",
+      "title_zh": "朋友的小店",
+      "title_en": "My friend's little shop",
+      "paragraphs": [
+        [
+          "我",
+          "朋友",
+          "开",
           "了",
-          "药",
+          "一",
+          "个",
+          "小",
+          "店",
+          "，",
+          "卖",
+          "茶",
           "和",
           "水果",
-          "来",
-          "。",
+          "。"
+        ],
+        [
           "他",
+          "的",
+          "店",
+          "不",
+          "大",
+          "，",
+          "可是",
+          "服务",
+          "很",
+          "好",
+          "。"
+        ],
+        [
+          "有",
+          "一",
+          "天",
+          "，",
+          "一",
+          "个",
+          "老人",
+          "来",
+          "买",
+          "水果",
+          "，",
+          "可是",
+          "没有",
+          "带",
+          "钱",
+          "。"
+        ],
+        [
+          "我",
+          "朋友",
           "说",
           "：",
           "“",
-          "你",
-          "要",
-          "多",
-          "喝",
-          "水",
+          "没关系",
           "，",
-          "多",
-          "休息",
+          "你",
+          "下次",
+          "再",
+          "给",
+          "吧",
           "。",
           "”"
-        ],
-        [
-          "那",
-          "天",
-          "晚上",
-          "，",
-          "他",
-          "留",
-          "在",
-          "我",
-          "家",
-          "，",
-          "还",
-          "给",
-          "我",
-          "做",
-          "了",
-          "面条儿",
-          "。"
         ],
         [
           "第二",
           "天",
           "，",
-          "我",
-          "好",
-          "多",
+          "老人",
+          "来",
           "了",
-          "。",
-          "有",
-          "这样",
-          "的",
-          "朋友",
           "，",
-          "我",
+          "还",
+          "带",
+          "来",
+          "了",
           "很",
-          "高兴",
-          "。"
+          "多",
+          "朋友",
+          "。",
+          "他们",
+          "买",
+          "了",
+          "店",
+          "里",
+          "全部",
+          "的",
+          "水果",
+          "！"
         ]
       ],
       "translations": [
-        "Last night I fell ill and felt really cold.",
-        "I phoned my friend. He said: “Stay put — I'll come right over.”",
-        "He brought medicine and fruit. He said: “Drink lots of water and get plenty of rest.”",
-        "That night he stayed at my place, and even made me noodles.",
-        "The next day I felt much better. I'm lucky to have a friend like that."
+        "My friend opened a little shop selling tea and fruit.",
+        "The shop isn't big, but the service is great.",
+        "One day an old man came to buy fruit, but he hadn't brought any money.",
+        "My friend said: “Don't worry, pay me next time.”",
+        "The next day the old man came back and brought lots of friends. They bought all the fruit in the shop!"
       ],
       "names": [],
       "new_words": [
-        "过来",
-        "药",
-        "留"
+        "店",
+        "服务",
+        "全部"
       ],
       "glossary": [
         {
-          "word": "过来",
-          "english": "to come over"
+          "word": "店",
+          "english": "shop"
         },
         {
-          "word": "药",
-          "english": "medicine"
+          "word": "服务",
+          "english": "service"
         },
         {
-          "word": "留",
-          "english": "to stay"
+          "word": "全部",
+          "english": "all"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-02-m1",
+      "id": "2026-12-03-m1",
       "level": 2,
-      "title": "At the pharmacy",
-      "role": "医生",
-      "goal": "You've caught a cold. Ask the pharmacist for medicine and how to take it.",
+      "title": "Handing in work late",
+      "role": "老师",
+      "goal": "Explain to your teacher why you're handing your work in a day late.",
       "new_words": [
         {
-          "word": "药",
-          "english": "medicine"
+          "word": "交",
+          "english": "to hand in"
         },
         {
-          "word": "检查",
-          "english": "to check"
-        },
-        {
-          "word": "算",
-          "english": "to count as"
+          "word": "正常",
+          "english": "normal"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你好，你哪儿不好？",
-          "partner_en": "Hello, what's wrong?",
-          "prompt_en": "Say you feel cold and your head hurts.",
+          "partner_zh": "你的作业呢？昨天应该交。",
+          "partner_en": "Where's your homework? It was due yesterday.",
+          "prompt_en": "Say sorry, you were ill yesterday.",
           "answers_zh": [
-            "我很冷，头也疼。",
-            "我身体不好，很冷。"
+            "对不起，我昨天病了。",
+            "不好意思，昨天我病了。"
           ],
           "answers_en": [
-            "I feel cold and my head hurts.",
-            "I'm not well — I feel cold."
+            "Sorry, I was ill yesterday.",
+            "Sorry — I was ill yesterday."
           ]
         },
         {
-          "partner_zh": "我检查一下。……不算大病。",
-          "partner_en": "Let me check. … It's nothing serious.",
-          "prompt_en": "Ask if you need medicine.",
+          "partner_zh": "现在好了吗？",
+          "partner_en": "Are you better now?",
+          "prompt_en": "Say yes, much better.",
           "answers_zh": [
-            "我要吃药吗？",
-            "要吃什么药？"
+            "好多了，谢谢。",
+            "好了，谢谢老师。"
           ],
           "answers_en": [
-            "Do I need medicine?",
-            "What medicine should I take?"
+            "Much better, thanks.",
+            "Yes, thank you."
           ]
         },
         {
-          "partner_zh": "吃这个药，早上一次，晚上一次。",
-          "partner_en": "Take this — once in the morning and once in the evening.",
-          "prompt_en": "Repeat: morning and evening, once each.",
+          "partner_zh": "那你什么时候能交？",
+          "partner_en": "So when can you hand it in?",
+          "prompt_en": "Say you can hand it in today.",
           "answers_zh": [
-            "早上一次，晚上一次，对吗？",
-            "好，早上晚上都吃。"
+            "我今天就能交。",
+            "今天下午交。"
           ],
           "answers_en": [
-            "Once in the morning, once in the evening — right?",
-            "OK, morning and evening."
+            "I can hand it in today.",
+            "This afternoon."
           ]
         },
         {
-          "partner_zh": "对。多喝水，多休息。",
-          "partner_en": "That's right. Drink lots of water and rest.",
+          "partner_zh": "好。病了不能上课，很正常。",
+          "partner_en": "OK. Missing class when you're ill is perfectly normal.",
           "prompt_en": "Thank them.",
           "answers_zh": [
-            "好的，谢谢医生！",
-            "知道了，谢谢！"
+            "谢谢老师！",
+            "谢谢您。"
           ],
           "answers_en": [
-            "OK, thank you, doctor!",
-            "Got it, thanks!"
+            "Thank you!",
+            "Thank you."
           ]
         }
       ],
-      "closing_zh": "不客气，早点好！",
-      "closing_en": "You're welcome — get well soon!"
+      "closing_zh": "不客气，好好休息。",
+      "closing_en": "You're welcome. Get some rest."
     },
     {
-      "id": "2026-12-02-m2",
+      "id": "2026-12-03-m2",
       "level": 2,
-      "title": "Leaving a message",
-      "role": "公司前台",
-      "goal": "Call a company to speak to Mr Wang. He's out, so leave a message.",
+      "title": "Paying the bill",
+      "role": "服务员",
+      "goal": "Finish your meal, ask for the bill and pay.",
       "new_words": [
         {
-          "word": "留",
-          "english": "to leave (a message)"
+          "word": "算",
+          "english": "to work out (a bill)"
         },
         {
-          "word": "办",
-          "english": "to handle; to do"
+          "word": "服务",
+          "english": "service"
+        },
+        {
+          "word": "全部",
+          "english": "all"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你好，这里是公司前台。",
-          "partner_en": "Hello, front desk.",
-          "prompt_en": "Say you'd like to speak to Mr Wang.",
+          "partner_zh": "你们吃好了吗？",
+          "partner_en": "Have you finished?",
+          "prompt_en": "Say yes, and ask them to work out the bill.",
           "answers_zh": [
-            "你好，我找王先生。",
-            "请问王先生在吗？"
+            "吃好了，请算一下多少钱。",
+            "好了，算一下吧。"
           ],
           "answers_en": [
-            "Hello, I'm looking for Mr Wang.",
-            "Is Mr Wang there, please?"
+            "Yes — could you work out the bill?",
+            "Yes, the bill please."
           ]
         },
         {
-          "partner_zh": "对不起，他出去办事了。",
-          "partner_en": "Sorry, he's out on business.",
-          "prompt_en": "Ask when he'll be back.",
+          "partner_zh": "好的。全部是一百八十块。",
+          "partner_en": "Sure. That's 180 kuai altogether.",
+          "prompt_en": "Ask if you can pay by phone.",
           "answers_zh": [
-            "他什么时候回来？",
-            "他几点回来？"
+            "可以用手机吗？",
+            "我能用手机给钱吗？"
           ],
           "answers_en": [
-            "When will he be back?",
-            "What time is he back?"
+            "Can I pay by phone?",
+            "Can I pay with my phone?"
           ]
         },
         {
-          "partner_zh": "下午三点。你要留话吗？",
-          "partner_en": "Three this afternoon. Would you like to leave a message?",
-          "prompt_en": "Say yes — ask him to call you back.",
+          "partner_zh": "可以。菜好吃吗？",
+          "partner_en": "Yes. Was the food good?",
+          "prompt_en": "Say the food was delicious and the service very good.",
           "answers_zh": [
-            "好，请他给我打电话。",
-            "要，请他回来以后给我打电话。"
+            "很好吃，服务也很好。",
+            "菜很好吃，服务也不错。"
           ],
           "answers_en": [
-            "Yes — please ask him to call me.",
-            "Yes, ask him to call me when he's back."
+            "Delicious, and the service was great.",
+            "The food was lovely, and the service was good too."
           ]
         },
         {
-          "partner_zh": "好的。你叫什么名字？",
-          "partner_en": "Sure. What's your name?",
-          "prompt_en": "Give your name.",
+          "partner_zh": "谢谢！下次再来。",
+          "partner_en": "Thank you! Come again.",
+          "prompt_en": "Say you will, goodbye.",
           "answers_zh": [
-            "我叫李明。",
-            "我是李明，谢谢。"
+            "一定来，再见！",
+            "好，再见！"
           ],
           "answers_en": [
-            "I'm Li Ming.",
-            "Li Ming — thanks."
+            "We definitely will — bye!",
+            "OK, goodbye!"
           ]
         }
       ],
-      "closing_zh": "好的，我会告诉他。",
-      "closing_en": "OK, I'll let him know."
+      "closing_zh": "再见！",
+      "closing_en": "Goodbye!"
     }
   ]
 }
