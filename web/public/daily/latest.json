@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "level": 2,
   "plan": {
-    "focus_en": "刚刚 (just now) for something that has just happened: 我刚刚买了….",
+    "focus_en": "Potential complements: 装不下 (can't fit it all in), and 好像 (seem like) for comparisons.",
     "items": [
       {
         "kind": "cards",
@@ -14,353 +14,286 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 朋友的小店",
-        "ref": "2026-12-03-s2"
+        "title_en": "Read and read aloud: 包装不下了",
+        "ref": "2026-12-04-s2"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: paying the bill",
-        "ref": "2026-12-03-m2"
+        "title_en": "Guided mission: inviting a friend to a concert",
+        "ref": "2026-12-04-m2"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-03-s1",
+      "id": "2026-12-04-s1",
       "level": 2,
-      "topic": "archive fashion",
-      "title_zh": "黑色的一套",
-      "title_en": "The black suit",
+      "topic": "anime",
+      "title_zh": "电视里的歌",
+      "title_en": "The song from the show",
       "paragraphs": [
         [
           "我",
-          "刚刚",
+          "最近",
           "在",
-          "网上",
-          "买",
-          "了",
-          "一",
-          "套",
-          "老",
-          "衣服",
-          "。"
-        ],
-        [
-          "这",
-          "套",
-          "衣服",
-          "是",
-          "黑",
-          "的",
-          "，",
-          "很",
-          "有名",
-          "。"
-        ],
-        [
-          "可是",
-          "衣服",
-          "来",
-          "了",
-          "以后",
-          "，",
-          "我",
-          "发现",
-          "它",
-          "有",
-          "一点儿",
-          "小",
-          "。"
-        ],
-        [
-          "我",
-          "给",
-          "卖",
-          "衣服",
-          "的",
-          "人",
-          "打电话",
-          "。",
-          "他",
-          "说",
-          "：",
-          "“",
-          "没关系",
-          "，",
-          "你",
-          "可以",
-          "换",
-          "一",
-          "套",
-          "大",
-          "的",
-          "。",
-          "”"
-        ],
-        [
-          "现在",
-          "，",
-          "我",
-          "穿",
-          "着",
-          "大",
-          "的",
-          "，",
-          "觉得",
-          "很",
-          "好看",
-          "。",
-          "朋友",
-          "们",
-          "都",
-          "说",
-          "很",
-          "好看",
-          "。"
-        ]
-      ],
-      "translations": [
-        "I've just bought a vintage suit online.",
-        "It's black, and a famous piece.",
-        "But when it arrived, I found it was a bit small.",
-        "I phoned the seller. He said: “No problem, you can swap it for a bigger one.”",
-        "Now I'm wearing the bigger one and I think it looks great. My friends all say so too."
-      ],
-      "names": [],
-      "new_words": [
-        "刚刚",
-        "套",
-        "黑"
-      ],
-      "glossary": [
-        {
-          "word": "刚刚",
-          "english": "just (now)"
-        },
-        {
-          "word": "套",
-          "english": "(measure word for a set, a suit)"
-        },
-        {
-          "word": "黑",
-          "english": "black"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-s2",
-      "level": 2,
-      "topic": "business & finance",
-      "title_zh": "朋友的小店",
-      "title_en": "My friend's little shop",
-      "paragraphs": [
-        [
-          "我",
-          "朋友",
-          "开",
-          "了",
+          "看",
           "一",
           "个",
-          "小",
-          "店",
+          "中国",
+          "电视",
           "，",
-          "卖",
-          "茶",
-          "和",
-          "水果",
-          "。"
-        ],
-        [
-          "他",
+          "里边",
           "的",
-          "店",
-          "不",
-          "大",
-          "，",
-          "可是",
-          "服务",
-          "很",
-          "好",
+          "音乐",
+          "挺",
+          "好听",
           "。"
         ],
         [
-          "有",
-          "一",
-          "天",
-          "，",
-          "一",
-          "个",
-          "老人",
-          "来",
-          "买",
-          "水果",
-          "，",
-          "可是",
-          "没有",
-          "带",
-          "钱",
+          "电视",
+          "里",
+          "的",
+          "女孩儿",
+          "常常",
+          "唱歌",
           "。"
         ],
         [
           "我",
-          "朋友",
-          "说",
-          "：",
-          "“",
-          "没关系",
-          "，",
-          "你",
-          "下次",
-          "再",
-          "给",
-          "吧",
-          "。",
-          "”"
-        ],
-        [
-          "第二",
-          "天",
-          "，",
-          "老人",
-          "来",
-          "了",
-          "，",
-          "还",
-          "带",
-          "来",
+          "听",
           "了",
           "很",
           "多",
-          "朋友",
-          "。",
-          "他们",
-          "买",
+          "次",
+          "，",
+          "现在",
+          "我",
+          "也",
+          "会",
+          "唱",
           "了",
-          "店",
+          "。",
+          "我",
+          "早上",
+          "也",
+          "唱",
+          "，",
+          "晚上",
+          "也",
+          "唱",
+          "。"
+        ],
+        [
+          "昨天",
+          "，",
+          "我",
+          "在",
+          "家",
+          "唱",
+          "，",
+          "弟弟",
+          "说",
+          "：",
+          "“",
+          "你",
+          "好像",
+          "电视",
           "里",
-          "全部",
           "的",
-          "水果",
+          "女孩儿",
+          "！",
+          "”"
+        ],
+        [
+          "我",
+          "很",
+          "高兴",
+          "。",
+          "唱歌",
+          "也",
+          "能",
+          "学",
+          "中文",
           "！"
         ]
       ],
       "translations": [
-        "My friend opened a little shop selling tea and fruit.",
-        "The shop isn't big, but the service is great.",
-        "One day an old man came to buy fruit, but he hadn't brought any money.",
-        "My friend said: “Don't worry, pay me next time.”",
-        "The next day the old man came back and brought lots of friends. They bought all the fruit in the shop!"
+        "Lately I've been watching a Chinese show, and the music in it is really good.",
+        "The girl in the show often sings.",
+        "I've listened loads of times, and now I can sing it too. I sing in the morning and in the evening.",
+        "Yesterday I was singing at home, and my little brother said: “You sound just like the girl on TV!”",
+        "I was really happy. You can learn Chinese by singing too!"
       ],
       "names": [],
       "new_words": [
-        "店",
-        "服务",
-        "全部"
+        "音乐",
+        "挺",
+        "好像"
       ],
       "glossary": [
         {
-          "word": "店",
-          "english": "shop"
+          "word": "音乐",
+          "english": "music"
         },
         {
-          "word": "服务",
-          "english": "service"
+          "word": "挺",
+          "english": "quite; pretty"
         },
         {
-          "word": "全部",
-          "english": "all"
+          "word": "好像",
+          "english": "to seem like; to be like"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-s2",
+      "level": 2,
+      "topic": "travel",
+      "title_zh": "包装不下了",
+      "title_en": "The bag won't close",
+      "paragraphs": [
+        [
+          "上",
+          "个",
+          "星期",
+          "，",
+          "我",
+          "去",
+          "北京",
+          "玩",
+          "了",
+          "五",
+          "天",
+          "。"
+        ],
+        [
+          "我",
+          "买",
+          "了",
+          "很",
+          "多",
+          "东西",
+          "：",
+          "茶",
+          "、",
+          "衣服",
+          "、",
+          "书",
+          "……",
+          "都",
+          "是",
+          "送",
+          "给",
+          "家人",
+          "的",
+          "。"
+        ],
+        [
+          "回家",
+          "的",
+          "时候",
+          "，",
+          "我",
+          "的",
+          "包",
+          "装",
+          "不",
+          "下",
+          "了",
+          "！",
+          "我",
+          "没有",
+          "想到",
+          "会",
+          "买",
+          "这么",
+          "多",
+          "。"
+        ],
+        [
+          "朋友",
+          "说",
+          "：",
+          "“",
+          "我",
+          "的",
+          "包",
+          "很",
+          "大",
+          "，",
+          "我",
+          "愿意",
+          "帮",
+          "你",
+          "带",
+          "。",
+          "”"
+        ],
+        [
+          "最后",
+          "，",
+          "我们",
+          "两",
+          "个",
+          "人",
+          "拿",
+          "着",
+          "很",
+          "多",
+          "东西",
+          "坐",
+          "飞机",
+          "回家",
+          "了",
+          "。"
+        ]
+      ],
+      "translations": [
+        "Last week I went to Beijing for five days.",
+        "I bought loads of things: tea, clothes, books… all presents for my family.",
+        "When it was time to go home, I couldn't fit it all in my bag! I never thought I'd buy so much.",
+        "My friend said: “My bag's big — I'm happy to carry some for you.”",
+        "In the end the two of us flew home laden with stuff."
+      ],
+      "names": [
+        "北京"
+      ],
+      "new_words": [
+        "装",
+        "想到",
+        "愿意"
+      ],
+      "glossary": [
+        {
+          "word": "北京",
+          "english": "Beijing"
+        },
+        {
+          "word": "装",
+          "english": "to pack; to hold"
+        },
+        {
+          "word": "想到",
+          "english": "to expect; to think of"
+        },
+        {
+          "word": "愿意",
+          "english": "to be willing"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-03-m1",
+      "id": "2026-12-04-m1",
       "level": 2,
-      "title": "Handing in work late",
-      "role": "老师",
-      "goal": "Explain to your teacher why you're handing your work in a day late.",
+      "title": "Buying fruit",
+      "role": "卖水果的",
+      "goal": "Buy fruit at a market stall and ask how it's sold.",
       "new_words": [
         {
-          "word": "交",
-          "english": "to hand in"
-        },
-        {
-          "word": "正常",
-          "english": "normal"
-        }
-      ],
-      "steps": [
-        {
-          "partner_zh": "你的作业呢？昨天应该交。",
-          "partner_en": "Where's your homework? It was due yesterday.",
-          "prompt_en": "Say sorry, you were ill yesterday.",
-          "answers_zh": [
-            "对不起，我昨天病了。",
-            "不好意思，昨天我病了。"
-          ],
-          "answers_en": [
-            "Sorry, I was ill yesterday.",
-            "Sorry — I was ill yesterday."
-          ]
-        },
-        {
-          "partner_zh": "现在好了吗？",
-          "partner_en": "Are you better now?",
-          "prompt_en": "Say yes, much better.",
-          "answers_zh": [
-            "好多了，谢谢。",
-            "好了，谢谢老师。"
-          ],
-          "answers_en": [
-            "Much better, thanks.",
-            "Yes, thank you."
-          ]
-        },
-        {
-          "partner_zh": "那你什么时候能交？",
-          "partner_en": "So when can you hand it in?",
-          "prompt_en": "Say you can hand it in today.",
-          "answers_zh": [
-            "我今天就能交。",
-            "今天下午交。"
-          ],
-          "answers_en": [
-            "I can hand it in today.",
-            "This afternoon."
-          ]
-        },
-        {
-          "partner_zh": "好。病了不能上课，很正常。",
-          "partner_en": "OK. Missing class when you're ill is perfectly normal.",
-          "prompt_en": "Thank them.",
-          "answers_zh": [
-            "谢谢老师！",
-            "谢谢您。"
-          ],
-          "answers_en": [
-            "Thank you!",
-            "Thank you."
-          ]
-        }
-      ],
-      "closing_zh": "不客气，好好休息。",
-      "closing_en": "You're welcome. Get some rest."
-    },
-    {
-      "id": "2026-12-03-m2",
-      "level": 2,
-      "title": "Paying the bill",
-      "role": "服务员",
-      "goal": "Finish your meal, ask for the bill and pay.",
-      "new_words": [
-        {
-          "word": "算",
-          "english": "to work out (a bill)"
-        },
-        {
-          "word": "服务",
-          "english": "service"
+          "word": "克",
+          "english": "gram"
         },
         {
           "word": "全部",
@@ -369,60 +302,137 @@
       ],
       "steps": [
         {
-          "partner_zh": "你们吃好了吗？",
-          "partner_en": "Have you finished?",
-          "prompt_en": "Say yes, and ask them to work out the bill.",
+          "partner_zh": "你好，要什么？",
+          "partner_en": "Hi, what would you like?",
+          "prompt_en": "Ask how much this fruit is.",
           "answers_zh": [
-            "吃好了，请算一下多少钱。",
-            "好了，算一下吧。"
+            "这个水果怎么卖？",
+            "这个多少钱？"
           ],
           "answers_en": [
-            "Yes — could you work out the bill?",
-            "Yes, the bill please."
+            "How much is this fruit?",
+            "How much is this?"
           ]
         },
         {
-          "partner_zh": "好的。全部是一百八十块。",
-          "partner_en": "Sure. That's 180 kuai altogether.",
-          "prompt_en": "Ask if you can pay by phone.",
+          "partner_zh": "五百克十块。",
+          "partner_en": "Ten kuai for five hundred grams.",
+          "prompt_en": "Say you'd like five hundred grams.",
           "answers_zh": [
-            "可以用手机吗？",
-            "我能用手机给钱吗？"
+            "我要五百克。",
+            "来五百克吧。"
           ],
           "answers_en": [
-            "Can I pay by phone?",
-            "Can I pay with my phone?"
+            "Five hundred grams, please.",
+            "I'll have five hundred grams."
           ]
         },
         {
-          "partner_zh": "可以。菜好吃吗？",
-          "partner_en": "Yes. Was the food good?",
-          "prompt_en": "Say the food was delicious and the service very good.",
+          "partner_zh": "好。还要别的吗？",
+          "partner_en": "Sure. Anything else?",
+          "prompt_en": "Ask how much for all of these.",
           "answers_zh": [
-            "很好吃，服务也很好。",
-            "菜很好吃，服务也不错。"
+            "这些全部多少钱？",
+            "全部要多少钱？"
           ],
           "answers_en": [
-            "Delicious, and the service was great.",
-            "The food was lovely, and the service was good too."
+            "How much for all of these?",
+            "How much for the lot?"
           ]
         },
         {
-          "partner_zh": "谢谢！下次再来。",
-          "partner_en": "Thank you! Come again.",
-          "prompt_en": "Say you will, goodbye.",
+          "partner_zh": "全部给你，三十块。",
+          "partner_en": "You can have the lot for thirty.",
+          "prompt_en": "Say OK, you'll take them all.",
           "answers_zh": [
-            "一定来，再见！",
-            "好，再见！"
+            "好，全部要了。",
+            "可以，我都要。"
           ],
           "answers_en": [
-            "We definitely will — bye!",
-            "OK, goodbye!"
+            "OK, I'll take them all.",
+            "Fine, I'll have them all."
           ]
         }
       ],
-      "closing_zh": "再见！",
-      "closing_en": "Goodbye!"
+      "closing_zh": "谢谢！欢迎再来！",
+      "closing_en": "Thanks — come again!"
+    },
+    {
+      "id": "2026-12-04-m2",
+      "level": 2,
+      "title": "Inviting a friend to a concert",
+      "role": "朋友",
+      "goal": "You've got two concert tickets. Invite your friend.",
+      "new_words": [
+        {
+          "word": "音乐",
+          "english": "music"
+        },
+        {
+          "word": "愿意",
+          "english": "to be willing; would like"
+        },
+        {
+          "word": "挺",
+          "english": "quite; pretty"
+        }
+      ],
+      "steps": [
+        {
+          "partner_zh": "你手里拿的是什么？",
+          "partner_en": "What's that in your hand?",
+          "prompt_en": "Say they're two music tickets.",
+          "answers_zh": [
+            "两张音乐的票。",
+            "是两张票，听音乐的。"
+          ],
+          "answers_en": [
+            "Two concert tickets.",
+            "Two tickets for a concert."
+          ]
+        },
+        {
+          "partner_zh": "是吗？什么音乐？",
+          "partner_en": "Really? What kind of music?",
+          "prompt_en": "Say Chinese music — and ask if they'd like to come.",
+          "answers_zh": [
+            "中国音乐。你愿意和我一起去吗？",
+            "中国的。你愿意去吗？"
+          ],
+          "answers_en": [
+            "Chinese music. Would you like to come with me?",
+            "Chinese. Would you like to go?"
+          ]
+        },
+        {
+          "partner_zh": "愿意！什么时候？",
+          "partner_en": "I'd love to! When is it?",
+          "prompt_en": "Say this Sunday evening at seven.",
+          "answers_zh": [
+            "星期天晚上七点。",
+            "这个星期天，晚上七点。"
+          ],
+          "answers_en": [
+            "Sunday evening at seven.",
+            "This Sunday, seven in the evening."
+          ]
+        },
+        {
+          "partner_zh": "挺好的！我们在哪儿见？",
+          "partner_en": "Sounds great! Where shall we meet?",
+          "prompt_en": "Say at the entrance at half six.",
+          "answers_zh": [
+            "六点半在门口见。",
+            "门口见，六点半。"
+          ],
+          "answers_en": [
+            "Meet at the entrance at half six.",
+            "At the entrance, half six."
+          ]
+        }
+      ],
+      "closing_zh": "好，星期天见！",
+      "closing_en": "OK, see you Sunday!"
     }
   ]
 }
