@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "level": 2,
   "plan": {
-    "focus_en": "往 + direction for movement: 往前跑 (run forwards), 往左走 (go left).",
+    "focus_en": "原来 for a discovery (so it turns out…): 原来，这两件衣服….",
     "items": [
       {
         "kind": "cards",
@@ -14,291 +14,291 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 奶奶家的老照片",
-        "ref": "2026-12-05-s2"
+        "title_en": "Read and read aloud: 两件衣服的故事",
+        "ref": "2026-12-06-s1"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: taking a photo for someone",
-        "ref": "2026-12-05-m1"
+        "title_en": "Guided mission: at the bank",
+        "ref": "2026-12-06-m1"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-05-s1",
+      "id": "2026-12-06-s1",
       "level": 2,
-      "topic": "football",
-      "title_zh": "新同学",
-      "title_en": "The new kid",
+      "topic": "archive fashion",
+      "title_zh": "两件衣服的故事",
+      "title_en": "The story of two jackets",
       "paragraphs": [
         [
-          "我们",
-          "队",
+          "我",
+          "有",
+          "两",
+          "件",
+          "老",
+          "衣服",
+          "，",
+          "它们",
+          "都",
+          "很",
+          "好看",
+          "。"
+        ],
+        [
+          "一",
+          "件",
+          "是",
+          "黑",
+          "的",
+          "，",
+          "一",
+          "件",
+          "是",
+          "白",
+          "的",
+          "。",
+          "黑",
+          "的",
+          "是",
+          "我",
+          "最",
+          "喜欢",
+          "的",
+          "。"
+        ],
+        [
           "有",
           "一",
+          "天",
+          "，",
+          "卖",
+          "衣服",
+          "的",
+          "人",
+          "给",
+          "我",
+          "讲",
+          "了",
+          "它们",
+          "的",
+          "故事",
+          "。"
+        ],
+        [
+          "原来",
+          "，",
+          "这",
+          "两",
+          "件",
+          "衣服",
+          "是",
+          "一",
           "个",
-          "新",
-          "同学",
-          "，",
-          "他",
-          "打球",
-          "打",
-          "得",
           "很",
-          "好",
-          "。"
+          "有名",
+          "的",
+          "人",
+          "穿",
+          "过",
+          "的",
+          "！"
         ],
         [
-          "他",
-          "往",
-          "前",
-          "跑",
-          "得",
+          "我",
+          "听",
+          "了",
           "很",
-          "快",
-          "，",
-          "大家",
-          "都",
-          "想",
-          "像",
-          "他",
-          "那样",
-          "打",
-          "。"
-        ],
-        [
-          "我",
-          "问",
-          "他",
-          "：",
-          "“",
-          "你",
-          "能",
-          "教",
-          "我",
-          "吗",
-          "？",
-          "”",
-          "他",
-          "说",
-          "：",
-          "“",
-          "可以",
-          "！",
-          "”"
-        ],
-        [
-          "他",
-          "常常",
-          "和",
-          "我",
-          "一起",
-          "跑",
-          "，",
-          "早上",
-          "跑",
-          "，",
-          "晚上",
-          "也",
-          "跑",
+          "高兴",
           "。",
-          "他",
-          "说",
-          "：",
-          "“",
-          "你",
-          "一定",
-          "能",
-          "行",
-          "！",
-          "”"
-        ],
-        [
           "现在",
           "，",
           "我",
-          "也",
-          "跑",
-          "得",
-          "很",
-          "快",
+          "更",
+          "爱",
+          "它们",
           "了",
           "。",
-          "我",
+          "朋友",
+          "们",
+          "也",
+          "都",
           "很",
-          "感谢",
-          "他",
+          "喜欢",
           "。"
         ]
       ],
       "translations": [
-        "There's a new kid on our team who's really good at football.",
-        "He runs forward really fast, and everyone wants to play like him.",
-        "I asked him: “Can you teach me?” He said: “Sure!”",
-        "He often runs with me — in the mornings and the evenings too. He said: “You can definitely do it!”",
-        "Now I'm fast as well. I'm really grateful to him."
+        "I've got two vintage jackets, and they both look great.",
+        "One is black and one is white. The black one's my favourite.",
+        "One day the seller told me their story.",
+        "It turns out both jackets were worn by someone really famous!",
+        "I was thrilled to hear it. Now I love them even more. My friends love them too."
       ],
       "names": [],
       "new_words": [
-        "往",
-        "那样",
-        "感谢"
+        "它们",
+        "故事",
+        "原来"
       ],
       "glossary": [
         {
-          "word": "往",
-          "english": "towards"
+          "word": "它们",
+          "english": "they; them (things)"
         },
         {
-          "word": "那样",
-          "english": "like that"
+          "word": "故事",
+          "english": "story"
         },
         {
-          "word": "感谢",
-          "english": "to be grateful to"
+          "word": "原来",
+          "english": "so it turns out"
         }
       ]
     },
     {
-      "id": "2026-12-05-s2",
+      "id": "2026-12-06-s2",
       "level": 2,
-      "topic": "daily life",
-      "title_zh": "奶奶家的老照片",
-      "title_en": "Old photos at Grandma's",
+      "topic": "business & finance",
+      "title_zh": "第一次去银行",
+      "title_en": "My first trip to the bank",
       "paragraphs": [
+        [
+          "我",
+          "是",
+          "大学生",
+          "，",
+          "我",
+          "想",
+          "学",
+          "怎么",
+          "用",
+          "钱",
+          "。"
+        ],
         [
           "今天",
           "，",
           "我",
-          "在",
-          "奶奶",
-          "家",
-          "看到",
-          "了",
+          "第一",
+          "次",
+          "去",
+          "银行",
+          "。",
+          "银行",
+          "的",
+          "人",
           "很",
           "多",
-          "老",
-          "照片",
-          "。"
-        ],
-        [
-          "其中",
-          "有",
-          "一",
-          "个",
-          "不",
-          "太",
-          "清楚",
           "，",
-          "里边",
-          "有",
-          "一",
+          "我",
+          "等",
+          "了",
+          "半",
           "个",
-          "小",
-          "男孩儿",
+          "小时",
           "。"
         ],
         [
+          "一",
+          "个",
+          "女",
+          "的",
+          "帮",
           "我",
-          "问",
-          "奶奶",
-          "：",
-          "“",
-          "他",
-          "是",
-          "谁",
-          "？",
-          "”",
-          "奶奶",
-          "笑",
-          "着",
+          "开",
+          "了",
+          "一",
+          "个",
+          "卡",
+          "。",
+          "她",
+          "说话",
+          "很",
+          "快",
+          "，",
+          "我",
+          "听",
+          "了",
+          "两",
+          "次",
+          "。"
+        ],
+        [
+          "她",
           "说",
           "：",
           "“",
-          "是",
           "你",
-          "爸爸",
-          "！",
+          "不",
+          "用",
+          "的",
+          "钱",
+          "，",
+          "可以",
+          "放",
+          "在",
+          "银行",
+          "里",
+          "。",
           "”"
         ],
         [
+          "回家",
+          "的",
+          "路",
+          "上",
+          "，",
           "我",
-          "感到",
           "很",
-          "好玩儿",
+          "高兴",
           "。",
-          "爸爸",
-          "以前",
-          "也",
-          "是",
-          "一",
-          "个",
-          "小",
-          "男孩儿",
-          "！"
-        ],
-        [
-          "晚上",
-          "，",
           "我",
-          "给",
-          "爸爸",
-          "看",
+          "觉得",
+          "我",
+          "学",
+          "到",
           "了",
-          "照片",
-          "，",
-          "他",
-          "也",
-          "笑",
-          "了",
-          "。"
+          "很",
+          "多",
+          "！"
         ]
       ],
       "translations": [
-        "Today I saw lots of old photos at Grandma's.",
-        "One of them was a bit blurry, with a little boy in it.",
-        "I asked Grandma: “Who's he?” She laughed and said: “That's your dad!”",
-        "I found it really funny. Dad used to be a little boy too!",
-        "In the evening I showed Dad the photo, and he laughed too."
+        "I'm a university student, and I want to learn how to manage money.",
+        "Today I went to a bank for the first time. It was busy, and I waited half an hour.",
+        "A woman helped me open an account. She talked fast, so I had to hear it twice.",
+        "She said: “Money you're not using, you can keep in the bank.”",
+        "On the way home I felt really pleased. I feel like I learned a lot!"
       ],
       "names": [],
       "new_words": [
-        "照片",
-        "清楚",
-        "感到"
+        "银行"
       ],
       "glossary": [
         {
-          "word": "照片",
-          "english": "photo"
-        },
-        {
-          "word": "清楚",
-          "english": "clear"
-        },
-        {
-          "word": "感到",
-          "english": "to feel"
+          "word": "银行",
+          "english": "bank"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-05-m1",
+      "id": "2026-12-06-m1",
       "level": 2,
-      "title": "Taking a photo for someone",
-      "role": "游客",
-      "goal": "A tourist asks you to take their photo. Help them get a good shot.",
+      "title": "At the bank",
+      "role": "银行的人",
+      "goal": "Open a bank account at the counter.",
       "new_words": [
+        {
+          "word": "银行",
+          "english": "bank"
+        },
         {
           "word": "照片",
           "english": "photo"
-        },
-        {
-          "word": "往",
-          "english": "towards"
         },
         {
           "word": "清楚",
@@ -307,137 +307,137 @@
       ],
       "steps": [
         {
-          "partner_zh": "你好，你能帮我们照一张照片吗？",
-          "partner_en": "Hi, could you take a photo of us?",
-          "prompt_en": "Say sure, no problem.",
+          "partner_zh": "你好，要办什么？",
+          "partner_en": "Hello, what can I do for you?",
+          "prompt_en": "Say you'd like to open a bank card.",
           "answers_zh": [
-            "可以，没问题。",
-            "好的，给我吧。"
+            "我想开一个银行卡。",
+            "我要开一个卡。"
           ],
           "answers_en": [
-            "Sure, no problem.",
-            "OK, give it here."
+            "I'd like to open a bank account.",
+            "I want to get a card."
           ]
         },
         {
-          "partner_zh": "后边的山也要照上。",
-          "partner_en": "Get the mountain behind us in too.",
-          "prompt_en": "Ask them to move a bit to the left.",
+          "partner_zh": "好的。请给我看一下你的学生卡。",
+          "partner_en": "Sure. Please show me your student card.",
+          "prompt_en": "Say here you go.",
           "answers_zh": [
-            "你们往左走一点儿。",
-            "请往左一点儿。"
+            "给你。",
+            "在这儿。"
           ],
           "answers_en": [
-            "Move a bit to the left.",
-            "A little to the left, please."
+            "Here you go.",
+            "Here it is."
           ]
         },
         {
-          "partner_zh": "这样可以吗？",
-          "partner_en": "Is this OK?",
-          "prompt_en": "Say good, one, two, three!",
+          "partner_zh": "这张照片不太清楚。",
+          "partner_en": "This photo isn't very clear.",
+          "prompt_en": "Say it's an old photo — ask if that's OK.",
           "answers_zh": [
-            "好！一、二、三！",
-            "很好，一、二、三！"
+            "这是以前的照片，可以吗？",
+            "照片有点儿老，行吗？"
           ],
           "answers_en": [
-            "Good! One, two, three!",
-            "Great — one, two, three!"
+            "It's an old photo — is that OK?",
+            "The photo's a bit old — will it do?"
           ]
         },
         {
-          "partner_zh": "照得清楚吗？",
-          "partner_en": "Is it clear?",
-          "prompt_en": "Say yes, very clear — and it looks great.",
+          "partner_zh": "可以。请在这里写你的名字。",
+          "partner_en": "It's fine. Please write your name here.",
+          "prompt_en": "Say OK, and ask if that's everything.",
           "answers_zh": [
-            "很清楚，也很好看！",
-            "清楚，你们看看。"
+            "好的。这样就可以了吗？",
+            "写好了，就这样吗？"
           ],
           "answers_en": [
-            "Very clear, and it looks great!",
-            "Yes — have a look."
+            "OK. Is that it?",
+            "Done — is that everything?"
           ]
         }
       ],
-      "closing_zh": "太好了，谢谢你！",
-      "closing_en": "Brilliant, thank you!"
+      "closing_zh": "对，你的卡好了！",
+      "closing_en": "Yes — your card's ready!"
     },
     {
-      "id": "2026-12-05-m2",
+      "id": "2026-12-06-m2",
       "level": 2,
-      "title": "Is this seat taken?",
-      "role": "坐火车的人",
-      "goal": "On a busy train, ask if a seat is free and chat with the person next to you.",
+      "title": "Drinks with friends",
+      "role": "服务员",
+      "goal": "Get a table for your group and order drinks.",
       "new_words": [
         {
           "word": "座",
           "english": "seat"
         },
         {
-          "word": "好像",
-          "english": "to seem"
+          "word": "酒",
+          "english": "alcohol; wine"
         },
         {
-          "word": "感谢",
-          "english": "to thank"
+          "word": "那样",
+          "english": "like that"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你好。",
-          "partner_en": "Hello. (A passenger is sitting by the window.)",
-          "prompt_en": "Ask if anyone is sitting in this seat.",
+          "partner_zh": "你们好！几位？",
+          "partner_en": "Hi! How many?",
+          "prompt_en": "Say four — and ask to sit over there.",
           "answers_zh": [
-            "请问，这个座有人吗？",
-            "你好，这里有人坐吗？"
+            "四位。我们想坐那边的座。",
+            "四个人，我们坐那边，可以吗？"
           ],
           "answers_en": [
-            "Excuse me, is this seat taken?",
-            "Hi, is anyone sitting here?"
+            "Four. We'd like to sit over there.",
+            "Four of us — can we sit over there?"
           ]
         },
         {
-          "partner_zh": "没有人，你坐吧。",
-          "partner_en": "No one — go ahead.",
-          "prompt_en": "Thank them.",
+          "partner_zh": "可以，请坐。喝什么？",
+          "partner_en": "Sure, have a seat. What would you like to drink?",
+          "prompt_en": "Ask what they have.",
           "answers_zh": [
-            "感谢！",
-            "谢谢你！"
+            "你们有什么？",
+            "有什么喝的？"
           ],
           "answers_en": [
-            "Thanks very much!",
-            "Thank you!"
+            "What have you got?",
+            "What drinks are there?"
           ]
         },
         {
-          "partner_zh": "你去哪儿？",
-          "partner_en": "Where are you heading?",
-          "prompt_en": "Say Beijing.",
+          "partner_zh": "有茶，有酒，也有水果做的。",
+          "partner_en": "We've got tea, alcohol, and fruit drinks.",
+          "prompt_en": "Say you don't drink alcohol — you'll have tea.",
           "answers_zh": [
-            "我去北京。",
-            "去北京。"
+            "我不喝酒，要一杯茶。",
+            "我喝茶吧。"
           ],
           "answers_en": [
-            "I'm going to Beijing.",
-            "Beijing."
+            "I don't drink — a tea for me.",
+            "I'll have tea."
           ]
         },
         {
-          "partner_zh": "我也是。火车好像晚了一点儿。",
-          "partner_en": "Me too. The train seems to be running a bit late.",
-          "prompt_en": "Say no problem, you're not in a hurry.",
+          "partner_zh": "他们三位要什么？",
+          "partner_en": "And the other three?",
+          "prompt_en": "Say the same as you.",
           "answers_zh": [
-            "没关系，我不着急。",
-            "没事儿，晚一点儿也行。"
+            "和我一样，四杯茶。",
+            "也那样，都要茶。"
           ],
           "answers_en": [
-            "That's fine, I'm not in a rush.",
-            "No worries, a bit late is fine."
+            "Same as me — four teas.",
+            "The same — tea all round."
           ]
         }
       ],
-      "closing_zh": "那我们一起聊聊吧。",
-      "closing_en": "Let's have a chat, then."
+      "closing_zh": "好的，四杯茶，马上来！",
+      "closing_en": "Right — four teas, coming up!"
     }
   ]
 }
