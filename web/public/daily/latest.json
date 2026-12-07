@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "level": 2,
   "plan": {
-    "focus_en": "原来 for a discovery (so it turns out…): 原来，这两件衣服….",
+    "focus_en": "一般 (usually) vs what actually happened; 原来 for a surprise discovery.",
     "items": [
       {
         "kind": "cards",
@@ -14,430 +14,432 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 两件衣服的故事",
-        "ref": "2026-12-06-s1"
+        "title_en": "Read and read aloud: 停了两个小时的火车",
+        "ref": "2026-12-07-s2"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: at the bank",
-        "ref": "2026-12-06-m1"
+        "title_en": "Guided mission: visiting a friend's home",
+        "ref": "2026-12-07-m1"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-06-s1",
+      "id": "2026-12-07-s1",
       "level": 2,
-      "topic": "archive fashion",
-      "title_zh": "两件衣服的故事",
-      "title_en": "The story of two jackets",
+      "topic": "anime",
+      "title_zh": "找家的小狗",
+      "title_en": "The little dog looking for home",
       "paragraphs": [
         [
           "我",
-          "有",
-          "两",
-          "件",
-          "老",
-          "衣服",
-          "，",
-          "它们",
-          "都",
-          "很",
-          "好看",
-          "。"
-        ],
-        [
-          "一",
-          "件",
-          "是",
-          "黑",
-          "的",
-          "，",
-          "一",
-          "件",
-          "是",
-          "白",
-          "的",
-          "。",
-          "黑",
-          "的",
-          "是",
-          "我",
-          "最",
-          "喜欢",
-          "的",
-          "。"
-        ],
-        [
-          "有",
-          "一",
-          "天",
-          "，",
-          "卖",
-          "衣服",
-          "的",
-          "人",
-          "给",
-          "我",
-          "讲",
-          "了",
-          "它们",
-          "的",
-          "故事",
-          "。"
-        ],
-        [
-          "原来",
-          "，",
-          "这",
-          "两",
-          "件",
-          "衣服",
-          "是",
+          "最近",
+          "在",
+          "看",
           "一",
           "个",
-          "很",
-          "有名",
-          "的",
-          "人",
-          "穿",
-          "过",
-          "的",
-          "！"
+          "中国",
+          "电视",
+          "，",
+          "里边",
+          "有",
+          "一",
+          "只",
+          "小",
+          "狗",
+          "。"
         ],
         [
-          "我",
-          "听",
+          "它",
+          "的",
+          "眼睛",
+          "很",
+          "大",
+          "，",
+          "非常",
+          "可爱",
+          "。"
+        ],
+        [
+          "这",
+          "个",
+          "故事",
+          "说",
+          "的",
+          "是",
+          "小",
+          "狗",
+          "找",
+          "家",
+          "的",
+          "事",
+          "。"
+        ],
+        [
+          "它",
+          "走",
           "了",
+          "很",
+          "远",
+          "的",
+          "路",
+          "，",
+          "最后",
+          "找",
+          "到",
+          "了",
+          "它",
+          "的",
+          "家人",
+          "。",
+          "它",
+          "很",
+          "累",
+          "，",
+          "也",
+          "很",
+          "饿",
+          "，",
+          "可是",
+          "它",
+          "一直",
+          "往",
+          "前",
+          "走",
+          "。"
+        ],
+        [
+          "看",
+          "到",
+          "最后",
+          "，",
+          "我",
+          "感到",
           "很",
           "高兴",
           "。",
-          "现在",
-          "，",
+          "明天",
           "我",
-          "更",
-          "爱",
-          "它们",
-          "了",
-          "。",
-          "朋友",
-          "们",
-          "也",
-          "都",
-          "很",
-          "喜欢",
+          "还",
+          "要",
+          "看",
           "。"
         ]
       ],
       "translations": [
-        "I've got two vintage jackets, and they both look great.",
-        "One is black and one is white. The black one's my favourite.",
-        "One day the seller told me their story.",
-        "It turns out both jackets were worn by someone really famous!",
-        "I was thrilled to hear it. Now I love them even more. My friends love them too."
+        "Lately I've been watching a Chinese show with a little dog in it.",
+        "It has huge eyes and it's incredibly cute.",
+        "The story is about the little dog looking for its home.",
+        "It walks a long, long way and finally finds its family. It's tired and hungry, but it keeps going.",
+        "When I got to the end I felt really happy. I'm watching more tomorrow."
       ],
       "names": [],
       "new_words": [
-        "它们",
-        "故事",
-        "原来"
+        "眼睛",
+        "可爱",
+        "故事"
       ],
       "glossary": [
         {
-          "word": "它们",
-          "english": "they; them (things)"
+          "word": "眼睛",
+          "english": "eyes"
+        },
+        {
+          "word": "可爱",
+          "english": "cute"
         },
         {
           "word": "故事",
           "english": "story"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-s2",
+      "level": 2,
+      "topic": "travel",
+      "title_zh": "停了两个小时的火车",
+      "title_en": "The train that stopped for two hours",
+      "paragraphs": [
+        [
+          "上",
+          "个",
+          "星期",
+          "，",
+          "我",
+          "和",
+          "朋友",
+          "坐",
+          "火车",
+          "去",
+          "一",
+          "个",
+          "小",
+          "地方",
+          "。"
+        ],
+        [
+          "一般",
+          "，",
+          "火车",
+          "三",
+          "个",
+          "小时",
+          "就",
+          "到",
+          "了",
+          "。",
+          "可是",
+          "那",
+          "天",
+          "下",
+          "大",
+          "雨",
+          "，",
+          "火车",
+          "停",
+          "了",
+          "两",
+          "个",
+          "小时",
+          "。"
+        ],
+        [
+          "到",
+          "了",
+          "以后",
+          "，",
+          "一",
+          "个",
+          "老人",
+          "在",
+          "火车站",
+          "门口",
+          "说",
+          "：",
+          "“",
+          "欢迎",
+          "！",
+          "你们",
+          "累",
+          "了",
+          "吧",
+          "？",
+          "”"
+        ],
+        [
+          "原来",
+          "，",
+          "他",
+          "一直",
+          "在",
+          "等",
+          "我们",
+          "。"
+        ],
+        [
+          "他",
+          "给",
+          "我们",
+          "做",
+          "了",
+          "面条儿",
+          "。",
+          "我",
+          "觉得",
+          "这",
+          "是",
+          "最",
+          "好吃",
+          "的",
+          "面条儿",
+          "。"
+        ]
+      ],
+      "translations": [
+        "Last week my friend and I took the train to a small town.",
+        "Usually the train gets there in three hours. But that day it poured with rain, and the train stopped for two hours.",
+        "When we arrived, an old man at the station entrance said: “Welcome! You must be tired!”",
+        "It turned out he'd been waiting for us the whole time.",
+        "He made us noodles. I think they were the best noodles ever."
+      ],
+      "names": [],
+      "new_words": [
+        "一般",
+        "欢迎",
+        "原来"
+      ],
+      "glossary": [
+        {
+          "word": "一般",
+          "english": "usually"
+        },
+        {
+          "word": "欢迎",
+          "english": "welcome"
         },
         {
           "word": "原来",
           "english": "so it turns out"
         }
       ]
-    },
-    {
-      "id": "2026-12-06-s2",
-      "level": 2,
-      "topic": "business & finance",
-      "title_zh": "第一次去银行",
-      "title_en": "My first trip to the bank",
-      "paragraphs": [
-        [
-          "我",
-          "是",
-          "大学生",
-          "，",
-          "我",
-          "想",
-          "学",
-          "怎么",
-          "用",
-          "钱",
-          "。"
-        ],
-        [
-          "今天",
-          "，",
-          "我",
-          "第一",
-          "次",
-          "去",
-          "银行",
-          "。",
-          "银行",
-          "的",
-          "人",
-          "很",
-          "多",
-          "，",
-          "我",
-          "等",
-          "了",
-          "半",
-          "个",
-          "小时",
-          "。"
-        ],
-        [
-          "一",
-          "个",
-          "女",
-          "的",
-          "帮",
-          "我",
-          "开",
-          "了",
-          "一",
-          "个",
-          "卡",
-          "。",
-          "她",
-          "说话",
-          "很",
-          "快",
-          "，",
-          "我",
-          "听",
-          "了",
-          "两",
-          "次",
-          "。"
-        ],
-        [
-          "她",
-          "说",
-          "：",
-          "“",
-          "你",
-          "不",
-          "用",
-          "的",
-          "钱",
-          "，",
-          "可以",
-          "放",
-          "在",
-          "银行",
-          "里",
-          "。",
-          "”"
-        ],
-        [
-          "回家",
-          "的",
-          "路",
-          "上",
-          "，",
-          "我",
-          "很",
-          "高兴",
-          "。",
-          "我",
-          "觉得",
-          "我",
-          "学",
-          "到",
-          "了",
-          "很",
-          "多",
-          "！"
-        ]
-      ],
-      "translations": [
-        "I'm a university student, and I want to learn how to manage money.",
-        "Today I went to a bank for the first time. It was busy, and I waited half an hour.",
-        "A woman helped me open an account. She talked fast, so I had to hear it twice.",
-        "She said: “Money you're not using, you can keep in the bank.”",
-        "On the way home I felt really pleased. I feel like I learned a lot!"
-      ],
-      "names": [],
-      "new_words": [
-        "银行"
-      ],
-      "glossary": [
-        {
-          "word": "银行",
-          "english": "bank"
-        }
-      ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-06-m1",
+      "id": "2026-12-07-m1",
       "level": 2,
-      "title": "At the bank",
-      "role": "银行的人",
-      "goal": "Open a bank account at the counter.",
+      "title": "Visiting a friend's home",
+      "role": "朋友的妈妈",
+      "goal": "You visit a friend's home for the first time and meet their mum (and their dog).",
       "new_words": [
         {
-          "word": "银行",
-          "english": "bank"
+          "word": "欢迎",
+          "english": "welcome"
         },
         {
-          "word": "照片",
-          "english": "photo"
+          "word": "可爱",
+          "english": "cute"
         },
         {
-          "word": "清楚",
-          "english": "clear"
+          "word": "眼睛",
+          "english": "eyes"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你好，要办什么？",
-          "partner_en": "Hello, what can I do for you?",
-          "prompt_en": "Say you'd like to open a bank card.",
+          "partner_zh": "你好！欢迎你来我们家！",
+          "partner_en": "Hello! Welcome to our home!",
+          "prompt_en": "Say hello, and thank her.",
           "answers_zh": [
-            "我想开一个银行卡。",
-            "我要开一个卡。"
+            "阿姨好，谢谢！",
+            "您好，谢谢您！"
           ],
           "answers_en": [
-            "I'd like to open a bank account.",
-            "I want to get a card."
+            "Hello, thank you!",
+            "Hello, thank you very much!"
           ]
         },
         {
-          "partner_zh": "好的。请给我看一下你的学生卡。",
-          "partner_en": "Sure. Please show me your student card.",
-          "prompt_en": "Say here you go.",
+          "partner_zh": "请进，请坐。这是我们的小狗。",
+          "partner_en": "Come in, have a seat. This is our little dog.",
+          "prompt_en": "Say the dog is so cute.",
           "answers_zh": [
-            "给你。",
-            "在这儿。"
+            "小狗真可爱！",
+            "它好可爱啊！"
           ],
           "answers_en": [
-            "Here you go.",
-            "Here it is."
+            "What a cute dog!",
+            "It's so cute!"
           ]
         },
         {
-          "partner_zh": "这张照片不太清楚。",
-          "partner_en": "This photo isn't very clear.",
-          "prompt_en": "Say it's an old photo — ask if that's OK.",
+          "partner_zh": "它的眼睛很大吧？",
+          "partner_en": "It's got big eyes, hasn't it?",
+          "prompt_en": "Say yes, its eyes are really big — and ask what it's called.",
           "answers_zh": [
-            "这是以前的照片，可以吗？",
-            "照片有点儿老，行吗？"
+            "对，眼睛很大！它叫什么名字？",
+            "眼睛真大。它叫什么？"
           ],
           "answers_en": [
-            "It's an old photo — is that OK?",
-            "The photo's a bit old — will it do?"
+            "Yes, really big eyes! What's its name?",
+            "Such big eyes. What's it called?"
           ]
         },
         {
-          "partner_zh": "可以。请在这里写你的名字。",
-          "partner_en": "It's fine. Please write your name here.",
-          "prompt_en": "Say OK, and ask if that's everything.",
+          "partner_zh": "它叫小黑。你喝茶吗？",
+          "partner_en": "It's called Xiaohei. Would you like some tea?",
+          "prompt_en": "Say yes please.",
           "answers_zh": [
-            "好的。这样就可以了吗？",
-            "写好了，就这样吗？"
+            "好的，谢谢阿姨。",
+            "要，谢谢！"
           ],
           "answers_en": [
-            "OK. Is that it?",
-            "Done — is that everything?"
+            "Yes please, thank you.",
+            "Yes, thanks!"
           ]
         }
       ],
-      "closing_zh": "对，你的卡好了！",
-      "closing_en": "Yes — your card's ready!"
+      "closing_zh": "不客气，在这儿就像在自己家一样！",
+      "closing_en": "You're welcome — make yourself at home!"
     },
     {
-      "id": "2026-12-06-m2",
+      "id": "2026-12-07-m2",
       "level": 2,
-      "title": "Drinks with friends",
-      "role": "服务员",
-      "goal": "Get a table for your group and order drinks.",
+      "title": "Did you see the news?",
+      "role": "朋友",
+      "goal": "Chat with a friend about something on the news and your own goals.",
       "new_words": [
         {
-          "word": "座",
-          "english": "seat"
+          "word": "新闻",
+          "english": "news"
         },
         {
-          "word": "酒",
-          "english": "alcohol; wine"
+          "word": "一般",
+          "english": "usually"
         },
         {
-          "word": "那样",
-          "english": "like that"
+          "word": "做到",
+          "english": "to achieve; to manage"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你们好！几位？",
-          "partner_en": "Hi! How many?",
-          "prompt_en": "Say four — and ask to sit over there.",
+          "partner_zh": "你看今天的新闻了吗？",
+          "partner_en": "Did you see today's news?",
+          "prompt_en": "Say no — you don't usually watch the news.",
           "answers_zh": [
-            "四位。我们想坐那边的座。",
-            "四个人，我们坐那边，可以吗？"
+            "没有，我一般不看新闻。",
+            "没看，我一般不看。"
           ],
           "answers_en": [
-            "Four. We'd like to sit over there.",
-            "Four of us — can we sit over there?"
+            "No, I don't usually watch the news.",
+            "No, I don't normally watch it."
           ]
         },
         {
-          "partner_zh": "可以，请坐。喝什么？",
-          "partner_en": "Sure, have a seat. What would you like to drink?",
-          "prompt_en": "Ask what they have.",
+          "partner_zh": "一个八十岁的人跑完了四十公里！",
+          "partner_en": "An eighty-year-old ran forty kilometres!",
+          "prompt_en": "Say wow, that's amazing — how did he do it?",
           "answers_zh": [
-            "你们有什么？",
-            "有什么喝的？"
+            "真的吗？他怎么做到的？",
+            "太好了！他怎么做到的？"
           ],
           "answers_en": [
-            "What have you got?",
-            "What drinks are there?"
+            "Really? How did he manage that?",
+            "Amazing! How did he do it?"
           ]
         },
         {
-          "partner_zh": "有茶，有酒，也有水果做的。",
-          "partner_en": "We've got tea, alcohol, and fruit drinks.",
-          "prompt_en": "Say you don't drink alcohol — you'll have tea.",
+          "partner_zh": "他说，每天跑一点儿。",
+          "partner_en": "He says he runs a bit every day.",
+          "prompt_en": "Say you want to try that too.",
           "answers_zh": [
-            "我不喝酒，要一杯茶。",
-            "我喝茶吧。"
+            "我也想那样做。",
+            "我也想试试。"
           ],
           "answers_en": [
-            "I don't drink — a tea for me.",
-            "I'll have tea."
+            "I want to do that too.",
+            "I'd like to try too."
           ]
         },
         {
-          "partner_zh": "他们三位要什么？",
-          "partner_en": "And the other three?",
-          "prompt_en": "Say the same as you.",
+          "partner_zh": "你一定能做到！",
+          "partner_en": "You can definitely do it!",
+          "prompt_en": "Say let's run together tomorrow.",
           "answers_zh": [
-            "和我一样，四杯茶。",
-            "也那样，都要茶。"
+            "明天我们一起跑吧！",
+            "好，明天一起跑！"
           ],
           "answers_en": [
-            "Same as me — four teas.",
-            "The same — tea all round."
+            "Let's go running together tomorrow!",
+            "OK, let's run tomorrow!"
           ]
         }
       ],
-      "closing_zh": "好的，四杯茶，马上来！",
-      "closing_en": "Right — four teas, coming up!"
+      "closing_zh": "好，明天早上见！",
+      "closing_en": "OK, see you tomorrow morning!"
     }
   ]
 }
