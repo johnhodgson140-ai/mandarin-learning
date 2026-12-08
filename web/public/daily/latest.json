@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "level": 2,
   "plan": {
-    "focus_en": "一般 (usually) vs what actually happened; 原来 for a surprise discovery.",
+    "focus_en": "只要…就… (as long as… then…) and 能做到 (can do it / can manage it).",
     "items": [
       {
         "kind": "cards",
@@ -14,432 +14,417 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 停了两个小时的火车",
-        "ref": "2026-12-07-s2"
+        "title_en": "Read and read aloud: 你能做到！",
+        "ref": "2026-12-08-s1"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: visiting a friend's home",
-        "ref": "2026-12-07-m1"
+        "title_en": "Guided mission: how far is the shopping centre?",
+        "ref": "2026-12-08-m2"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-07-s1",
+      "id": "2026-12-08-s1",
       "level": 2,
-      "topic": "anime",
-      "title_zh": "找家的小狗",
-      "title_en": "The little dog looking for home",
+      "topic": "football",
+      "title_zh": "你能做到！",
+      "title_en": "You can do it!",
+      "paragraphs": [
+        [
+          "星期天",
+          "，",
+          "我们",
+          "队",
+          "和",
+          "别的",
+          "学校",
+          "打球",
+          "。"
+        ],
+        [
+          "最后",
+          "十",
+          "分钟",
+          "，",
+          "我",
+          "倒",
+          "在",
+          "了",
+          "地上",
+          "。",
+          "我",
+          "很",
+          "累",
+          "，",
+          "不",
+          "想",
+          "打",
+          "了",
+          "。"
+        ],
+        [
+          "可是",
+          "我",
+          "听到",
+          "了",
+          "大家",
+          "的",
+          "声音",
+          "：",
+          "“",
+          "起来",
+          "！",
+          "你",
+          "能",
+          "做到",
+          "！",
+          "”"
+        ],
+        [
+          "我",
+          "起来",
+          "了",
+          "，",
+          "往",
+          "前边",
+          "跑",
+          "，",
+          "进",
+          "了",
+          "一",
+          "个",
+          "球",
+          "！",
+          "最后",
+          "，",
+          "我们",
+          "进",
+          "了",
+          "两",
+          "个",
+          "球",
+          "。"
+        ],
+        [
+          "大家",
+          "都",
+          "很",
+          "高兴",
+          "。",
+          "我",
+          "相信",
+          "：",
+          "只要",
+          "努力",
+          "，",
+          "就",
+          "能",
+          "做到",
+          "。"
+        ]
+      ],
+      "translations": [
+        "On Sunday our team played another school.",
+        "In the last ten minutes I collapsed on the ground. I was exhausted and wanted to stop.",
+        "But I heard everyone's voices: “Get up! You can do it!”",
+        "I got up, ran forward, and scored! In the end we scored two.",
+        "Everyone was thrilled. I believe that as long as you try hard, you can do it."
+      ],
+      "names": [],
+      "new_words": [
+        "声音",
+        "做到"
+      ],
+      "glossary": [
+        {
+          "word": "声音",
+          "english": "voice; sound"
+        },
+        {
+          "word": "做到",
+          "english": "to manage; to achieve"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-s2",
+      "level": 2,
+      "topic": "daily life",
+      "title_zh": "商店门口的狗",
+      "title_en": "The dog outside the shop",
       "paragraphs": [
         [
           "我",
-          "最近",
-          "在",
-          "看",
+          "上班",
+          "的",
+          "时候",
+          "，",
+          "经过",
           "一",
           "个",
-          "中国",
-          "电视",
-          "，",
-          "里边",
+          "小",
+          "商店",
+          "。"
+        ],
+        [
+          "商店",
+          "门口",
           "有",
           "一",
           "只",
           "小",
           "狗",
-          "。"
-        ],
-        [
-          "它",
-          "的",
-          "眼睛",
-          "很",
-          "大",
           "，",
-          "非常",
+          "它",
+          "很",
           "可爱",
           "。"
         ],
         [
-          "这",
-          "个",
-          "故事",
+          "它",
+          "一",
+          "看到",
+          "我",
+          "，",
+          "就",
+          "跑",
+          "过来",
+          "。",
+          "它",
+          "的",
+          "眼",
+          "很",
+          "大",
+          "，",
+          "我",
+          "很",
+          "喜欢",
+          "它",
+          "。"
+        ],
+        [
+          "今天",
+          "，",
+          "我",
+          "给",
+          "它",
+          "带",
+          "了",
+          "一些",
+          "面条儿",
+          "。",
+          "商店",
+          "里",
+          "的",
+          "人",
           "说",
-          "的",
-          "是",
-          "小",
-          "狗",
-          "找",
-          "家",
-          "的",
-          "事",
-          "。"
+          "：",
+          "“",
+          "它",
+          "很",
+          "喜欢",
+          "你",
+          "！",
+          "”"
         ],
         [
-          "它",
-          "走",
-          "了",
-          "很",
-          "远",
-          "的",
-          "路",
-          "，",
-          "最后",
-          "找",
-          "到",
-          "了",
-          "它",
-          "的",
-          "家人",
-          "。",
-          "它",
-          "很",
-          "累",
-          "，",
-          "也",
-          "很",
-          "饿",
-          "，",
-          "可是",
-          "它",
-          "一直",
-          "往",
-          "前",
-          "走",
-          "。"
-        ],
-        [
-          "看",
-          "到",
-          "最后",
+          "现在",
           "，",
           "我",
-          "感到",
-          "很",
-          "高兴",
-          "。",
-          "明天",
-          "我",
-          "还",
-          "要",
-          "看",
+          "经过",
+          "那里",
+          "的",
+          "时候",
+          "，",
+          "都",
+          "会",
+          "和",
+          "它",
+          "玩",
+          "一会儿",
           "。"
         ]
       ],
       "translations": [
-        "Lately I've been watching a Chinese show with a little dog in it.",
-        "It has huge eyes and it's incredibly cute.",
-        "The story is about the little dog looking for its home.",
-        "It walks a long, long way and finally finds its family. It's tired and hungry, but it keeps going.",
-        "When I got to the end I felt really happy. I'm watching more tomorrow."
+        "On my way to work I pass a little shop.",
+        "There's a little dog outside the shop, and it's really cute.",
+        "As soon as it sees me, it runs over. It has big eyes, and I really like it.",
+        "Today I brought it some noodles. The person in the shop said: “It really likes you!”",
+        "Now whenever I pass by, I play with it for a bit."
       ],
       "names": [],
       "new_words": [
-        "眼睛",
-        "可爱",
-        "故事"
+        "经过",
+        "可爱"
       ],
       "glossary": [
         {
-          "word": "眼睛",
-          "english": "eyes"
+          "word": "经过",
+          "english": "to pass by"
         },
         {
           "word": "可爱",
           "english": "cute"
-        },
-        {
-          "word": "故事",
-          "english": "story"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-s2",
-      "level": 2,
-      "topic": "travel",
-      "title_zh": "停了两个小时的火车",
-      "title_en": "The train that stopped for two hours",
-      "paragraphs": [
-        [
-          "上",
-          "个",
-          "星期",
-          "，",
-          "我",
-          "和",
-          "朋友",
-          "坐",
-          "火车",
-          "去",
-          "一",
-          "个",
-          "小",
-          "地方",
-          "。"
-        ],
-        [
-          "一般",
-          "，",
-          "火车",
-          "三",
-          "个",
-          "小时",
-          "就",
-          "到",
-          "了",
-          "。",
-          "可是",
-          "那",
-          "天",
-          "下",
-          "大",
-          "雨",
-          "，",
-          "火车",
-          "停",
-          "了",
-          "两",
-          "个",
-          "小时",
-          "。"
-        ],
-        [
-          "到",
-          "了",
-          "以后",
-          "，",
-          "一",
-          "个",
-          "老人",
-          "在",
-          "火车站",
-          "门口",
-          "说",
-          "：",
-          "“",
-          "欢迎",
-          "！",
-          "你们",
-          "累",
-          "了",
-          "吧",
-          "？",
-          "”"
-        ],
-        [
-          "原来",
-          "，",
-          "他",
-          "一直",
-          "在",
-          "等",
-          "我们",
-          "。"
-        ],
-        [
-          "他",
-          "给",
-          "我们",
-          "做",
-          "了",
-          "面条儿",
-          "。",
-          "我",
-          "觉得",
-          "这",
-          "是",
-          "最",
-          "好吃",
-          "的",
-          "面条儿",
-          "。"
-        ]
-      ],
-      "translations": [
-        "Last week my friend and I took the train to a small town.",
-        "Usually the train gets there in three hours. But that day it poured with rain, and the train stopped for two hours.",
-        "When we arrived, an old man at the station entrance said: “Welcome! You must be tired!”",
-        "It turned out he'd been waiting for us the whole time.",
-        "He made us noodles. I think they were the best noodles ever."
-      ],
-      "names": [],
-      "new_words": [
-        "一般",
-        "欢迎",
-        "原来"
-      ],
-      "glossary": [
-        {
-          "word": "一般",
-          "english": "usually"
-        },
-        {
-          "word": "欢迎",
-          "english": "welcome"
-        },
-        {
-          "word": "原来",
-          "english": "so it turns out"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-07-m1",
+      "id": "2026-12-08-m1",
       "level": 2,
-      "title": "Visiting a friend's home",
-      "role": "朋友的妈妈",
-      "goal": "You visit a friend's home for the first time and meet their mum (and their dog).",
+      "title": "Collecting a parcel",
+      "role": "工作人员",
+      "goal": "Pick up a parcel that was delivered for you.",
       "new_words": [
         {
-          "word": "欢迎",
-          "english": "welcome"
-        },
-        {
-          "word": "可爱",
-          "english": "cute"
-        },
-        {
-          "word": "眼睛",
-          "english": "eyes"
-        }
-      ],
-      "steps": [
-        {
-          "partner_zh": "你好！欢迎你来我们家！",
-          "partner_en": "Hello! Welcome to our home!",
-          "prompt_en": "Say hello, and thank her.",
-          "answers_zh": [
-            "阿姨好，谢谢！",
-            "您好，谢谢您！"
-          ],
-          "answers_en": [
-            "Hello, thank you!",
-            "Hello, thank you very much!"
-          ]
-        },
-        {
-          "partner_zh": "请进，请坐。这是我们的小狗。",
-          "partner_en": "Come in, have a seat. This is our little dog.",
-          "prompt_en": "Say the dog is so cute.",
-          "answers_zh": [
-            "小狗真可爱！",
-            "它好可爱啊！"
-          ],
-          "answers_en": [
-            "What a cute dog!",
-            "It's so cute!"
-          ]
-        },
-        {
-          "partner_zh": "它的眼睛很大吧？",
-          "partner_en": "It's got big eyes, hasn't it?",
-          "prompt_en": "Say yes, its eyes are really big — and ask what it's called.",
-          "answers_zh": [
-            "对，眼睛很大！它叫什么名字？",
-            "眼睛真大。它叫什么？"
-          ],
-          "answers_en": [
-            "Yes, really big eyes! What's its name?",
-            "Such big eyes. What's it called?"
-          ]
-        },
-        {
-          "partner_zh": "它叫小黑。你喝茶吗？",
-          "partner_en": "It's called Xiaohei. Would you like some tea?",
-          "prompt_en": "Say yes please.",
-          "answers_zh": [
-            "好的，谢谢阿姨。",
-            "要，谢谢！"
-          ],
-          "answers_en": [
-            "Yes please, thank you.",
-            "Yes, thanks!"
-          ]
-        }
-      ],
-      "closing_zh": "不客气，在这儿就像在自己家一样！",
-      "closing_en": "You're welcome — make yourself at home!"
-    },
-    {
-      "id": "2026-12-07-m2",
-      "level": 2,
-      "title": "Did you see the news?",
-      "role": "朋友",
-      "goal": "Chat with a friend about something on the news and your own goals.",
-      "new_words": [
-        {
-          "word": "新闻",
-          "english": "news"
+          "word": "收",
+          "english": "to receive"
         },
         {
           "word": "一般",
           "english": "usually"
         },
         {
-          "word": "做到",
-          "english": "to achieve; to manage"
+          "word": "怎样",
+          "english": "how"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你看今天的新闻了吗？",
-          "partner_en": "Did you see today's news?",
-          "prompt_en": "Say no — you don't usually watch the news.",
+          "partner_zh": "你好，有什么事？",
+          "partner_en": "Hello, can I help?",
+          "prompt_en": "Say you've come to collect your things.",
           "answers_zh": [
-            "没有，我一般不看新闻。",
-            "没看，我一般不看。"
+            "我来拿我的东西。",
+            "你好，我来收东西。"
           ],
           "answers_en": [
-            "No, I don't usually watch the news.",
-            "No, I don't normally watch it."
+            "I'm here to pick up my things.",
+            "Hi, I'm here to collect a delivery."
           ]
         },
         {
-          "partner_zh": "一个八十岁的人跑完了四十公里！",
-          "partner_en": "An eighty-year-old ran forty kilometres!",
-          "prompt_en": "Say wow, that's amazing — how did he do it?",
+          "partner_zh": "你叫什么名字？",
+          "partner_en": "What's your name?",
+          "prompt_en": "Give your name.",
           "answers_zh": [
-            "真的吗？他怎么做到的？",
-            "太好了！他怎么做到的？"
+            "我叫李明。",
+            "李明。"
           ],
           "answers_en": [
-            "Really? How did he manage that?",
-            "Amazing! How did he do it?"
+            "I'm Li Ming.",
+            "Li Ming."
           ]
         },
         {
-          "partner_zh": "他说，每天跑一点儿。",
-          "partner_en": "He says he runs a bit every day.",
-          "prompt_en": "Say you want to try that too.",
+          "partner_zh": "这是你的。一般我们只放三天。",
+          "partner_en": "Here it is. We usually only keep things for three days.",
+          "prompt_en": "Ask how you'll know when something arrives next time.",
           "answers_zh": [
-            "我也想那样做。",
-            "我也想试试。"
+            "下次我怎样知道东西到了？",
+            "我怎样才能知道？"
           ],
           "answers_en": [
-            "I want to do that too.",
-            "I'd like to try too."
+            "How will I know next time something's arrived?",
+            "How can I find out?"
           ]
         },
         {
-          "partner_zh": "你一定能做到！",
-          "partner_en": "You can definitely do it!",
-          "prompt_en": "Say let's run together tomorrow.",
+          "partner_zh": "我们会给你发信息。",
+          "partner_en": "We'll send you a message.",
+          "prompt_en": "Thank them.",
           "answers_zh": [
-            "明天我们一起跑吧！",
-            "好，明天一起跑！"
+            "好的，谢谢！",
+            "知道了，谢谢你。"
           ],
           "answers_en": [
-            "Let's go running together tomorrow!",
-            "OK, let's run tomorrow!"
+            "OK, thanks!",
+            "Got it, thank you."
           ]
         }
       ],
-      "closing_zh": "好，明天早上见！",
-      "closing_en": "OK, see you tomorrow morning!"
+      "closing_zh": "不客气！",
+      "closing_en": "You're welcome!"
+    },
+    {
+      "id": "2026-12-08-m2",
+      "level": 2,
+      "title": "How far is the shopping centre?",
+      "role": "路人",
+      "goal": "Ask a passer-by the way to the shopping centre.",
+      "new_words": [
+        {
+          "word": "近",
+          "english": "near"
+        },
+        {
+          "word": "边",
+          "english": "side"
+        },
+        {
+          "word": "经过",
+          "english": "to pass by"
+        }
+      ],
+      "steps": [
+        {
+          "partner_zh": "你好，有什么事吗？",
+          "partner_en": "Hi, can I help?",
+          "prompt_en": "Ask where the shopping centre is.",
+          "answers_zh": [
+            "请问，商场在哪儿？",
+            "商场在哪里？"
+          ],
+          "answers_en": [
+            "Excuse me, where's the shopping centre?",
+            "Where's the shopping centre?"
+          ]
+        },
+        {
+          "partner_zh": "很近，走五分钟就到了。",
+          "partner_en": "It's close — five minutes' walk.",
+          "prompt_en": "Ask how to get there.",
+          "answers_zh": [
+            "怎么走？",
+            "往哪边走？"
+          ],
+          "answers_en": [
+            "How do I get there?",
+            "Which way do I go?"
+          ]
+        },
+        {
+          "partner_zh": "一直往前走，经过一个银行，在右边。",
+          "partner_en": "Go straight on, past a bank — it's on the right.",
+          "prompt_en": "Repeat: straight on, past the bank, on the right.",
+          "answers_zh": [
+            "一直走，经过银行，在右边，对吗？",
+            "好，经过银行就到。"
+          ],
+          "answers_en": [
+            "Straight on, past the bank, on the right — yes?",
+            "OK, it's just past the bank."
+          ]
+        },
+        {
+          "partner_zh": "对！",
+          "partner_en": "That's it!",
+          "prompt_en": "Thank them.",
+          "answers_zh": [
+            "谢谢你！",
+            "太好了，谢谢！"
+          ],
+          "answers_en": [
+            "Thank you!",
+            "Great, thanks!"
+          ]
+        }
+      ],
+      "closing_zh": "不客气！",
+      "closing_en": "You're welcome!"
     }
   ]
 }
