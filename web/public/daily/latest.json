@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "level": 2,
   "plan": {
-    "focus_en": "只要…就… (as long as… then…) and 能做到 (can do it / can manage it).",
+    "focus_en": "离 for distance: 机场离这儿远吗？ (Is the airport far from here?)",
     "items": [
       {
         "kind": "cards",
@@ -14,278 +14,379 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 你能做到！",
-        "ref": "2026-12-08-s1"
+        "title_en": "Read and read aloud: 妈妈的老包",
+        "ref": "2026-12-09-s1"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: how far is the shopping centre?",
-        "ref": "2026-12-08-m2"
+        "title_en": "Guided mission: getting to the airport",
+        "ref": "2026-12-09-m2"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-08-s1",
+      "id": "2026-12-09-s1",
       "level": 2,
-      "topic": "football",
-      "title_zh": "你能做到！",
-      "title_en": "You can do it!",
-      "paragraphs": [
-        [
-          "星期天",
-          "，",
-          "我们",
-          "队",
-          "和",
-          "别的",
-          "学校",
-          "打球",
-          "。"
-        ],
-        [
-          "最后",
-          "十",
-          "分钟",
-          "，",
-          "我",
-          "倒",
-          "在",
-          "了",
-          "地上",
-          "。",
-          "我",
-          "很",
-          "累",
-          "，",
-          "不",
-          "想",
-          "打",
-          "了",
-          "。"
-        ],
-        [
-          "可是",
-          "我",
-          "听到",
-          "了",
-          "大家",
-          "的",
-          "声音",
-          "：",
-          "“",
-          "起来",
-          "！",
-          "你",
-          "能",
-          "做到",
-          "！",
-          "”"
-        ],
-        [
-          "我",
-          "起来",
-          "了",
-          "，",
-          "往",
-          "前边",
-          "跑",
-          "，",
-          "进",
-          "了",
-          "一",
-          "个",
-          "球",
-          "！",
-          "最后",
-          "，",
-          "我们",
-          "进",
-          "了",
-          "两",
-          "个",
-          "球",
-          "。"
-        ],
-        [
-          "大家",
-          "都",
-          "很",
-          "高兴",
-          "。",
-          "我",
-          "相信",
-          "：",
-          "只要",
-          "努力",
-          "，",
-          "就",
-          "能",
-          "做到",
-          "。"
-        ]
-      ],
-      "translations": [
-        "On Sunday our team played another school.",
-        "In the last ten minutes I collapsed on the ground. I was exhausted and wanted to stop.",
-        "But I heard everyone's voices: “Get up! You can do it!”",
-        "I got up, ran forward, and scored! In the end we scored two.",
-        "Everyone was thrilled. I believe that as long as you try hard, you can do it."
-      ],
-      "names": [],
-      "new_words": [
-        "声音",
-        "做到"
-      ],
-      "glossary": [
-        {
-          "word": "声音",
-          "english": "voice; sound"
-        },
-        {
-          "word": "做到",
-          "english": "to manage; to achieve"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-s2",
-      "level": 2,
-      "topic": "daily life",
-      "title_zh": "商店门口的狗",
-      "title_en": "The dog outside the shop",
+      "topic": "archive fashion",
+      "title_zh": "妈妈的老包",
+      "title_en": "Mum's old bag",
       "paragraphs": [
         [
           "我",
-          "上班",
-          "的",
-          "时候",
-          "，",
-          "经过",
-          "一",
-          "个",
-          "小",
-          "商店",
-          "。"
-        ],
-        [
-          "商店",
-          "门口",
+          "妈妈",
           "有",
           "一",
-          "只",
-          "小",
-          "狗",
+          "个",
+          "老",
+          "包",
           "，",
-          "它",
-          "很",
-          "可爱",
+          "是",
+          "红",
+          "的",
           "。"
         ],
         [
-          "它",
-          "一",
-          "看到",
-          "我",
+          "以前",
           "，",
-          "就",
-          "跑",
-          "过来",
-          "。",
-          "它",
-          "的",
-          "眼",
-          "很",
-          "大",
-          "，",
-          "我",
-          "很",
-          "喜欢",
-          "它",
+          "她",
+          "常常",
+          "提",
+          "着",
+          "这",
+          "个",
+          "包",
+          "去",
+          "上班",
           "。"
-        ],
-        [
-          "今天",
-          "，",
-          "我",
-          "给",
-          "它",
-          "带",
-          "了",
-          "一些",
-          "面条儿",
-          "。",
-          "商店",
-          "里",
-          "的",
-          "人",
-          "说",
-          "：",
-          "“",
-          "它",
-          "很",
-          "喜欢",
-          "你",
-          "！",
-          "”"
         ],
         [
           "现在",
           "，",
-          "我",
-          "经过",
-          "那里",
-          "的",
-          "时候",
+          "这",
+          "个",
+          "包",
+          "有",
+          "一点儿",
+          "坏",
+          "了",
+          "。",
+          "妈妈",
+          "说",
+          "：",
+          "“",
+          "没关系",
           "，",
-          "都",
-          "会",
-          "和",
+          "我",
+          "不",
+          "用",
+          "了",
+          "。",
+          "”",
+          "可是",
+          "我",
+          "知道",
+          "，",
+          "她",
+          "很",
+          "喜欢",
+          "这",
+          "个",
+          "包",
+          "。"
+        ],
+        [
+          "我",
+          "拿",
           "它",
-          "玩",
-          "一会儿",
+          "去",
+          "一",
+          "个",
+          "小",
+          "店",
+          "，",
+          "店",
+          "里",
+          "的",
+          "人",
+          "帮",
+          "我",
+          "重新",
+          "做",
+          "了",
+          "。"
+        ],
+        [
+          "包",
+          "又",
+          "变",
+          "得",
+          "很",
+          "漂亮",
+          "。",
+          "我",
+          "送",
+          "给",
+          "妈妈",
+          "，",
+          "她",
+          "非常",
+          "高兴",
           "。"
         ]
       ],
       "translations": [
-        "On my way to work I pass a little shop.",
-        "There's a little dog outside the shop, and it's really cute.",
-        "As soon as it sees me, it runs over. It has big eyes, and I really like it.",
-        "Today I brought it some noodles. The person in the shop said: “It really likes you!”",
-        "Now whenever I pass by, I play with it for a bit."
+        "My mum has an old bag — a red one.",
+        "She used to carry it to work all the time.",
+        "Now it's a bit worn out. Mum said: “Never mind, I don't use it any more.” But I know she loves that bag.",
+        "I took it to a little shop, and they redid it for me.",
+        "The bag looks beautiful again. I gave it to Mum, and she was over the moon."
       ],
       "names": [],
       "new_words": [
-        "经过",
-        "可爱"
+        "提",
+        "重新",
+        "漂亮"
       ],
       "glossary": [
         {
-          "word": "经过",
-          "english": "to pass by"
+          "word": "提",
+          "english": "to carry (in the hand)"
         },
         {
-          "word": "可爱",
-          "english": "cute"
+          "word": "重新",
+          "english": "again; anew"
+        },
+        {
+          "word": "漂亮",
+          "english": "beautiful; pretty"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-s2",
+      "level": 2,
+      "topic": "business & finance",
+      "title_zh": "我不怕了",
+      "title_en": "I'm not scared any more",
+      "paragraphs": [
+        [
+          "我",
+          "朋友",
+          "开",
+          "了",
+          "一",
+          "个",
+          "小",
+          "店",
+          "。",
+          "第一",
+          "个",
+          "月",
+          "，",
+          "来",
+          "买",
+          "东西",
+          "的",
+          "人",
+          "很",
+          "少",
+          "。"
+        ],
+        [
+          "他",
+          "很",
+          "怕",
+          "。",
+          "一",
+          "个",
+          "月",
+          "，",
+          "他",
+          "只能",
+          "收",
+          "到",
+          "两千",
+          "块",
+          "钱",
+          "。"
+        ],
+        [
+          "第二",
+          "个",
+          "月",
+          "，",
+          "他",
+          "在",
+          "网上",
+          "卖",
+          "东西",
+          "。"
+        ],
+        [
+          "很",
+          "多",
+          "人",
+          "在",
+          "网上",
+          "看到",
+          "了",
+          "他",
+          "的",
+          "店",
+          "，",
+          "来",
+          "买",
+          "的",
+          "人",
+          "多",
+          "了",
+          "很",
+          "多",
+          "。"
+        ],
+        [
+          "现在",
+          "，",
+          "他",
+          "一",
+          "个",
+          "月",
+          "能",
+          "收",
+          "到",
+          "两万",
+          "块",
+          "。",
+          "他",
+          "说",
+          "：",
+          "“",
+          "我",
+          "不",
+          "怕",
+          "了",
+          "！",
+          "”"
+        ]
+      ],
+      "translations": [
+        "My friend opened a little shop. In the first month hardly anyone came to buy anything.",
+        "He was scared. In a month he could only take in two thousand kuai.",
+        "In the second month he started selling online.",
+        "Lots of people found his shop online, and far more customers came.",
+        "Now he takes in twenty thousand a month. He says: “I'm not scared any more!”"
+      ],
+      "names": [],
+      "new_words": [
+        "怕",
+        "只能",
+        "收"
+      ],
+      "glossary": [
+        {
+          "word": "怕",
+          "english": "to be scared"
+        },
+        {
+          "word": "只能",
+          "english": "can only"
+        },
+        {
+          "word": "收",
+          "english": "to receive; to take in"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-08-m1",
+      "id": "2026-12-09-m1",
       "level": 2,
-      "title": "Collecting a parcel",
-      "role": "工作人员",
-      "goal": "Pick up a parcel that was delivered for you.",
+      "title": "Getting a bag fixed",
+      "role": "店里的人",
+      "goal": "Take an old bag to a repair shop and ask them to fix it.",
       "new_words": [
         {
-          "word": "收",
-          "english": "to receive"
+          "word": "重新",
+          "english": "again; anew"
         },
         {
-          "word": "一般",
-          "english": "usually"
+          "word": "漂亮",
+          "english": "beautiful"
+        }
+      ],
+      "steps": [
+        {
+          "partner_zh": "你好，要做什么？",
+          "partner_en": "Hello, what can I do for you?",
+          "prompt_en": "Say your bag is a bit broken.",
+          "answers_zh": [
+            "我的包有一点儿坏了。",
+            "这个包坏了。"
+          ],
+          "answers_en": [
+            "My bag's a bit broken.",
+            "This bag is broken."
+          ]
+        },
+        {
+          "partner_zh": "我看看。这个包很老了。",
+          "partner_en": "Let me see. This bag is very old.",
+          "prompt_en": "Say it's your mum's — ask if they can redo it.",
+          "answers_zh": [
+            "这是我妈妈的，你能重新做吗？",
+            "是我妈妈的。能重新做一下吗？"
+          ],
+          "answers_en": [
+            "It's my mum's — could you redo it?",
+            "It's my mum's. Can you redo it?"
+          ]
+        },
+        {
+          "partner_zh": "可以。三天以后来拿。",
+          "partner_en": "Sure. Come and collect it in three days.",
+          "prompt_en": "Ask how much it is.",
+          "answers_zh": [
+            "多少钱？",
+            "要多少钱？"
+          ],
+          "answers_en": [
+            "How much?",
+            "How much will it be?"
+          ]
+        },
+        {
+          "partner_zh": "一百块。做好以后会很漂亮！",
+          "partner_en": "A hundred kuai. It'll look beautiful when it's done!",
+          "prompt_en": "Say great, see you in three days.",
+          "answers_zh": [
+            "太好了，三天以后见！",
+            "好，谢谢！"
+          ],
+          "answers_en": [
+            "Great, see you in three days!",
+            "OK, thanks!"
+          ]
+        }
+      ],
+      "closing_zh": "好的，再见！",
+      "closing_en": "OK, goodbye!"
+    },
+    {
+      "id": "2026-12-09-m2",
+      "level": 2,
+      "title": "Getting to the airport",
+      "role": "服务员",
+      "goal": "Ask hotel staff how far the airport is and the best way to get there.",
+      "new_words": [
+        {
+          "word": "离",
+          "english": "(distance) from"
+        },
+        {
+          "word": "只能",
+          "english": "can only"
         },
         {
           "word": "怎样",
@@ -294,137 +395,60 @@
       ],
       "steps": [
         {
-          "partner_zh": "你好，有什么事？",
-          "partner_en": "Hello, can I help?",
-          "prompt_en": "Say you've come to collect your things.",
-          "answers_zh": [
-            "我来拿我的东西。",
-            "你好，我来收东西。"
-          ],
-          "answers_en": [
-            "I'm here to pick up my things.",
-            "Hi, I'm here to collect a delivery."
-          ]
-        },
-        {
-          "partner_zh": "你叫什么名字？",
-          "partner_en": "What's your name?",
-          "prompt_en": "Give your name.",
-          "answers_zh": [
-            "我叫李明。",
-            "李明。"
-          ],
-          "answers_en": [
-            "I'm Li Ming.",
-            "Li Ming."
-          ]
-        },
-        {
-          "partner_zh": "这是你的。一般我们只放三天。",
-          "partner_en": "Here it is. We usually only keep things for three days.",
-          "prompt_en": "Ask how you'll know when something arrives next time.",
-          "answers_zh": [
-            "下次我怎样知道东西到了？",
-            "我怎样才能知道？"
-          ],
-          "answers_en": [
-            "How will I know next time something's arrived?",
-            "How can I find out?"
-          ]
-        },
-        {
-          "partner_zh": "我们会给你发信息。",
-          "partner_en": "We'll send you a message.",
-          "prompt_en": "Thank them.",
-          "answers_zh": [
-            "好的，谢谢！",
-            "知道了，谢谢你。"
-          ],
-          "answers_en": [
-            "OK, thanks!",
-            "Got it, thank you."
-          ]
-        }
-      ],
-      "closing_zh": "不客气！",
-      "closing_en": "You're welcome!"
-    },
-    {
-      "id": "2026-12-08-m2",
-      "level": 2,
-      "title": "How far is the shopping centre?",
-      "role": "路人",
-      "goal": "Ask a passer-by the way to the shopping centre.",
-      "new_words": [
-        {
-          "word": "近",
-          "english": "near"
-        },
-        {
-          "word": "边",
-          "english": "side"
-        },
-        {
-          "word": "经过",
-          "english": "to pass by"
-        }
-      ],
-      "steps": [
-        {
           "partner_zh": "你好，有什么事吗？",
-          "partner_en": "Hi, can I help?",
-          "prompt_en": "Ask where the shopping centre is.",
+          "partner_en": "Hello, can I help?",
+          "prompt_en": "Ask if the airport is far from here.",
           "answers_zh": [
-            "请问，商场在哪儿？",
-            "商场在哪里？"
+            "机场离这儿远吗？",
+            "请问，机场离这里远不远？"
           ],
           "answers_en": [
-            "Excuse me, where's the shopping centre?",
-            "Where's the shopping centre?"
+            "Is the airport far from here?",
+            "Excuse me, is the airport far from here?"
           ]
         },
         {
-          "partner_zh": "很近，走五分钟就到了。",
-          "partner_en": "It's close — five minutes' walk.",
-          "prompt_en": "Ask how to get there.",
+          "partner_zh": "不太近，坐车要一个小时。",
+          "partner_en": "Not that close — about an hour by car.",
+          "prompt_en": "Ask how best to get there.",
           "answers_zh": [
-            "怎么走？",
-            "往哪边走？"
+            "怎样去最好？",
+            "我怎样去机场？"
           ],
           "answers_en": [
-            "How do I get there?",
-            "Which way do I go?"
+            "What's the best way to get there?",
+            "How do I get to the airport?"
           ]
         },
         {
-          "partner_zh": "一直往前走，经过一个银行，在右边。",
-          "partner_en": "Go straight on, past a bank — it's on the right.",
-          "prompt_en": "Repeat: straight on, past the bank, on the right.",
+          "partner_zh": "早上六点没有火车，你只能打车。",
+          "partner_en": "There are no trains at six in the morning — you'll have to take a taxi.",
+          "prompt_en": "Ask them to help you book a taxi for tomorrow at six.",
           "answers_zh": [
-            "一直走，经过银行，在右边，对吗？",
-            "好，经过银行就到。"
+            "你能帮我叫明天六点的车吗？",
+            "请帮我叫一个车，明天早上六点。"
           ],
           "answers_en": [
-            "Straight on, past the bank, on the right — yes?",
-            "OK, it's just past the bank."
+            "Could you book me a taxi for six tomorrow?",
+            "Please get me a car for six tomorrow morning."
           ]
         },
         {
-          "partner_zh": "对！",
-          "partner_en": "That's it!",
+          "partner_zh": "没问题，车会在门口等你。",
+          "partner_en": "No problem — the car will wait for you at the entrance.",
           "prompt_en": "Thank them.",
           "answers_zh": [
-            "谢谢你！",
-            "太好了，谢谢！"
+            "太好了，谢谢！",
+            "谢谢你！"
           ],
           "answers_en": [
-            "Thank you!",
-            "Great, thanks!"
+            "Brilliant, thanks!",
+            "Thank you!"
           ]
         }
       ],
-      "closing_zh": "不客气！",
-      "closing_en": "You're welcome!"
+      "closing_zh": "不客气，祝你一路平安！",
+      "closing_en": "You're welcome — have a safe trip!"
     }
   ]
 }
