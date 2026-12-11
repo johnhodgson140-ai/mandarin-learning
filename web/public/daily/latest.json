@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "level": 2,
   "plan": {
-    "focus_en": "离 + place + 远/近 for distance: 离这儿不远 (not far from here).",
+    "focus_en": "越来越 + adjective (more and more …): 我们打得越来越好.",
     "items": [
       {
         "kind": "cards",
@@ -14,411 +14,411 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 满了的饭店",
-        "ref": "2026-12-10-s2"
+        "title_en": "Read and read aloud: 越来越好",
+        "ref": "2026-12-11-s1"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: a table for two?",
-        "ref": "2026-12-10-m2"
+        "title_en": "Guided mission: what does this mean?",
+        "ref": "2026-12-11-m2"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-10-s1",
+      "id": "2026-12-11-s1",
       "level": 2,
-      "topic": "anime",
-      "title_zh": "爱哭的女孩儿",
-      "title_en": "The girl who cried a lot",
+      "topic": "football",
+      "title_zh": "越来越好",
+      "title_en": "Better and better",
       "paragraphs": [
         [
-          "我",
-          "最近",
+          "我们",
+          "队",
+          "以前",
+          "打",
+          "得",
+          "不",
+          "好",
+          "，",
           "经常",
-          "看",
-          "一",
-          "个",
-          "中国",
-          "节目",
-          "。"
-        ],
-        [
-          "里边",
-          "有",
-          "一",
-          "个",
-          "女孩儿",
-          "，",
-          "她",
-          "很",
-          "爱",
-          "哭",
-          "。"
-        ],
-        [
-          "下雨",
-          "的",
-          "时候",
-          "，",
-          "她",
+          "进",
           "不",
-          "高兴",
-          "。",
-          "没有",
-          "饭",
-          "吃",
-          "的",
-          "时候",
-          "，",
-          "她",
-          "也",
-          "不",
-          "高兴",
-          "。"
-        ],
-        [
-          "可是",
-          "她",
-          "的",
-          "朋友",
-          "们",
-          "都",
-          "很",
-          "喜欢",
-          "她",
-          "，",
-          "常常",
-          "帮助",
-          "她",
-          "。"
-        ],
-        [
-          "最后",
-          "，",
-          "她",
-          "变成",
           "了",
-          "一",
-          "个",
-          "很",
-          "开心",
-          "的",
-          "女孩儿",
-          "。",
-          "我",
-          "也",
-          "很",
-          "高兴",
+          "球",
           "。"
-        ]
-      ],
-      "translations": [
-        "Lately I've been watching a Chinese programme a lot.",
-        "There's a girl in it who cries all the time.",
-        "When it rains, she's miserable. When there's nothing to eat, she's miserable too.",
-        "But her friends all love her and are always helping her.",
-        "In the end she becomes a really happy girl. I was really happy too."
-      ],
-      "names": [],
-      "new_words": [
-        "经常",
-        "节目",
-        "哭"
-      ],
-      "glossary": [
-        {
-          "word": "经常",
-          "english": "often"
-        },
-        {
-          "word": "节目",
-          "english": "programme; show"
-        },
-        {
-          "word": "哭",
-          "english": "to cry"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-s2",
-      "level": 2,
-      "topic": "travel",
-      "title_zh": "满了的饭店",
-      "title_en": "The full restaurant",
-      "paragraphs": [
+        ],
+        [
+          "新",
+          "老师",
+          "来",
+          "了",
+          "以后",
+          "，",
+          "先",
+          "问",
+          "了",
+          "大家",
+          "的",
+          "意见",
+          "。"
+        ],
+        [
+          "他",
+          "经常",
+          "在",
+          "我们",
+          "身边",
+          "，",
+          "和",
+          "我们",
+          "一起",
+          "跑",
+          "。"
+        ],
+        [
+          "现在",
+          "，",
+          "我们",
+          "打",
+          "得",
+          "越来越",
+          "好",
+          "了",
+          "。"
+        ],
         [
           "上",
           "个",
           "星期",
           "，",
-          "我",
-          "和",
-          "朋友",
-          "去",
-          "北京",
-          "玩",
-          "。"
-        ],
-        [
-          "晚上",
-          "，",
           "我们",
-          "想",
-          "去",
-          "一",
+          "进",
+          "了",
+          "四",
           "个",
-          "有名",
-          "的",
-          "饭店",
-          "吃饭",
-          "。"
-        ],
-        [
-          "可是",
-          "饭店",
-          "里",
-          "的",
-          "人",
+          "球",
+          "！",
+          "大家",
           "都",
-          "满",
-          "了",
-          "，",
-          "要",
-          "等",
-          "两",
-          "个",
-          "小时",
-          "！"
-        ],
-        [
-          "我们",
           "很",
-          "饿",
-          "，",
-          "不",
-          "想",
-          "等",
+          "高兴",
           "。",
-          "一",
-          "个",
-          "老人",
-          "说",
-          "：",
-          "“",
-          "离",
-          "这儿",
-          "不",
-          "远",
-          "有",
-          "一",
-          "个",
-          "小",
-          "饭店",
+          "我",
+          "相信",
           "，",
-          "也",
-          "很",
-          "好吃",
-          "。",
-          "”"
-        ],
-        [
           "我们",
-          "去",
-          "了",
-          "那里",
-          "。",
-          "包子",
-          "真",
-          "好吃",
-          "，",
-          "也",
-          "不",
-          "贵",
+          "以后",
+          "会",
+          "打",
+          "得",
+          "更",
+          "好",
           "。"
         ]
       ],
       "translations": [
-        "Last week my friend and I went to Beijing.",
-        "In the evening we wanted to eat at a famous restaurant.",
-        "But it was full — a two-hour wait!",
-        "We were starving and didn't want to wait. An old man said: “There's a little place not far from here that's good too.”",
-        "We went there. The buns were delicious, and cheap too."
+        "Our team used to be bad — we often couldn't score.",
+        "When the new coach arrived, the first thing he did was ask everyone's opinion.",
+        "He's always right there with us, running alongside us.",
+        "Now we're playing better and better.",
+        "Last week we scored four goals! Everyone was thrilled. I believe we'll play even better from now on."
       ],
-      "names": [
-        "北京"
-      ],
+      "names": [],
       "new_words": [
-        "满",
-        "离"
+        "意见",
+        "身边",
+        "越来越"
       ],
       "glossary": [
         {
-          "word": "北京",
-          "english": "Beijing"
+          "word": "意见",
+          "english": "opinion"
         },
         {
-          "word": "满",
-          "english": "full"
+          "word": "身边",
+          "english": "at one's side"
         },
         {
-          "word": "离",
-          "english": "(distance) from"
+          "word": "越来越",
+          "english": "more and more"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-s2",
+      "level": 2,
+      "topic": "daily life",
+      "title_zh": "妈妈的新菜",
+      "title_en": "Mum's new dishes",
+      "paragraphs": [
+        [
+          "我",
+          "妈妈",
+          "很",
+          "爱",
+          "做",
+          "菜",
+          "。"
+        ],
+        [
+          "最近",
+          "，",
+          "她",
+          "说",
+          "：",
+          "“",
+          "我们",
+          "要",
+          "吃",
+          "得",
+          "健康",
+          "一点儿",
+          "。",
+          "”",
+          "她",
+          "想",
+          "让",
+          "我们",
+          "的",
+          "身体",
+          "更",
+          "好",
+          "。"
+        ],
+        [
+          "所以",
+          "，",
+          "她",
+          "做",
+          "了",
+          "许多",
+          "新",
+          "菜",
+          "，",
+          "有",
+          "很",
+          "多",
+          "水果",
+          "和",
+          "菜",
+          "。"
+        ],
+        [
+          "第一",
+          "天",
+          "，",
+          "弟弟",
+          "不",
+          "想",
+          "吃",
+          "。",
+          "他",
+          "说",
+          "：",
+          "“",
+          "我",
+          "要",
+          "吃",
+          "面条儿",
+          "！",
+          "”"
+        ],
+        [
+          "可是",
+          "现在",
+          "，",
+          "他",
+          "也",
+          "说",
+          "很",
+          "好吃",
+          "。",
+          "我们",
+          "的",
+          "身体",
+          "都",
+          "好",
+          "了",
+          "很",
+          "多",
+          "。"
+        ]
+      ],
+      "translations": [
+        "My mum loves cooking.",
+        "Recently she said: “We need to eat a bit more healthily.” She wants us all to be fitter.",
+        "So she's made loads of new dishes, with lots of fruit and veg.",
+        "On the first day my little brother didn't want to eat. He said: “I want noodles!”",
+        "But now even he says it's tasty. We're all much healthier."
+      ],
+      "names": [],
+      "new_words": [
+        "健康",
+        "许多"
+      ],
+      "glossary": [
+        {
+          "word": "健康",
+          "english": "healthy"
+        },
+        {
+          "word": "许多",
+          "english": "many; lots of"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-10-m1",
+      "id": "2026-12-11-m1",
       "level": 2,
-      "title": "Getting healthy",
-      "role": "朋友",
-      "goal": "Your friend thinks you should exercise more. Talk about how to be healthier.",
+      "title": "These trousers are too short",
+      "role": "服务员",
+      "goal": "Try on trousers in a shop, find they're too short, and ask for help.",
       "new_words": [
         {
-          "word": "健康",
-          "english": "healthy"
+          "word": "短",
+          "english": "short"
         },
         {
-          "word": "经常",
-          "english": "often"
+          "word": "同样",
+          "english": "the same"
         },
         {
-          "word": "作用",
-          "english": "effect"
+          "word": "意见",
+          "english": "opinion"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你最近好像很累。",
-          "partner_en": "You seem really tired lately.",
-          "prompt_en": "Say yes, you often go to bed late.",
+          "partner_zh": "怎么样？合适吗？",
+          "partner_en": "How are they? Do they fit?",
+          "prompt_en": "Say they're a bit short.",
           "answers_zh": [
-            "对，我经常很晚睡觉。",
-            "是，我经常睡得很晚。"
+            "有点儿短。",
+            "太短了。"
           ],
           "answers_en": [
-            "Yes, I often go to bed late.",
-            "Yeah, I often sleep late."
+            "A bit short.",
+            "Too short."
           ]
         },
         {
-          "partner_zh": "你应该多运动，身体才健康。",
-          "partner_en": "You should exercise more — that's how you stay healthy.",
-          "prompt_en": "Ask if running helps.",
+          "partner_zh": "我给你拿一条长一点儿的。",
+          "partner_en": "I'll get you a longer pair.",
+          "prompt_en": "Ask if they have the same style.",
           "answers_zh": [
-            "跑步有作用吗？",
-            "跑有用吗？"
+            "有同样的吗？",
+            "要同样的，可以吗？"
           ],
           "answers_en": [
-            "Does running help?",
-            "Is running any good?"
+            "Do you have the same style?",
+            "The same ones, if possible?"
           ]
         },
         {
-          "partner_zh": "有很大的作用！我们一起跑吧。",
-          "partner_en": "It helps a lot! Let's run together.",
-          "prompt_en": "Say OK — when?",
+          "partner_zh": "有。你试试这条。",
+          "partner_en": "Yes. Try these.",
+          "prompt_en": "Ask for their opinion — do they look good?",
           "answers_zh": [
-            "好！什么时候？",
-            "可以，几点？"
+            "你的意见呢？好看吗？",
+            "你觉得怎么样？"
           ],
           "answers_en": [
-            "OK! When?",
-            "Sure, what time?"
+            "What's your opinion? Do they look good?",
+            "What do you think?"
           ]
         },
         {
-          "partner_zh": "明天早上七点。",
-          "partner_en": "Tomorrow at seven in the morning.",
-          "prompt_en": "Say that's early, but fine.",
+          "partner_zh": "很好看，也不短了。",
+          "partner_en": "They look great, and they're not short any more.",
+          "prompt_en": "Say you'll take them.",
           "answers_zh": [
-            "有点儿早，可是没问题。",
-            "太早了！好吧。"
+            "好，我要了。",
+            "那我就要这条。"
           ],
           "answers_en": [
-            "A bit early, but fine.",
-            "So early! OK then."
+            "OK, I'll take them.",
+            "I'll have these, then."
           ]
         }
       ],
-      "closing_zh": "好，明天见！",
-      "closing_en": "Great, see you tomorrow!"
+      "closing_zh": "好的，这边付钱。",
+      "closing_en": "Great — you can pay over here."
     },
     {
-      "id": "2026-12-10-m2",
+      "id": "2026-12-11-m2",
       "level": 2,
-      "title": "A table for two?",
-      "role": "服务员",
-      "goal": "The restaurant is full. Ask how long the wait is and find somewhere nearby.",
+      "title": "What does this mean?",
+      "role": "同学",
+      "goal": "Ask a classmate to explain a word you don't know.",
       "new_words": [
         {
-          "word": "满",
-          "english": "full"
+          "word": "意思",
+          "english": "meaning"
         },
         {
-          "word": "离",
-          "english": "(distance) from"
+          "word": "说明",
+          "english": "to explain"
         }
       ],
       "steps": [
         {
-          "partner_zh": "对不起，现在人都满了。",
-          "partner_en": "Sorry, we're full right now.",
-          "prompt_en": "Ask how long you'd have to wait.",
+          "partner_zh": "你在看什么？",
+          "partner_en": "What are you reading?",
+          "prompt_en": "Say there's a word you don't know.",
           "answers_zh": [
-            "要等多长时间？",
-            "等多久？"
+            "有一个字我不认识。",
+            "这个字我不懂。"
           ],
           "answers_en": [
-            "How long's the wait?",
-            "How long?"
+            "There's a character I don't know.",
+            "I don't understand this character."
           ]
         },
         {
-          "partner_zh": "一个小时左右。",
-          "partner_en": "About an hour.",
-          "prompt_en": "Say that's too long — ask if there's another restaurant nearby.",
+          "partner_zh": "哪个？给我看看。",
+          "partner_en": "Which one? Show me.",
+          "prompt_en": "Ask what this character means.",
           "answers_zh": [
-            "太长了。这里还有别的饭店吗？",
-            "太久了。近的地方还有饭店吗？"
+            "这个字是什么意思？",
+            "你知道这个字的意思吗？"
           ],
           "answers_en": [
-            "Too long. Is there another restaurant around here?",
-            "Too long. Any other restaurants close by?"
+            "What does this character mean?",
+            "Do you know what this one means?"
           ]
         },
         {
-          "partner_zh": "有，离这儿走五分钟。",
-          "partner_en": "Yes, five minutes' walk from here.",
-          "prompt_en": "Ask which way.",
+          "partner_zh": "是“低”，高低的“低”。",
+          "partner_en": "It's 'low' — as in 'high and low'.",
+          "prompt_en": "Ask them to explain with an example.",
           "answers_zh": [
-            "往哪边走？",
-            "怎么走？"
+            "你能说明一下吗？",
+            "能说一个句子吗？"
           ],
           "answers_en": [
-            "Which way?",
-            "How do I get there?"
+            "Could you explain it?",
+            "Can you give me a sentence?"
           ]
         },
         {
-          "partner_zh": "出门往右，一直走就到了。",
-          "partner_en": "Turn right out of the door and keep going.",
-          "prompt_en": "Thank them.",
+          "partner_zh": "比如：这个桌子很低。",
+          "partner_en": "For example: this table is very low.",
+          "prompt_en": "Say you understand now, thanks.",
           "answers_zh": [
-            "谢谢你！",
-            "好的，谢谢！"
+            "我懂了，谢谢！",
+            "明白了，谢谢你！"
           ],
           "answers_en": [
-            "Thank you!",
-            "OK, thanks!"
+            "I get it now, thanks!",
+            "Got it, thank you!"
           ]
         }
       ],
-      "closing_zh": "不客气，下次再来！",
-      "closing_en": "You're welcome — come back next time!"
+      "closing_zh": "不客气！",
+      "closing_en": "You're welcome!"
     }
   ]
 }
