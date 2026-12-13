@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "level": 2,
   "plan": {
-    "focus_en": "比如 (for example) to give an example, and 主要 (mainly).",
+    "focus_en": "就要…了 (about to…): 明天就要看最后一个了. And 加油! for encouragement.",
     "items": [
       {
         "kind": "cards",
@@ -14,355 +14,272 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 我的意见",
-        "ref": "2026-12-12-s2"
+        "title_en": "Read and read aloud: 加油！",
+        "ref": "2026-12-13-s1"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: planning a group project",
-        "ref": "2026-12-12-m2"
+        "title_en": "Guided mission: changing a train ticket",
+        "ref": "2026-12-13-m2"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-12-s1",
+      "id": "2026-12-13-s1",
       "level": 2,
-      "topic": "archive fashion",
-      "title_zh": "太短的衣服",
-      "title_en": "Too short",
+      "topic": "anime",
+      "title_zh": "加油！",
+      "title_en": "Come on!",
       "paragraphs": [
         [
           "我",
+          "最近",
           "在",
-          "网上",
-          "看到",
-          "许多",
-          "老",
-          "衣服",
-          "。"
-        ],
-        [
-          "比如",
-          "，",
-          "有",
+          "看",
           "一",
-          "件",
-          "很",
-          "有名",
-          "的",
-          "白",
-          "衣服",
+          "个",
+          "中国",
+          "节目",
           "，",
-          "可是",
-          "它",
-          "很",
-          "短",
+          "说",
+          "的",
+          "是",
+          "一",
+          "个",
+          "打球",
+          "的",
+          "男孩儿",
           "。"
         ],
         [
-          "我",
-          "想",
-          "：",
-          "短",
-          "的",
-          "衣服",
-          "也",
-          "很",
-          "好看",
+          "他",
+          "打",
+          "得",
+          "不",
+          "好",
           "，",
-          "就",
-          "买",
+          "大家",
+          "都",
+          "笑",
+          "他",
+          "。"
+        ],
+        [
+          "可是",
+          "他",
+          "的",
+          "朋友",
+          "们",
+          "经常",
+          "说",
+          "：",
+          "“",
+          "加油",
+          "！",
+          "你",
+          "一定",
+          "能",
+          "做到",
+          "！",
+          "”"
+        ],
+        [
+          "后来",
+          "，",
+          "他",
+          "越来越",
+          "好",
+          "，",
+          "成为",
           "了",
-          "。",
-          "它",
+          "队",
+          "里",
+          "最",
+          "好",
+          "的",
+          "人",
+          "。"
+        ],
+        [
+          "明天",
+          "就要",
+          "看",
+          "最后",
+          "一",
+          "个",
+          "了",
+          "！",
+          "我",
+          "很",
+          "想",
+          "看",
+          "，",
           "也",
           "不",
-          "贵",
-          "，",
-          "只",
-          "要",
-          "两百",
-          "块",
-          "。"
-        ],
-        [
-          "衣服",
-          "来",
-          "了",
-          "以后",
-          "，",
-          "我",
-          "穿",
-          "上",
-          "试",
-          "了",
-          "试",
-          "，",
-          "真的",
-          "太",
-          "短",
-          "了",
-          "！"
-        ],
-        [
-          "我",
-          "送",
-          "给",
-          "了",
-          "弟弟",
-          "，",
-          "他",
-          "穿",
-          "着",
-          "很",
-          "好看",
-          "。",
-          "他",
-          "非常",
-          "高兴",
+          "想",
+          "看",
+          "完",
           "。"
         ]
       ],
       "translations": [
-        "I saw lots of vintage clothes online.",
-        "For example, there was a famous white top, but it was very short.",
-        "I thought: short clothes can look good too — so I bought it. It wasn't expensive either — only two hundred kuai.",
-        "When it arrived, I tried it on — it really was too short!",
-        "I gave it to my little brother, and it looks great on him. He's thrilled."
+        "Lately I've been watching a Chinese show about a boy who plays football.",
+        "He's not very good, and everyone laughs at him.",
+        "But his friends keep saying: “Come on! You can definitely do it!”",
+        "Later he gets better and better, and becomes the best player on the team.",
+        "Tomorrow I'm about to watch the last episode! I really want to watch it, but I don't want it to end."
       ],
       "names": [],
       "new_words": [
-        "许多",
-        "比如",
-        "短"
+        "加油",
+        "后来",
+        "就要"
       ],
       "glossary": [
         {
-          "word": "许多",
-          "english": "many; lots of"
+          "word": "加油",
+          "english": "come on! (encouragement)"
         },
         {
-          "word": "比如",
-          "english": "for example"
+          "word": "后来",
+          "english": "later; afterwards"
         },
         {
-          "word": "短",
-          "english": "short"
+          "word": "就要",
+          "english": "about to"
         }
       ]
     },
     {
-      "id": "2026-12-12-s2",
+      "id": "2026-12-13-s2",
       "level": 2,
-      "topic": "business & finance",
-      "title_zh": "我的意见",
-      "title_en": "My opinion",
+      "topic": "travel",
+      "title_zh": "省钱去北京",
+      "title_en": "Beijing on a budget",
       "paragraphs": [
         [
-          "今天",
-          "上午",
+          "我",
+          "和",
+          "朋友",
+          "想",
+          "去",
+          "北京",
+          "玩",
           "，",
+          "可是",
           "我们",
-          "公司",
-          "开会",
+          "的",
+          "钱",
+          "不",
+          "多",
           "。"
         ],
         [
           "我们",
-          "主要",
-          "讨论",
+          "想",
           "了",
-          "明年",
+          "许多",
+          "省",
+          "钱",
+          "的",
+          "办法",
+          "。"
+        ],
+        [
+          "我们",
+          "坐",
+          "火车",
+          "，",
+          "不",
+          "坐",
+          "飞机",
+          "。",
+          "我们",
+          "住",
+          "在",
+          "朋友",
+          "家",
+          "。"
+        ],
+        [
+          "吃饭",
+          "的",
+          "时候",
+          "，",
+          "我们",
+          "不",
+          "去",
+          "大",
+          "饭店",
+          "，",
+          "只",
+          "吃",
+          "包子",
+          "和",
+          "面条儿",
+          "。"
+        ],
+        [
+          "五",
+          "天",
+          "，",
+          "我们",
+          "只",
+          "花",
+          "了",
+          "一千",
+          "块",
+          "，",
+          "没有",
+          "超过",
+          "我们",
           "的",
           "计划",
-          "。",
-          "大家",
-          "都",
-          "说",
-          "了",
-          "自己",
-          "的",
-          "意见",
-          "。"
-        ],
-        [
-          "我",
-          "是",
-          "新",
-          "来",
-          "的",
-          "，",
-          "很",
-          "怕",
-          "说",
-          "。",
-          "因为",
-          "大家",
-          "都",
-          "比",
-          "我",
-          "大",
-          "，",
-          "工作",
-          "了",
-          "很",
-          "多",
-          "年",
-          "。"
-        ],
-        [
-          "可是",
-          "最后",
-          "，",
-          "我",
-          "也",
-          "说",
-          "了",
-          "我",
-          "的",
-          "意见",
-          "。"
-        ],
-        [
-          "大家",
-          "都",
-          "觉得",
-          "我",
-          "的",
-          "意见",
-          "很",
-          "好",
-          "。",
-          "我",
-          "很",
-          "开心",
-          "，",
-          "下次",
-          "我",
-          "还",
-          "要",
-          "说",
-          "。"
+          "！"
         ]
       ],
       "translations": [
-        "This morning our company had a meeting.",
-        "We mainly discussed next year's plan. Everyone gave their opinion.",
-        "I'm new, so I was scared to speak. Everyone's older than me and has worked for years.",
-        "But in the end I gave my opinion too.",
-        "Everyone thought my idea was good. I was really happy — next time I'll speak up again."
+        "My friend and I wanted to go to Beijing, but we didn't have much money.",
+        "We came up with lots of ways to save money.",
+        "We took the train, not a plane. We stayed at a friend's place.",
+        "For meals we skipped the big restaurants and ate only buns and noodles.",
+        "In five days we spent just a thousand kuai — we didn't go over our budget!"
       ],
-      "names": [],
+      "names": [
+        "北京"
+      ],
       "new_words": [
-        "主要",
-        "讨论",
-        "意见"
+        "省",
+        "超过"
       ],
       "glossary": [
         {
-          "word": "主要",
-          "english": "mainly"
+          "word": "北京",
+          "english": "Beijing"
         },
         {
-          "word": "讨论",
-          "english": "to discuss"
+          "word": "省",
+          "english": "to save"
         },
         {
-          "word": "意见",
-          "english": "opinion; idea"
+          "word": "超过",
+          "english": "to go over; to exceed"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-12-m1",
+      "id": "2026-12-13-m1",
       "level": 2,
-      "title": "Buying shoes",
-      "role": "服务员",
-      "goal": "Buy a pair of shoes in your size.",
+      "title": "Is it real?",
+      "role": "卖东西的",
+      "goal": "At a market, check whether a 'famous brand' bag is genuine.",
       "new_words": [
         {
-          "word": "脚",
-          "english": "foot"
-        },
-        {
-          "word": "查",
-          "english": "to check"
-        }
-      ],
-      "steps": [
-        {
-          "partner_zh": "你好，想买什么？",
-          "partner_en": "Hello, what are you looking for?",
-          "prompt_en": "Say you'd like to buy shoes.",
-          "answers_zh": [
-            "我想买鞋。",
-            "我要买一双鞋。"
-          ],
-          "answers_en": [
-            "I'd like to buy some shoes.",
-            "I want a pair of shoes."
-          ]
-        },
-        {
-          "partner_zh": "你的脚多大？",
-          "partner_en": "What size are your feet?",
-          "prompt_en": "Say size forty-two.",
-          "answers_zh": [
-            "四十二号。",
-            "我穿四十二号的。"
-          ],
-          "answers_en": [
-            "Forty-two.",
-            "I'm a forty-two."
-          ]
-        },
-        {
-          "partner_zh": "我查一下。……对不起，这个只有四十一号的。",
-          "partner_en": "Let me check. … Sorry, we only have this one in forty-one.",
-          "prompt_en": "Ask if they have other colours in your size.",
-          "answers_zh": [
-            "别的有四十二号的吗？",
-            "那黑的有没有？"
-          ],
-          "answers_en": [
-            "Do any others come in forty-two?",
-            "What about the black ones?"
-          ]
-        },
-        {
-          "partner_zh": "黑的有，你试试。",
-          "partner_en": "The black ones do — try them on.",
-          "prompt_en": "Say they fit well — you'll take them.",
-          "answers_zh": [
-            "很合适，我要了。",
-            "这个很好，就要这双。"
-          ],
-          "answers_en": [
-            "They fit well, I'll take them.",
-            "These are great — I'll have them."
-          ]
-        }
-      ],
-      "closing_zh": "好的，谢谢！",
-      "closing_en": "Great, thanks!"
-    },
-    {
-      "id": "2026-12-12-m2",
-      "level": 2,
-      "title": "Planning a group project",
-      "role": "同学",
-      "goal": "Discuss with a classmate what your group project should be about.",
-      "new_words": [
-        {
-          "word": "讨论",
-          "english": "to discuss"
-        },
-        {
-          "word": "比如",
-          "english": "for example"
+          "word": "假",
+          "english": "fake"
         },
         {
           "word": "不少",
@@ -371,60 +288,133 @@
       ],
       "steps": [
         {
-          "partner_zh": "我们什么时候讨论一下作业？",
-          "partner_en": "When shall we talk about the project?",
-          "prompt_en": "Say now is fine.",
+          "partner_zh": "你看这个包，很有名的！",
+          "partner_en": "Look at this bag — it's a famous brand!",
+          "prompt_en": "Ask how much it is.",
           "answers_zh": [
-            "现在就可以。",
-            "现在讨论吧。"
+            "多少钱？",
+            "这个包多少钱？"
           ],
           "answers_en": [
-            "Now's fine.",
-            "Let's discuss it now."
+            "How much?",
+            "How much is this bag?"
           ]
         },
         {
-          "partner_zh": "你想写什么？",
-          "partner_en": "What do you want to write about?",
-          "prompt_en": "Say something about China — for example, Chinese food.",
+          "partner_zh": "两百块。",
+          "partner_en": "Two hundred kuai.",
+          "prompt_en": "Say that's very cheap — is it fake?",
           "answers_zh": [
-            "写中国的东西，比如中国菜。",
-            "比如中国菜，怎么样？"
+            "这么少？是不是假的？",
+            "太少了，是假的吧？"
           ],
           "answers_en": [
-            "Something about China — Chinese food, for example.",
-            "How about Chinese food, for example?"
+            "That cheap? Is it a fake?",
+            "So cheap — it's fake, isn't it?"
           ]
         },
         {
-          "partner_zh": "好主意！我知道不少中国菜。",
-          "partner_en": "Good idea! I know quite a few Chinese dishes.",
-          "prompt_en": "Say great — you'll write about noodles.",
+          "partner_zh": "不是假的！我卖了不少。",
+          "partner_en": "It's not fake! I've sold quite a few.",
+          "prompt_en": "Say you don't believe it — you'll leave it.",
           "answers_zh": [
-            "太好了，我写面条儿。",
-            "好，那我写面条儿吧。"
+            "我不相信，不要了。",
+            "我不太相信，下次吧。"
           ],
           "answers_en": [
-            "Great, I'll do noodles.",
-            "OK, I'll write about noodles then."
+            "I don't believe you — I'll pass.",
+            "I'm not convinced — maybe next time."
           ]
         },
         {
-          "partner_zh": "我写包子。明天给老师看。",
-          "partner_en": "I'll do buns. We'll show the teacher tomorrow.",
-          "prompt_en": "Say OK, see you tomorrow.",
+          "partner_zh": "好吧，一百块给你！",
+          "partner_en": "Fine, a hundred kuai!",
+          "prompt_en": "Say no thanks, goodbye.",
           "answers_zh": [
-            "好，明天见！",
-            "没问题，明天见。"
+            "不用了，谢谢，再见。",
+            "谢谢，不要了。"
           ],
           "answers_en": [
-            "OK, see you tomorrow!",
-            "No problem, see you tomorrow."
+            "No thanks, bye.",
+            "Thanks, but no."
           ]
         }
       ],
-      "closing_zh": "明天见！",
-      "closing_en": "See you tomorrow!"
+      "closing_zh": "好吧，再见！",
+      "closing_en": "OK, bye then!"
+    },
+    {
+      "id": "2026-12-13-m2",
+      "level": 2,
+      "title": "Changing a train ticket",
+      "role": "卖票的",
+      "goal": "Your plans changed. Change your train ticket to a different time.",
+      "new_words": [
+        {
+          "word": "改",
+          "english": "to change"
+        },
+        {
+          "word": "就要",
+          "english": "about to"
+        }
+      ],
+      "steps": [
+        {
+          "partner_zh": "你好，有什么事？",
+          "partner_en": "Hello, how can I help?",
+          "prompt_en": "Say you'd like to change your ticket.",
+          "answers_zh": [
+            "我想改一下我的票。",
+            "我要改票。"
+          ],
+          "answers_en": [
+            "I'd like to change my ticket.",
+            "I need to change my ticket."
+          ]
+        },
+        {
+          "partner_zh": "你的车就要开了！要改到几点？",
+          "partner_en": "Your train's about to leave! What time do you want to change to?",
+          "prompt_en": "Say tomorrow morning.",
+          "answers_zh": [
+            "明天上午的。",
+            "改到明天早上。"
+          ],
+          "answers_en": [
+            "Tomorrow morning.",
+            "Change it to tomorrow morning."
+          ]
+        },
+        {
+          "partner_zh": "明天上午九点，可以吗？",
+          "partner_en": "Nine tomorrow morning — is that OK?",
+          "prompt_en": "Say yes, and ask if it costs extra.",
+          "answers_zh": [
+            "可以。要加钱吗？",
+            "好的，还要给钱吗？"
+          ],
+          "answers_en": [
+            "Yes. Do I have to pay extra?",
+            "Fine — is there an extra charge?"
+          ]
+        },
+        {
+          "partner_zh": "不用加钱。这是你的新票。",
+          "partner_en": "No extra charge. Here's your new ticket.",
+          "prompt_en": "Thank them.",
+          "answers_zh": [
+            "太好了，谢谢！",
+            "谢谢你！"
+          ],
+          "answers_en": [
+            "Great, thanks!",
+            "Thank you!"
+          ]
+        }
+      ],
+      "closing_zh": "不客气，明天别晚了！",
+      "closing_en": "You're welcome — don't be late tomorrow!"
     }
   ]
 }
