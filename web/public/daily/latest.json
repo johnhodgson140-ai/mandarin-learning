@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "level": 2,
   "plan": {
-    "focus_en": "Verb + 的 + 是 to say what something shows: 他画的是… (what he drew was…).",
+    "focus_en": "…的时候 (when…): 他年轻的时候 (when he was young).",
     "items": [
       {
         "kind": "cards",
@@ -14,123 +14,133 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 弟弟的画",
-        "ref": "2026-12-14-s2"
+        "title_en": "Read and read aloud: 爸爸年轻的时候",
+        "ref": "2026-12-15-s1"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: a holiday by the sea",
-        "ref": "2026-12-14-m1"
+        "title_en": "Guided mission: a missing cat",
+        "ref": "2026-12-15-m2"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-14-s1",
+      "id": "2026-12-15-s1",
       "level": 2,
-      "topic": "football",
-      "title_zh": "年轻的新老师",
-      "title_en": "The young new coach",
+      "topic": "archive fashion",
+      "title_zh": "爸爸年轻的时候",
+      "title_en": "When Dad was young",
       "paragraphs": [
         [
-          "我们",
-          "队",
-          "来",
-          "了",
-          "一",
-          "个",
-          "新",
-          "老师",
+          "昨天",
           "，",
-          "他",
-          "很",
-          "年轻",
+          "我",
+          "看",
+          "了",
+          "爸爸",
+          "以前",
+          "的",
+          "照片",
           "。"
         ],
         [
           "他",
+          "年轻",
+          "的",
+          "时候",
+          "，",
+          "穿",
+          "的",
+          "衣服",
+          "十分",
+          "好看",
+          "。"
+        ],
+        [
+          "照片",
+          "里",
+          "，",
+          "他",
+          "穿",
+          "着",
+          "一",
+          "件",
+          "黑",
+          "衣服",
+          "，",
+          "他",
+          "的",
+          "样子",
+          "和",
+          "我",
+          "很",
+          "像",
+          "。"
+        ],
+        [
+          "我",
+          "问",
+          "：",
+          "“",
+          "这",
+          "件",
+          "衣服",
+          "还",
+          "在",
+          "吗",
+          "？",
+          "”",
+          "爸爸",
           "说",
           "：",
           "“",
-          "我们",
-          "打球",
-          "的",
-          "方法",
-          "要",
-          "改",
+          "在",
+          "！",
+          "我",
+          "一直",
+          "留",
+          "着",
           "。",
           "”"
         ],
         [
-          "以前",
-          "我们",
-          "都",
-          "自己",
-          "跑",
-          "，",
           "现在",
-          "我们",
-          "一起",
-          "打",
-          "。"
-        ],
-        [
-          "打球",
+          "，",
+          "我",
+          "穿",
+          "着",
+          "爸爸",
           "的",
-          "时候",
-          "，",
-          "他",
-          "一直",
-          "在",
-          "我们",
-          "身边",
-          "说",
-          "：",
-          "“",
-          "加油",
-          "！",
-          "加油",
-          "！",
-          "”"
-        ],
-        [
-          "上",
-          "个",
-          "星期",
-          "，",
-          "我们",
-          "进",
-          "了",
-          "三",
-          "个",
-          "球",
+          "老",
+          "衣服",
           "。",
           "大家",
           "都",
           "说",
           "，",
-          "这",
-          "个",
+          "我",
+          "和",
+          "爸爸",
           "年轻",
           "的",
-          "老师",
-          "真",
-          "不错",
-          "！"
+          "时候",
+          "一样",
+          "。"
         ]
       ],
       "translations": [
-        "A new coach has joined our team — he's very young.",
-        "He said: “We need to change how we play.”",
-        "We used to all run off on our own; now we play as a team.",
-        "During games he's always beside us, shouting: “Come on! Come on!”",
-        "Last week we scored three goals. Everyone says this young coach is really good!"
+        "Yesterday I looked at Dad's old photos.",
+        "When he was young, he wore really great clothes.",
+        "In one photo he's wearing a black jacket, and he looks just like me.",
+        "I asked: “Is that jacket still around?” Dad said: “Yes! I've kept it all this time.”",
+        "Now I'm wearing Dad's old jacket. Everyone says I look just like Dad when he was young."
       ],
       "names": [],
       "new_words": [
         "年轻",
-        "改",
-        "加油"
+        "十分",
+        "样子"
       ],
       "glossary": [
         {
@@ -138,292 +148,285 @@
           "english": "young"
         },
         {
-          "word": "改",
-          "english": "to change"
+          "word": "十分",
+          "english": "very; extremely"
         },
         {
-          "word": "加油",
-          "english": "come on! (encouragement)"
+          "word": "样子",
+          "english": "appearance; look"
         }
       ]
     },
     {
-      "id": "2026-12-14-s2",
+      "id": "2026-12-15-s2",
       "level": 2,
-      "topic": "daily life",
-      "title_zh": "弟弟的画",
-      "title_en": "My little brother's picture",
+      "topic": "business & finance",
+      "title_zh": "我的广告",
+      "title_en": "My advert",
       "paragraphs": [
         [
-          "我",
-          "弟弟",
-          "五",
-          "岁",
-          "。",
-          "晚上",
-          "睡觉",
-          "以前",
-          "，",
-          "他",
-          "都",
-          "要",
-          "我",
-          "讲",
-          "故事",
+          "我们",
+          "公司",
+          "想",
+          "卖",
+          "一",
+          "个",
+          "新",
+          "手机",
           "。"
         ],
         [
-          "昨天",
-          "夜",
-          "里",
+          "开会",
+          "的",
+          "时候",
           "，",
           "我",
-          "很",
-          "累",
-          "，",
-          "不",
-          "想",
-          "讲",
-          "。",
-          "我",
-          "想",
-          "早",
-          "点",
-          "睡觉",
-          "。"
-        ],
-        [
-          "他",
-          "就",
-          "自己",
-          "画",
+          "提出",
           "了",
           "一",
           "个",
-          "故事",
-          "给",
-          "我",
-          "看",
-          "。"
-        ],
-        [
-          "他",
-          "画",
-          "的",
-          "是",
-          "我们",
-          "两",
-          "个",
-          "人",
-          "在",
-          "一起",
-          "打球",
-          "。"
-        ],
-        [
-          "我",
-          "笑",
-          "了",
-          "，",
-          "说",
+          "意见",
           "：",
-          "“",
-          "真",
-          "好看",
+          "在",
+          "网上",
+          "做",
+          "广告",
+          "。"
+        ],
+        [
+          "大家",
+          "讨论",
+          "了",
+          "很",
+          "长",
+          "时间",
+          "，",
+          "最后",
+          "都",
+          "说",
+          "好",
+          "。"
+        ],
+        [
+          "广告",
+          "出来",
+          "以后",
+          "，",
+          "很",
+          "多",
+          "人",
+          "都",
+          "来",
+          "买",
+          "。",
+          "一",
+          "个",
+          "月",
+          "，",
+          "我们",
+          "卖",
+          "了",
+          "一万",
+          "个",
+          "。"
+        ],
+        [
+          "我",
+          "的",
+          "计划",
+          "实现",
+          "了",
           "！",
-          "晚安",
-          "！",
-          "”",
-          "他",
+          "我",
           "很",
           "高兴",
           "，",
-          "马上",
-          "就",
-          "睡觉",
-          "了",
+          "大家",
+          "也",
+          "很",
+          "高兴",
           "。"
         ]
       ],
       "translations": [
-        "My little brother is five. Every night before bed he wants me to tell him a story.",
-        "Last night I was tired and didn't feel like it. I wanted to get to bed early.",
-        "So he drew a story himself to show me.",
-        "He drew the two of us playing football together.",
-        "I smiled and said: “It's lovely! Good night!” He was really happy and fell asleep straight away."
+        "Our company wants to sell a new phone.",
+        "In a meeting I suggested something: advertising online.",
+        "Everyone discussed it for ages, and in the end they all agreed.",
+        "Once the advert went out, loads of people came to buy it. In one month we sold ten thousand.",
+        "My plan worked! I was really happy, and so was everyone else."
       ],
       "names": [],
       "new_words": [
-        "夜",
-        "画",
-        "晚安"
+        "提出",
+        "广告",
+        "实现"
       ],
       "glossary": [
         {
-          "word": "夜",
-          "english": "night"
+          "word": "提出",
+          "english": "to put forward"
         },
         {
-          "word": "画",
-          "english": "to draw"
+          "word": "广告",
+          "english": "advert"
         },
         {
-          "word": "晚安",
-          "english": "good night"
+          "word": "实现",
+          "english": "to come true; to be achieved"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-14-m1",
+      "id": "2026-12-15-m1",
       "level": 2,
-      "title": "A holiday by the sea",
-      "role": "朋友",
-      "goal": "Tell a friend about your plan to go to the seaside.",
+      "title": "Joining the gym",
+      "role": "工作人员",
+      "goal": "Ask about joining a sports centre.",
       "new_words": [
         {
-          "word": "海",
-          "english": "sea"
+          "word": "运动",
+          "english": "to exercise; sport"
         },
-        {
-          "word": "十分",
-          "english": "very"
-        },
-        {
-          "word": "自由",
-          "english": "free"
-        }
-      ],
-      "steps": [
-        {
-          "partner_zh": "放假你打算去哪儿？",
-          "partner_en": "Where are you going for the holidays?",
-          "prompt_en": "Say you want to go to the seaside.",
-          "answers_zh": [
-            "我想去海边。",
-            "去看海！"
-          ],
-          "answers_en": [
-            "I want to go to the seaside.",
-            "To see the sea!"
-          ]
-        },
-        {
-          "partner_zh": "和谁一起去？",
-          "partner_en": "Who are you going with?",
-          "prompt_en": "Say on your own — it feels freer.",
-          "answers_zh": [
-            "我自己去，这样很自由。",
-            "一个人去，比较自由。"
-          ],
-          "answers_en": [
-            "On my own — it's more freedom that way.",
-            "Alone — it's freer."
-          ]
-        },
-        {
-          "partner_zh": "那里冷不冷？",
-          "partner_en": "Is it cold there?",
-          "prompt_en": "Say it's very cold, but you're not afraid.",
-          "answers_zh": [
-            "十分冷，可是我不怕。",
-            "很冷，没关系。"
-          ],
-          "answers_en": [
-            "Very cold, but I'm not bothered.",
-            "Cold — doesn't matter."
-          ]
-        },
-        {
-          "partner_zh": "好，给我发照片！",
-          "partner_en": "OK, send me photos!",
-          "prompt_en": "Say of course.",
-          "answers_zh": [
-            "一定！",
-            "没问题，我给你发。"
-          ],
-          "answers_en": [
-            "Definitely!",
-            "No problem, I'll send you some."
-          ]
-        }
-      ],
-      "closing_zh": "祝你玩得开心！",
-      "closing_en": "Have a great time!"
-    },
-    {
-      "id": "2026-12-14-m2",
-      "level": 2,
-      "title": "Choosing a room",
-      "role": "前台",
-      "goal": "Book a hotel room and pick the cheaper option.",
-      "new_words": [
         {
           "word": "条件",
-          "english": "conditions; facilities"
-        },
-        {
-          "word": "省",
-          "english": "to save"
+          "english": "facilities; conditions"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你好，要大房间还是小房间？",
-          "partner_en": "Hello — big room or small room?",
-          "prompt_en": "Ask what the difference is.",
+          "partner_zh": "你好，有什么事？",
+          "partner_en": "Hello, can I help?",
+          "prompt_en": "Say you'd like to exercise here.",
           "answers_zh": [
-            "有什么不同？",
-            "两个房间有什么不同？"
+            "我想在这里运动。",
+            "我想来这里运动。"
           ],
           "answers_en": [
-            "What's the difference?",
-            "How are the two rooms different?"
+            "I'd like to exercise here.",
+            "I want to start exercising here."
           ]
         },
         {
-          "partner_zh": "大房间条件好一点儿，四百块。小房间两百块。",
-          "partner_en": "The big room is a bit nicer — 400. The small one is 200.",
-          "prompt_en": "Say you'll take the small one to save money.",
+          "partner_zh": "好啊。我们这里条件很好，有很多东西可以用。",
+          "partner_en": "Great. Our facilities are excellent — lots of equipment to use.",
+          "prompt_en": "Ask how much a month is.",
           "answers_zh": [
-            "我要小的，省一点儿钱。",
-            "小房间吧，可以省钱。"
+            "一个月多少钱？",
+            "一个月要多少钱？"
           ],
           "answers_en": [
-            "The small one — I'll save a bit of money.",
-            "Small room, to save money."
+            "How much per month?",
+            "How much is it a month?"
           ]
         },
         {
-          "partner_zh": "好的。住几天？",
-          "partner_en": "Sure. How many nights?",
-          "prompt_en": "Say two nights.",
+          "partner_zh": "两百块。学生一百五。",
+          "partner_en": "Two hundred. Students pay one-fifty.",
+          "prompt_en": "Say you're a student.",
           "answers_zh": [
-            "两天。",
-            "住两天。"
+            "我是学生。",
+            "我是大学生。"
           ],
           "answers_en": [
-            "Two nights.",
-            "Two nights, please."
+            "I'm a student.",
+            "I'm a university student."
           ]
         },
         {
-          "partner_zh": "一共四百块。",
-          "partner_en": "That's 400 altogether.",
-          "prompt_en": "Say here you go.",
+          "partner_zh": "好的，那一百五。今天就可以开始。",
+          "partner_en": "OK, one-fifty then. You can start today.",
+          "prompt_en": "Say great, you'll start today.",
           "answers_zh": [
-            "给你。",
-            "好，给你钱。"
+            "太好了，我今天就来。",
+            "好，今天就开始！"
           ],
           "answers_en": [
-            "Here you go.",
-            "OK, here's the money."
+            "Great, I'll come today.",
+            "OK, starting today!"
           ]
         }
       ],
-      "closing_zh": "谢谢，这是你的房卡。",
-      "closing_en": "Thanks — here's your key card."
+      "closing_zh": "欢迎！加油！",
+      "closing_en": "Welcome — go for it!"
+    },
+    {
+      "id": "2026-12-15-m2",
+      "level": 2,
+      "title": "A missing cat",
+      "role": "朋友",
+      "goal": "Your friend's cat has gone missing. Help them look for it.",
+      "new_words": [
+        {
+          "word": "猫",
+          "english": "cat"
+        },
+        {
+          "word": "刚才",
+          "english": "just now"
+        },
+        {
+          "word": "通",
+          "english": "to get through (by phone)"
+        }
+      ],
+      "steps": [
+        {
+          "partner_zh": "我的猫不见了！",
+          "partner_en": "My cat's gone missing!",
+          "prompt_en": "Ask when it went missing.",
+          "answers_zh": [
+            "什么时候不见的？",
+            "它什么时候走的？"
+          ],
+          "answers_en": [
+            "When did it go missing?",
+            "When did it go?"
+          ]
+        },
+        {
+          "partner_zh": "刚才还在门口。",
+          "partner_en": "It was at the door just now.",
+          "prompt_en": "Say don't worry, you'll help look.",
+          "answers_zh": [
+            "别着急，我帮你找。",
+            "没关系，我们一起找。"
+          ],
+          "answers_en": [
+            "Don't worry, I'll help you look.",
+            "It's OK, let's look together."
+          ]
+        },
+        {
+          "partner_zh": "我给妈妈打电话，打不通。",
+          "partner_en": "I called my mum but couldn't get through.",
+          "prompt_en": "Say you just saw a cat downstairs — is it that one?",
+          "answers_zh": [
+            "我刚才在楼下看到一只猫，是它吗？",
+            "楼下有一只猫，是你的吗？"
+          ],
+          "answers_en": [
+            "I just saw a cat downstairs — is that it?",
+            "There's a cat downstairs — is it yours?"
+          ]
+        },
+        {
+          "partner_zh": "是！太好了！",
+          "partner_en": "Yes! Brilliant!",
+          "prompt_en": "Say let's go down and get it.",
+          "answers_zh": [
+            "我们快下去吧！",
+            "走，我们去找它。"
+          ],
+          "answers_en": [
+            "Let's go down, quick!",
+            "Come on, let's go get it."
+          ]
+        }
+      ],
+      "closing_zh": "谢谢你！",
+      "closing_en": "Thank you!"
     }
   ]
 }
