@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "level": 2,
   "plan": {
-    "focus_en": "…的时候 (when…): 他年轻的时候 (when he was young).",
+    "focus_en": "Result complement 错: 走错了方向 (went the wrong way); 才 for 'not until': 九点才回到房间.",
     "items": [
       {
         "kind": "cards",
@@ -14,234 +14,226 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 爸爸年轻的时候",
-        "ref": "2026-12-15-s1"
+        "title_en": "Read and read aloud: 走错了方向",
+        "ref": "2026-12-16-s2"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: a missing cat",
-        "ref": "2026-12-15-m2"
+        "title_en": "Guided mission: cinema tickets",
+        "ref": "2026-12-16-m1"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-15-s1",
+      "id": "2026-12-16-s1",
       "level": 2,
-      "topic": "archive fashion",
-      "title_zh": "爸爸年轻的时候",
-      "title_en": "When Dad was young",
+      "topic": "anime",
+      "title_zh": "两个人和一只猫",
+      "title_en": "Two people and a cat",
       "paragraphs": [
         [
-          "昨天",
-          "，",
           "我",
+          "刚才",
           "看",
+          "完",
           "了",
-          "爸爸",
-          "以前",
-          "的",
-          "照片",
-          "。"
-        ],
-        [
-          "他",
-          "年轻",
-          "的",
-          "时候",
-          "，",
-          "穿",
-          "的",
-          "衣服",
-          "十分",
-          "好看",
-          "。"
-        ],
-        [
-          "照片",
-          "里",
-          "，",
-          "他",
-          "穿",
-          "着",
           "一",
-          "件",
-          "黑",
-          "衣服",
+          "个",
+          "中国",
+          "节目",
+          "。"
+        ],
+        [
+          "这",
+          "是",
+          "一",
+          "个",
+          "爱情",
+          "故事",
+          "。",
+          "一",
+          "个",
+          "男孩儿",
+          "有",
+          "一",
+          "只",
+          "猫",
+          "。"
+        ],
+        [
+          "有",
+          "一",
+          "天",
           "，",
+          "它",
+          "走",
+          "了",
+          "，",
+          "一",
+          "个",
+          "女孩儿",
+          "帮",
           "他",
-          "的",
-          "样子",
+          "找",
+          "。",
+          "后来",
+          "，",
+          "他们",
+          "成",
+          "了",
+          "朋友",
+          "。"
+        ],
+        [
+          "最后",
+          "，",
+          "他们",
+          "在",
+          "一起",
+          "了",
+          "，",
+          "它",
+          "也",
           "和",
+          "他们",
+          "住",
+          "在",
+          "一起",
+          "。"
+        ],
+        [
           "我",
           "很",
-          "像",
-          "。"
-        ],
-        [
-          "我",
-          "问",
-          "：",
-          "“",
+          "喜欢",
           "这",
-          "件",
-          "衣服",
-          "还",
-          "在",
-          "吗",
-          "？",
-          "”",
-          "爸爸",
-          "说",
-          "：",
-          "“",
-          "在",
-          "！",
-          "我",
-          "一直",
-          "留",
-          "着",
+          "个",
+          "故事",
           "。",
-          "”"
-        ],
-        [
-          "现在",
-          "，",
           "我",
-          "穿",
-          "着",
-          "爸爸",
-          "的",
-          "老",
-          "衣服",
-          "。",
-          "大家",
-          "都",
-          "说",
-          "，",
-          "我",
-          "和",
-          "爸爸",
-          "年轻",
-          "的",
-          "时候",
-          "一样",
-          "。"
+          "也",
+          "想",
+          "要",
+          "一",
+          "只",
+          "猫",
+          "！"
         ]
       ],
       "translations": [
-        "Yesterday I looked at Dad's old photos.",
-        "When he was young, he wore really great clothes.",
-        "In one photo he's wearing a black jacket, and he looks just like me.",
-        "I asked: “Is that jacket still around?” Dad said: “Yes! I've kept it all this time.”",
-        "Now I'm wearing Dad's old jacket. Everyone says I look just like Dad when he was young."
+        "I've just finished watching a Chinese show.",
+        "It's a love story. A boy has a cat.",
+        "One day it runs off, and a girl helps him look for it. Later they become friends.",
+        "In the end they get together, and it lives with them too.",
+        "I really liked this story. I want a cat too!"
       ],
       "names": [],
       "new_words": [
-        "年轻",
-        "十分",
-        "样子"
+        "刚才",
+        "爱情",
+        "猫"
       ],
       "glossary": [
         {
-          "word": "年轻",
-          "english": "young"
+          "word": "刚才",
+          "english": "just now"
         },
         {
-          "word": "十分",
-          "english": "very; extremely"
+          "word": "爱情",
+          "english": "romance; love"
         },
         {
-          "word": "样子",
-          "english": "appearance; look"
+          "word": "猫",
+          "english": "cat"
         }
       ]
     },
     {
-      "id": "2026-12-15-s2",
+      "id": "2026-12-16-s2",
       "level": 2,
-      "topic": "business & finance",
-      "title_zh": "我的广告",
-      "title_en": "My advert",
+      "topic": "travel",
+      "title_zh": "走错了方向",
+      "title_en": "The wrong way",
       "paragraphs": [
         [
-          "我们",
-          "公司",
-          "想",
-          "卖",
-          "一",
+          "上",
           "个",
-          "新",
-          "手机",
-          "。"
-        ],
-        [
-          "开会",
-          "的",
-          "时候",
+          "星期",
           "，",
           "我",
-          "提出",
+          "和",
+          "朋友",
+          "去",
+          "山",
+          "里",
+          "玩",
+          "。"
+        ],
+        [
+          "我们",
+          "走",
           "了",
-          "一",
+          "两",
           "个",
-          "意见",
-          "：",
-          "在",
-          "网上",
-          "做",
-          "广告",
-          "。"
-        ],
-        [
-          "大家",
-          "讨论",
+          "小时",
+          "，",
+          "发现",
+          "走",
+          "错",
           "了",
-          "很",
-          "长",
-          "时间",
-          "，",
-          "最后",
-          "都",
-          "说",
-          "好",
-          "。"
+          "方向",
+          "！"
         ],
         [
-          "广告",
-          "出来",
-          "以后",
+          "天",
+          "就要",
+          "黑",
+          "了",
           "，",
-          "很",
-          "多",
-          "人",
-          "都",
-          "来",
-          "买",
+          "我们",
+          "的",
+          "水",
+          "也",
+          "不",
+          "够",
+          "了",
           "。",
-          "一",
-          "个",
-          "月",
-          "，",
-          "我们",
-          "卖",
-          "了",
-          "一万",
-          "个",
+          "我",
+          "有",
+          "一点儿",
+          "怕",
           "。"
         ],
         [
-          "我",
-          "的",
-          "计划",
-          "实现",
-          "了",
-          "！",
-          "我",
-          "很",
-          "高兴",
+          "后来",
           "，",
-          "大家",
+          "一",
+          "个",
+          "老人",
+          "经过",
+          "，",
+          "告诉",
+          "我们",
+          "往",
+          "哪儿",
+          "走",
+          "。"
+        ],
+        [
+          "晚上",
+          "九",
+          "点",
+          "，",
+          "我们",
+          "才",
+          "回到",
+          "房间",
+          "。",
+          "我们",
+          "很",
+          "累",
+          "，",
+          "可是",
           "也",
           "很",
           "高兴",
@@ -249,184 +241,179 @@
         ]
       ],
       "translations": [
-        "Our company wants to sell a new phone.",
-        "In a meeting I suggested something: advertising online.",
-        "Everyone discussed it for ages, and in the end they all agreed.",
-        "Once the advert went out, loads of people came to buy it. In one month we sold ten thousand.",
-        "My plan worked! I was really happy, and so was everyone else."
+        "Last week my friend and I went to the mountains.",
+        "After walking for two hours, we realised we'd gone the wrong way!",
+        "It was about to get dark, and we were running out of water. I was a bit scared.",
+        "Then an old man came by and told us which way to go.",
+        "We didn't get back to our room until nine at night. We were exhausted, but happy too."
       ],
       "names": [],
       "new_words": [
-        "提出",
-        "广告",
-        "实现"
+        "方向",
+        "够"
       ],
       "glossary": [
         {
-          "word": "提出",
-          "english": "to put forward"
+          "word": "方向",
+          "english": "direction"
         },
         {
-          "word": "广告",
-          "english": "advert"
-        },
-        {
-          "word": "实现",
-          "english": "to come true; to be achieved"
+          "word": "够",
+          "english": "enough"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-15-m1",
+      "id": "2026-12-16-m1",
       "level": 2,
-      "title": "Joining the gym",
-      "role": "工作人员",
-      "goal": "Ask about joining a sports centre.",
+      "title": "Cinema tickets",
+      "role": "卖票的",
+      "goal": "Buy cinema tickets for you and two friends, and choose seats.",
       "new_words": [
         {
-          "word": "运动",
-          "english": "to exercise; sport"
+          "word": "排",
+          "english": "row"
         },
         {
-          "word": "条件",
-          "english": "facilities; conditions"
+          "word": "够",
+          "english": "enough"
+        }
+      ],
+      "steps": [
+        {
+          "partner_zh": "你好，看哪个电影？",
+          "partner_en": "Hi, which film?",
+          "prompt_en": "Say the seven o'clock film, three tickets.",
+          "answers_zh": [
+            "七点的，三张票。",
+            "七点的电影，要三张。"
+          ],
+          "answers_en": [
+            "The seven o'clock, three tickets.",
+            "Seven o'clock, three please."
+          ]
+        },
+        {
+          "partner_zh": "前边的座不够了，后边可以吗？",
+          "partner_en": "There aren't enough seats at the front — is the back OK?",
+          "prompt_en": "Ask which row.",
+          "answers_zh": [
+            "第几排？",
+            "是哪一排？"
+          ],
+          "answers_en": [
+            "Which row?",
+            "What row is it?"
+          ]
+        },
+        {
+          "partner_zh": "第十排，三个人在一起。",
+          "partner_en": "Row ten, all three together.",
+          "prompt_en": "Say that's fine.",
+          "answers_zh": [
+            "可以，就要第十排。",
+            "没问题。"
+          ],
+          "answers_en": [
+            "Fine, row ten it is.",
+            "No problem."
+          ]
+        },
+        {
+          "partner_zh": "一共一百五十块。",
+          "partner_en": "That's 150 altogether.",
+          "prompt_en": "Say here you go.",
+          "answers_zh": [
+            "给你。",
+            "好，给你钱。"
+          ],
+          "answers_en": [
+            "Here you go.",
+            "OK, here's the money."
+          ]
+        }
+      ],
+      "closing_zh": "好的，祝你们看得开心！",
+      "closing_en": "Great — enjoy the film!"
+    },
+    {
+      "id": "2026-12-16-m2",
+      "level": 2,
+      "title": "Finding the office",
+      "role": "前台",
+      "goal": "You're at a company for an interview. Ask the way to the right office.",
+      "new_words": [
+        {
+          "word": "办公室",
+          "english": "office"
+        },
+        {
+          "word": "方向",
+          "english": "direction"
+        },
+        {
+          "word": "收到",
+          "english": "to receive"
         }
       ],
       "steps": [
         {
           "partner_zh": "你好，有什么事？",
           "partner_en": "Hello, can I help?",
-          "prompt_en": "Say you'd like to exercise here.",
+          "prompt_en": "Say you're looking for Mr Wang's office.",
           "answers_zh": [
-            "我想在这里运动。",
-            "我想来这里运动。"
+            "我找王先生的办公室。",
+            "请问王先生的办公室在哪儿？"
           ],
           "answers_en": [
-            "I'd like to exercise here.",
-            "I want to start exercising here."
+            "I'm looking for Mr Wang's office.",
+            "Where's Mr Wang's office, please?"
           ]
         },
         {
-          "partner_zh": "好啊。我们这里条件很好，有很多东西可以用。",
-          "partner_en": "Great. Our facilities are excellent — lots of equipment to use.",
-          "prompt_en": "Ask how much a month is.",
+          "partner_zh": "你是来面试的吗？",
+          "partner_en": "Are you here for an interview?",
+          "prompt_en": "Say yes — you got his message yesterday.",
           "answers_zh": [
-            "一个月多少钱？",
-            "一个月要多少钱？"
+            "对，昨天我收到了他的信息。",
+            "是的，我收到了他的信息。"
           ],
           "answers_en": [
-            "How much per month?",
-            "How much is it a month?"
+            "Yes, I got his message yesterday.",
+            "Yes, I received his message."
           ]
         },
         {
-          "partner_zh": "两百块。学生一百五。",
-          "partner_en": "Two hundred. Students pay one-fifty.",
-          "prompt_en": "Say you're a student.",
+          "partner_zh": "他的办公室在三楼。",
+          "partner_en": "His office is on the third floor.",
+          "prompt_en": "Ask which direction to go after going up.",
           "answers_zh": [
-            "我是学生。",
-            "我是大学生。"
+            "上楼以后往哪个方向走？",
+            "上去以后往哪边走？"
           ],
           "answers_en": [
-            "I'm a student.",
-            "I'm a university student."
+            "Which way do I go when I get upstairs?",
+            "Which way once I'm up there?"
           ]
         },
         {
-          "partner_zh": "好的，那一百五。今天就可以开始。",
-          "partner_en": "OK, one-fifty then. You can start today.",
-          "prompt_en": "Say great, you'll start today.",
+          "partner_zh": "往左走，第一个门就是。",
+          "partner_en": "Turn left — it's the first door.",
+          "prompt_en": "Thank them.",
           "answers_zh": [
-            "太好了，我今天就来。",
-            "好，今天就开始！"
+            "好的，谢谢！",
+            "谢谢你！"
           ],
           "answers_en": [
-            "Great, I'll come today.",
-            "OK, starting today!"
-          ]
-        }
-      ],
-      "closing_zh": "欢迎！加油！",
-      "closing_en": "Welcome — go for it!"
-    },
-    {
-      "id": "2026-12-15-m2",
-      "level": 2,
-      "title": "A missing cat",
-      "role": "朋友",
-      "goal": "Your friend's cat has gone missing. Help them look for it.",
-      "new_words": [
-        {
-          "word": "猫",
-          "english": "cat"
-        },
-        {
-          "word": "刚才",
-          "english": "just now"
-        },
-        {
-          "word": "通",
-          "english": "to get through (by phone)"
-        }
-      ],
-      "steps": [
-        {
-          "partner_zh": "我的猫不见了！",
-          "partner_en": "My cat's gone missing!",
-          "prompt_en": "Ask when it went missing.",
-          "answers_zh": [
-            "什么时候不见的？",
-            "它什么时候走的？"
-          ],
-          "answers_en": [
-            "When did it go missing?",
-            "When did it go?"
-          ]
-        },
-        {
-          "partner_zh": "刚才还在门口。",
-          "partner_en": "It was at the door just now.",
-          "prompt_en": "Say don't worry, you'll help look.",
-          "answers_zh": [
-            "别着急，我帮你找。",
-            "没关系，我们一起找。"
-          ],
-          "answers_en": [
-            "Don't worry, I'll help you look.",
-            "It's OK, let's look together."
-          ]
-        },
-        {
-          "partner_zh": "我给妈妈打电话，打不通。",
-          "partner_en": "I called my mum but couldn't get through.",
-          "prompt_en": "Say you just saw a cat downstairs — is it that one?",
-          "answers_zh": [
-            "我刚才在楼下看到一只猫，是它吗？",
-            "楼下有一只猫，是你的吗？"
-          ],
-          "answers_en": [
-            "I just saw a cat downstairs — is that it?",
-            "There's a cat downstairs — is it yours?"
-          ]
-        },
-        {
-          "partner_zh": "是！太好了！",
-          "partner_en": "Yes! Brilliant!",
-          "prompt_en": "Say let's go down and get it.",
-          "answers_zh": [
-            "我们快下去吧！",
-            "走，我们去找它。"
-          ],
-          "answers_en": [
-            "Let's go down, quick!",
-            "Come on, let's go get it."
+            "OK, thanks!",
+            "Thank you!"
           ]
         }
       ],
-      "closing_zh": "谢谢你！",
-      "closing_en": "Thank you!"
+      "closing_zh": "不客气，加油！",
+      "closing_en": "You're welcome — good luck!"
     }
   ]
 }
