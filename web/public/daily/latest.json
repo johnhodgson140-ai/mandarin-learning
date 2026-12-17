@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "level": 2,
   "plan": {
-    "focus_en": "Result complement 错: 走错了方向 (went the wrong way); 才 for 'not until': 九点才回到房间.",
+    "focus_en": "Verb + 来 for staying/coming: 留下来 (stay on). And 才 for 'only then': 用正确的方法，才不会累.",
     "items": [
       {
         "kind": "cards",
@@ -14,344 +14,291 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 走错了方向",
-        "ref": "2026-12-16-s2"
+        "title_en": "Read and read aloud: 奶奶的生日",
+        "ref": "2026-12-17-s2"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: cinema tickets",
-        "ref": "2026-12-16-m1"
+        "title_en": "Guided mission: at the bank machine",
+        "ref": "2026-12-17-m1"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-16-s1",
+      "id": "2026-12-17-s1",
       "level": 2,
-      "topic": "anime",
-      "title_zh": "两个人和一只猫",
-      "title_en": "Two people and a cat",
+      "topic": "football",
+      "title_zh": "正确的方法",
+      "title_en": "The right way",
       "paragraphs": [
         [
-          "我",
-          "刚才",
-          "看",
-          "完",
-          "了",
-          "一",
-          "个",
-          "中国",
-          "节目",
-          "。"
-        ],
-        [
-          "这",
-          "是",
-          "一",
-          "个",
-          "爱情",
-          "故事",
-          "。",
-          "一",
-          "个",
-          "男孩儿",
-          "有",
-          "一",
-          "只",
-          "猫",
-          "。"
-        ],
-        [
-          "有",
-          "一",
-          "天",
-          "，",
-          "它",
-          "走",
-          "了",
-          "，",
-          "一",
-          "个",
-          "女孩儿",
-          "帮",
-          "他",
-          "找",
-          "。",
-          "后来",
-          "，",
-          "他们",
-          "成",
-          "了",
-          "朋友",
-          "。"
-        ],
-        [
-          "最后",
-          "，",
-          "他们",
-          "在",
-          "一起",
-          "了",
-          "，",
-          "它",
-          "也",
-          "和",
-          "他们",
-          "住",
-          "在",
-          "一起",
-          "。"
-        ],
-        [
-          "我",
+          "我们",
+          "的",
+          "老师",
           "很",
-          "喜欢",
-          "这",
-          "个",
-          "故事",
+          "关心",
+          "我们",
+          "。"
+        ],
+        [
+          "打球",
+          "以前",
+          "，",
+          "他",
+          "让",
+          "我们",
+          "排",
+          "成",
+          "两",
+          "排",
+          "，",
+          "先",
+          "跑",
+          "一会儿",
+          "。"
+        ],
+        [
+          "他",
+          "说",
+          "：",
+          "“",
+          "用",
+          "正确",
+          "的",
+          "方法",
+          "跑",
+          "，",
+          "才",
+          "不",
+          "会",
+          "累",
           "。",
-          "我",
-          "也",
-          "想",
-          "要",
-          "一",
-          "只",
-          "猫",
-          "！"
-        ]
-      ],
-      "translations": [
-        "I've just finished watching a Chinese show.",
-        "It's a love story. A boy has a cat.",
-        "One day it runs off, and a girl helps him look for it. Later they become friends.",
-        "In the end they get together, and it lives with them too.",
-        "I really liked this story. I want a cat too!"
-      ],
-      "names": [],
-      "new_words": [
-        "刚才",
-        "爱情",
-        "猫"
-      ],
-      "glossary": [
-        {
-          "word": "刚才",
-          "english": "just now"
-        },
-        {
-          "word": "爱情",
-          "english": "romance; love"
-        },
-        {
-          "word": "猫",
-          "english": "cat"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-s2",
-      "level": 2,
-      "topic": "travel",
-      "title_zh": "走错了方向",
-      "title_en": "The wrong way",
-      "paragraphs": [
+          "”"
+        ],
+        [
+          "我们",
+          "都",
+          "听",
+          "他",
+          "的",
+          "。",
+          "现在",
+          "，",
+          "我们",
+          "跑",
+          "得",
+          "越来越",
+          "快",
+          "。",
+          "以前",
+          "我们",
+          "很",
+          "快",
+          "就",
+          "累",
+          "了",
+          "，",
+          "现在",
+          "不",
+          "会",
+          "了",
+          "。"
+        ],
         [
           "上",
           "个",
-          "星期",
+          "星期天",
           "，",
-          "我",
-          "和",
-          "朋友",
-          "去",
-          "山",
-          "里",
-          "玩",
-          "。"
-        ],
-        [
           "我们",
-          "走",
+          "进",
           "了",
-          "两",
+          "五",
           "个",
-          "小时",
-          "，",
-          "发现",
-          "走",
-          "错",
-          "了",
-          "方向",
-          "！"
-        ],
-        [
-          "天",
-          "就要",
-          "黑",
-          "了",
-          "，",
-          "我们",
-          "的",
-          "水",
-          "也",
-          "不",
-          "够",
-          "了",
-          "。",
-          "我",
-          "有",
-          "一点儿",
-          "怕",
-          "。"
-        ],
-        [
-          "后来",
-          "，",
-          "一",
-          "个",
-          "老人",
-          "经过",
-          "，",
-          "告诉",
-          "我们",
-          "往",
-          "哪儿",
-          "走",
-          "。"
-        ],
-        [
-          "晚上",
-          "九",
-          "点",
-          "，",
-          "我们",
-          "才",
-          "回到",
-          "房间",
-          "。",
-          "我们",
-          "很",
-          "累",
-          "，",
-          "可是",
-          "也",
+          "球",
+          "！",
+          "大家",
+          "都",
           "很",
           "高兴",
           "。"
         ]
       ],
       "translations": [
-        "Last week my friend and I went to the mountains.",
-        "After walking for two hours, we realised we'd gone the wrong way!",
-        "It was about to get dark, and we were running out of water. I was a bit scared.",
-        "Then an old man came by and told us which way to go.",
-        "We didn't get back to our room until nine at night. We were exhausted, but happy too."
+        "Our coach really cares about us.",
+        "Before we play, he has us line up in two rows and run for a bit first.",
+        "He says: “Run the right way and you won't get tired.”",
+        "We all listen to him. Now we're getting faster and faster. We used to get tired quickly; not any more.",
+        "Last Sunday we scored five goals! Everyone was thrilled."
       ],
       "names": [],
       "new_words": [
-        "方向",
-        "够"
+        "关心",
+        "排",
+        "正确"
       ],
       "glossary": [
         {
-          "word": "方向",
-          "english": "direction"
+          "word": "关心",
+          "english": "to care about"
         },
         {
-          "word": "够",
-          "english": "enough"
+          "word": "排",
+          "english": "to line up; row"
+        },
+        {
+          "word": "正确",
+          "english": "correct; right"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-s2",
+      "level": 2,
+      "topic": "daily life",
+      "title_zh": "奶奶的生日",
+      "title_en": "Grandma's birthday",
+      "paragraphs": [
+        [
+          "星期天",
+          "是",
+          "一",
+          "个",
+          "好",
+          "日子",
+          "：",
+          "奶奶",
+          "的",
+          "生日",
+          "。"
+        ],
+        [
+          "我们",
+          "全",
+          "家",
+          "都",
+          "去",
+          "奶奶",
+          "家",
+          "吃饭",
+          "。",
+          "爷爷",
+          "、",
+          "爸爸",
+          "、",
+          "妈妈",
+          "和",
+          "弟弟",
+          "都",
+          "来",
+          "了",
+          "。"
+        ],
+        [
+          "奶奶",
+          "做",
+          "了",
+          "一",
+          "条",
+          "大",
+          "鱼",
+          "，",
+          "真",
+          "好吃",
+          "。",
+          "我们",
+          "也",
+          "给",
+          "她",
+          "唱歌",
+          "，",
+          "她",
+          "笑",
+          "了",
+          "很",
+          "长",
+          "时间",
+          "。"
+        ],
+        [
+          "吃",
+          "完",
+          "饭",
+          "，",
+          "奶奶",
+          "说",
+          "：",
+          "“",
+          "你们",
+          "留下",
+          "来",
+          "吧",
+          "，",
+          "晚上",
+          "再",
+          "吃",
+          "。",
+          "”"
+        ],
+        [
+          "我们",
+          "都",
+          "留下",
+          "了",
+          "。",
+          "那",
+          "天",
+          "，",
+          "奶奶",
+          "十分",
+          "开心",
+          "。"
+        ]
+      ],
+      "translations": [
+        "Sunday was a special day: Grandma's birthday.",
+        "The whole family went to Grandma's for a meal. Grandpa, Dad, Mum and my little brother all came.",
+        "Grandma made a big fish, and it was delicious. We sang to her too, and she laughed for ages.",
+        "After we ate, Grandma said: “Stay on — we'll eat again this evening.”",
+        "We all stayed. Grandma was so happy that day."
+      ],
+      "names": [],
+      "new_words": [
+        "日子",
+        "鱼",
+        "留下"
+      ],
+      "glossary": [
+        {
+          "word": "日子",
+          "english": "day; date"
+        },
+        {
+          "word": "鱼",
+          "english": "fish"
+        },
+        {
+          "word": "留下",
+          "english": "to stay on"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-16-m1",
+      "id": "2026-12-17-m1",
       "level": 2,
-      "title": "Cinema tickets",
-      "role": "卖票的",
-      "goal": "Buy cinema tickets for you and two friends, and choose seats.",
+      "title": "At the bank",
+      "role": "银行的人",
+      "goal": "Take money out at the bank and ask about a message you received.",
       "new_words": [
         {
-          "word": "排",
-          "english": "row"
+          "word": "取",
+          "english": "to take out; to withdraw"
         },
         {
-          "word": "够",
-          "english": "enough"
-        }
-      ],
-      "steps": [
-        {
-          "partner_zh": "你好，看哪个电影？",
-          "partner_en": "Hi, which film?",
-          "prompt_en": "Say the seven o'clock film, three tickets.",
-          "answers_zh": [
-            "七点的，三张票。",
-            "七点的电影，要三张。"
-          ],
-          "answers_en": [
-            "The seven o'clock, three tickets.",
-            "Seven o'clock, three please."
-          ]
-        },
-        {
-          "partner_zh": "前边的座不够了，后边可以吗？",
-          "partner_en": "There aren't enough seats at the front — is the back OK?",
-          "prompt_en": "Ask which row.",
-          "answers_zh": [
-            "第几排？",
-            "是哪一排？"
-          ],
-          "answers_en": [
-            "Which row?",
-            "What row is it?"
-          ]
-        },
-        {
-          "partner_zh": "第十排，三个人在一起。",
-          "partner_en": "Row ten, all three together.",
-          "prompt_en": "Say that's fine.",
-          "answers_zh": [
-            "可以，就要第十排。",
-            "没问题。"
-          ],
-          "answers_en": [
-            "Fine, row ten it is.",
-            "No problem."
-          ]
-        },
-        {
-          "partner_zh": "一共一百五十块。",
-          "partner_en": "That's 150 altogether.",
-          "prompt_en": "Say here you go.",
-          "answers_zh": [
-            "给你。",
-            "好，给你钱。"
-          ],
-          "answers_en": [
-            "Here you go.",
-            "OK, here's the money."
-          ]
-        }
-      ],
-      "closing_zh": "好的，祝你们看得开心！",
-      "closing_en": "Great — enjoy the film!"
-    },
-    {
-      "id": "2026-12-16-m2",
-      "level": 2,
-      "title": "Finding the office",
-      "role": "前台",
-      "goal": "You're at a company for an interview. Ask the way to the right office.",
-      "new_words": [
-        {
-          "word": "办公室",
-          "english": "office"
-        },
-        {
-          "word": "方向",
-          "english": "direction"
+          "word": "层",
+          "english": "floor; storey"
         },
         {
           "word": "收到",
@@ -360,60 +307,137 @@
       ],
       "steps": [
         {
-          "partner_zh": "你好，有什么事？",
-          "partner_en": "Hello, can I help?",
-          "prompt_en": "Say you're looking for Mr Wang's office.",
+          "partner_zh": "你好，要办什么？",
+          "partner_en": "Hello, what can I do for you?",
+          "prompt_en": "Say you'd like to take out some money.",
           "answers_zh": [
-            "我找王先生的办公室。",
-            "请问王先生的办公室在哪儿？"
+            "我想取钱。",
+            "我要取一点儿钱。"
           ],
           "answers_en": [
-            "I'm looking for Mr Wang's office.",
-            "Where's Mr Wang's office, please?"
+            "I'd like to take out some money.",
+            "I need to withdraw a bit of money."
           ]
         },
         {
-          "partner_zh": "你是来面试的吗？",
-          "partner_en": "Are you here for an interview?",
-          "prompt_en": "Say yes — you got his message yesterday.",
+          "partner_zh": "取多少？",
+          "partner_en": "How much?",
+          "prompt_en": "Say five hundred.",
           "answers_zh": [
-            "对，昨天我收到了他的信息。",
-            "是的，我收到了他的信息。"
+            "五百块。",
+            "取五百。"
           ],
           "answers_en": [
-            "Yes, I got his message yesterday.",
-            "Yes, I received his message."
+            "Five hundred kuai.",
+            "Five hundred."
           ]
         },
         {
-          "partner_zh": "他的办公室在三楼。",
-          "partner_en": "His office is on the third floor.",
-          "prompt_en": "Ask which direction to go after going up.",
+          "partner_zh": "好的，给你。还有别的事吗？",
+          "partner_en": "Here you are. Anything else?",
+          "prompt_en": "Say you received a message about your card — ask where to go.",
           "answers_zh": [
-            "上楼以后往哪个方向走？",
-            "上去以后往哪边走？"
+            "我收到了一个卡的信息，我应该去哪儿？",
+            "我收到信息，说要换卡。去哪儿？"
           ],
           "answers_en": [
-            "Which way do I go when I get upstairs?",
-            "Which way once I'm up there?"
+            "I got a message about my card — where should I go?",
+            "I got a message saying I need a new card. Where do I go?"
           ]
         },
         {
-          "partner_zh": "往左走，第一个门就是。",
-          "partner_en": "Turn left — it's the first door.",
+          "partner_zh": "换卡在二层，上楼往右走。",
+          "partner_en": "Card changes are on the second floor — go up and turn right.",
           "prompt_en": "Thank them.",
           "answers_zh": [
             "好的，谢谢！",
-            "谢谢你！"
+            "知道了，谢谢你。"
           ],
           "answers_en": [
             "OK, thanks!",
-            "Thank you!"
+            "Got it, thank you."
           ]
         }
       ],
-      "closing_zh": "不客气，加油！",
-      "closing_en": "You're welcome — good luck!"
+      "closing_zh": "不客气！",
+      "closing_en": "You're welcome!"
+    },
+    {
+      "id": "2026-12-17-m2",
+      "level": 2,
+      "title": "My favourite class",
+      "role": "同学",
+      "goal": "Chat with a classmate about today's lessons.",
+      "new_words": [
+        {
+          "word": "节",
+          "english": "(measure word for lessons)"
+        },
+        {
+          "word": "正是",
+          "english": "exactly; precisely"
+        },
+        {
+          "word": "教育",
+          "english": "education"
+        }
+      ],
+      "steps": [
+        {
+          "partner_zh": "你今天有几节课？",
+          "partner_en": "How many classes have you got today?",
+          "prompt_en": "Say three.",
+          "answers_zh": [
+            "三节。",
+            "我有三节课。"
+          ],
+          "answers_en": [
+            "Three.",
+            "I've got three classes."
+          ]
+        },
+        {
+          "partner_zh": "你最喜欢哪节课？",
+          "partner_en": "Which one do you like best?",
+          "prompt_en": "Say Chinese class.",
+          "answers_zh": [
+            "中文课。",
+            "我最喜欢中文课。"
+          ],
+          "answers_en": [
+            "Chinese.",
+            "I like Chinese class best."
+          ]
+        },
+        {
+          "partner_zh": "为什么？",
+          "partner_en": "Why?",
+          "prompt_en": "Say because the teacher is great and the class is fun.",
+          "answers_zh": [
+            "因为老师很好，课也很好玩儿。",
+            "老师教得好，很好玩儿。"
+          ],
+          "answers_en": [
+            "Because the teacher's great and the class is fun.",
+            "The teacher's good, and it's fun."
+          ]
+        },
+        {
+          "partner_zh": "我觉得这正是好的教育。",
+          "partner_en": "I think that's exactly what good education is.",
+          "prompt_en": "Agree with them.",
+          "answers_zh": [
+            "对，我也这样觉得。",
+            "你说得很对。"
+          ],
+          "answers_en": [
+            "Yes, I think so too.",
+            "You're right."
+          ]
+        }
+      ],
+      "closing_zh": "走吧，要上课了！",
+      "closing_en": "Come on, class is starting!"
     }
   ]
 }
