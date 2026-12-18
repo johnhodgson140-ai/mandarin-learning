@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "level": 2,
   "plan": {
-    "focus_en": "Verb + 来 for staying/coming: 留下来 (stay on). And 才 for 'only then': 用正确的方法，才不会累.",
+    "focus_en": "心里 (in one's heart) for inner feelings: 我心里很高兴.",
     "items": [
       {
         "kind": "cards",
@@ -14,430 +14,415 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 奶奶的生日",
-        "ref": "2026-12-17-s2"
+        "title_en": "Read and read aloud: 老街上的鞋",
+        "ref": "2026-12-18-s1"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: at the bank machine",
-        "ref": "2026-12-17-m1"
+        "title_en": "Guided mission: my leg hurts",
+        "ref": "2026-12-18-m2"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-17-s1",
+      "id": "2026-12-18-s1",
       "level": 2,
-      "topic": "football",
-      "title_zh": "正确的方法",
-      "title_en": "The right way",
+      "topic": "archive fashion",
+      "title_zh": "老街上的鞋",
+      "title_en": "Shoes from the old street",
       "paragraphs": [
         [
-          "我们",
-          "的",
-          "老师",
-          "很",
-          "关心",
-          "我们",
-          "。"
-        ],
-        [
-          "打球",
-          "以前",
-          "，",
-          "他",
-          "让",
-          "我们",
-          "排",
-          "成",
-          "两",
-          "排",
-          "，",
-          "先",
-          "跑",
-          "一会儿",
-          "。"
-        ],
-        [
-          "他",
-          "说",
+          "我",
+          "有",
+          "一",
+          "个",
+          "习惯",
           "：",
-          "“",
-          "用",
-          "正确",
-          "的",
-          "方法",
-          "跑",
-          "，",
-          "才",
-          "不",
-          "会",
-          "累",
-          "。",
-          "”"
-        ],
-        [
-          "我们",
-          "都",
-          "听",
-          "他",
-          "的",
-          "。",
-          "现在",
-          "，",
-          "我们",
-          "跑",
-          "得",
-          "越来越",
-          "快",
-          "。",
-          "以前",
-          "我们",
-          "很",
-          "快",
-          "就",
-          "累",
-          "了",
-          "，",
-          "现在",
-          "不",
-          "会",
-          "了",
+          "星期天",
+          "去",
+          "老",
+          "街",
+          "上",
+          "走",
+          "走",
           "。"
         ],
         [
+          "那",
+          "条",
+          "街",
           "上",
-          "个",
-          "星期天",
+          "有",
+          "许多",
+          "卖",
+          "老",
+          "衣服",
+          "的",
+          "店",
+          "。"
+        ],
+        [
+          "今天",
           "，",
-          "我们",
-          "进",
-          "了",
-          "五",
+          "我",
+          "在",
+          "一",
           "个",
-          "球",
-          "！",
+          "小",
+          "店",
+          "里",
+          "看到",
+          "了",
+          "很",
+          "有名",
+          "的",
+          "老",
+          "鞋",
+          "。"
+        ],
+        [
+          "它",
+          "是",
+          "白",
+          "的",
+          "，",
+          "已经",
+          "三十",
+          "岁",
+          "了",
+          "，",
+          "可是",
+          "还",
+          "很",
+          "好看",
+          "。"
+        ],
+        [
+          "我",
+          "马上",
+          "买",
+          "了",
+          "。",
+          "现在",
+          "，",
+          "我",
+          "穿",
+          "着",
+          "它",
+          "去",
+          "上课",
+          "，",
           "大家",
           "都",
+          "说",
           "很",
-          "高兴",
+          "好看",
           "。"
         ]
       ],
       "translations": [
-        "Our coach really cares about us.",
-        "Before we play, he has us line up in two rows and run for a bit first.",
-        "He says: “Run the right way and you won't get tired.”",
-        "We all listen to him. Now we're getting faster and faster. We used to get tired quickly; not any more.",
-        "Last Sunday we scored five goals! Everyone was thrilled."
+        "I have a habit: on Sundays I go for a wander down the old street.",
+        "There are lots of vintage clothes shops on that street.",
+        "Today, in a little shop, I saw some famous old shoes.",
+        "They're white and already thirty years old, but they still look great.",
+        "I bought them straight away. Now I wear them to class, and everyone says they look great."
       ],
       "names": [],
       "new_words": [
-        "关心",
-        "排",
-        "正确"
+        "习惯",
+        "街",
+        "鞋"
       ],
       "glossary": [
         {
-          "word": "关心",
-          "english": "to care about"
+          "word": "习惯",
+          "english": "habit"
         },
         {
-          "word": "排",
-          "english": "to line up; row"
+          "word": "街",
+          "english": "street"
         },
         {
-          "word": "正确",
-          "english": "correct; right"
+          "word": "鞋",
+          "english": "shoes"
         }
       ]
     },
     {
-      "id": "2026-12-17-s2",
+      "id": "2026-12-18-s2",
       "level": 2,
-      "topic": "daily life",
-      "title_zh": "奶奶的生日",
-      "title_en": "Grandma's birthday",
+      "topic": "business & finance",
+      "title_zh": "公司的通知",
+      "title_en": "The company notice",
       "paragraphs": [
         [
-          "星期天",
-          "是",
-          "一",
-          "个",
-          "好",
-          "日子",
-          "：",
-          "奶奶",
+          "今天",
+          "早上",
+          "，",
+          "我",
+          "收到",
+          "了",
+          "公司",
           "的",
-          "生日",
+          "通知",
           "。"
         ],
         [
-          "我们",
-          "全",
-          "家",
-          "都",
-          "去",
-          "奶奶",
-          "家",
-          "吃饭",
-          "。",
-          "爷爷",
-          "、",
-          "爸爸",
-          "、",
-          "妈妈",
-          "和",
-          "弟弟",
-          "都",
-          "来",
-          "了",
-          "。"
-        ],
-        [
-          "奶奶",
-          "做",
-          "了",
-          "一",
-          "条",
-          "大",
-          "鱼",
-          "，",
-          "真",
-          "好吃",
-          "。",
-          "我们",
-          "也",
-          "给",
-          "她",
-          "唱歌",
-          "，",
-          "她",
-          "笑",
-          "了",
-          "很",
-          "长",
-          "时间",
-          "。"
-        ],
-        [
-          "吃",
-          "完",
-          "饭",
-          "，",
-          "奶奶",
+          "通知",
           "说",
           "：",
-          "“",
-          "你们",
-          "留下",
-          "来",
-          "吧",
+          "我们",
+          "的",
+          "手机",
+          "卖",
+          "得",
+          "很",
+          "好",
           "，",
-          "晚上",
-          "再",
-          "吃",
-          "。",
-          "”"
+          "全国",
+          "都",
+          "有",
+          "人",
+          "买",
+          "。"
         ],
         [
-          "我们",
-          "都",
-          "留下",
-          "了",
-          "。",
-          "那",
-          "天",
+          "所以",
           "，",
-          "奶奶",
-          "十分",
-          "开心",
+          "下",
+          "个",
+          "月",
+          "大家",
+          "都",
+          "能",
+          "多",
+          "拿",
+          "一点儿",
+          "钱",
+          "。"
+        ],
+        [
+          "我",
+          "心里",
+          "很",
+          "高兴",
+          "。",
+          "我",
+          "给",
+          "妈妈",
+          "打电话",
+          "，",
+          "她",
+          "也",
+          "很",
+          "高兴",
+          "。"
+        ],
+        [
+          "晚上",
+          "，",
+          "我们",
+          "公司",
+          "的",
+          "人",
+          "一起",
+          "去",
+          "吃饭",
+          "。",
+          "大家",
+          "都",
+          "说",
+          "，",
+          "这",
+          "是",
+          "最",
+          "好",
+          "的",
+          "一",
+          "天",
           "。"
         ]
       ],
       "translations": [
-        "Sunday was a special day: Grandma's birthday.",
-        "The whole family went to Grandma's for a meal. Grandpa, Dad, Mum and my little brother all came.",
-        "Grandma made a big fish, and it was delicious. We sang to her too, and she laughed for ages.",
-        "After we ate, Grandma said: “Stay on — we'll eat again this evening.”",
-        "We all stayed. Grandma was so happy that day."
+        "This morning I got a notice from the company.",
+        "It said: our phone is selling really well — people all over the country are buying it.",
+        "So next month everyone gets a bit more money.",
+        "I was really happy inside. I called Mum, and she was happy too.",
+        "In the evening everyone from the company went out to eat together. Everyone said it was the best day."
       ],
       "names": [],
       "new_words": [
-        "日子",
-        "鱼",
-        "留下"
+        "通知",
+        "全国",
+        "心里"
       ],
       "glossary": [
         {
-          "word": "日子",
-          "english": "day; date"
+          "word": "通知",
+          "english": "notice; to notify"
         },
         {
-          "word": "鱼",
-          "english": "fish"
+          "word": "全国",
+          "english": "the whole country"
         },
         {
-          "word": "留下",
-          "english": "to stay on"
+          "word": "心里",
+          "english": "in one's heart; inside"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-17-m1",
+      "id": "2026-12-18-m1",
       "level": 2,
-      "title": "At the bank",
-      "role": "银行的人",
-      "goal": "Take money out at the bank and ask about a message you received.",
-      "new_words": [
-        {
-          "word": "取",
-          "english": "to take out; to withdraw"
-        },
-        {
-          "word": "层",
-          "english": "floor; storey"
-        },
-        {
-          "word": "收到",
-          "english": "to receive"
-        }
-      ],
-      "steps": [
-        {
-          "partner_zh": "你好，要办什么？",
-          "partner_en": "Hello, what can I do for you?",
-          "prompt_en": "Say you'd like to take out some money.",
-          "answers_zh": [
-            "我想取钱。",
-            "我要取一点儿钱。"
-          ],
-          "answers_en": [
-            "I'd like to take out some money.",
-            "I need to withdraw a bit of money."
-          ]
-        },
-        {
-          "partner_zh": "取多少？",
-          "partner_en": "How much?",
-          "prompt_en": "Say five hundred.",
-          "answers_zh": [
-            "五百块。",
-            "取五百。"
-          ],
-          "answers_en": [
-            "Five hundred kuai.",
-            "Five hundred."
-          ]
-        },
-        {
-          "partner_zh": "好的，给你。还有别的事吗？",
-          "partner_en": "Here you are. Anything else?",
-          "prompt_en": "Say you received a message about your card — ask where to go.",
-          "answers_zh": [
-            "我收到了一个卡的信息，我应该去哪儿？",
-            "我收到信息，说要换卡。去哪儿？"
-          ],
-          "answers_en": [
-            "I got a message about my card — where should I go?",
-            "I got a message saying I need a new card. Where do I go?"
-          ]
-        },
-        {
-          "partner_zh": "换卡在二层，上楼往右走。",
-          "partner_en": "Card changes are on the second floor — go up and turn right.",
-          "prompt_en": "Thank them.",
-          "answers_zh": [
-            "好的，谢谢！",
-            "知道了，谢谢你。"
-          ],
-          "answers_en": [
-            "OK, thanks!",
-            "Got it, thank you."
-          ]
-        }
-      ],
-      "closing_zh": "不客气！",
-      "closing_en": "You're welcome!"
-    },
-    {
-      "id": "2026-12-17-m2",
-      "level": 2,
-      "title": "My favourite class",
+      "title": "Borrowing a pen",
       "role": "同学",
-      "goal": "Chat with a classmate about today's lessons.",
+      "goal": "You've forgotten your pen before class. Ask a classmate to lend you one.",
       "new_words": [
+        {
+          "word": "笔",
+          "english": "pen"
+        },
         {
           "word": "节",
           "english": "(measure word for lessons)"
-        },
-        {
-          "word": "正是",
-          "english": "exactly; precisely"
-        },
-        {
-          "word": "教育",
-          "english": "education"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你今天有几节课？",
-          "partner_en": "How many classes have you got today?",
-          "prompt_en": "Say three.",
+          "partner_zh": "你在找什么？",
+          "partner_en": "What are you looking for?",
+          "prompt_en": "Say your pen — you didn't bring it.",
           "answers_zh": [
-            "三节。",
-            "我有三节课。"
+            "我的笔，我没带。",
+            "我忘了带笔。"
           ],
           "answers_en": [
-            "Three.",
-            "I've got three classes."
+            "My pen — I didn't bring it.",
+            "I forgot my pen."
           ]
         },
         {
-          "partner_zh": "你最喜欢哪节课？",
-          "partner_en": "Which one do you like best?",
-          "prompt_en": "Say Chinese class.",
+          "partner_zh": "我有两支，给你一支。",
+          "partner_en": "I've got two — have one.",
+          "prompt_en": "Thank them.",
+          "answers_zh": [
+            "太好了，谢谢你！",
+            "谢谢！"
+          ],
+          "answers_en": [
+            "Brilliant, thank you!",
+            "Thanks!"
+          ]
+        },
+        {
+          "partner_zh": "下一节是什么课？",
+          "partner_en": "What's the next lesson?",
+          "prompt_en": "Say Chinese.",
           "answers_zh": [
             "中文课。",
-            "我最喜欢中文课。"
+            "下一节是中文。"
           ],
           "answers_en": [
             "Chinese.",
-            "I like Chinese class best."
+            "Next lesson's Chinese."
           ]
         },
         {
-          "partner_zh": "为什么？",
-          "partner_en": "Why?",
-          "prompt_en": "Say because the teacher is great and the class is fun.",
+          "partner_zh": "那这节课以后，你再还我吧。",
+          "partner_en": "Then give it back after this lesson.",
+          "prompt_en": "Say no problem.",
           "answers_zh": [
-            "因为老师很好，课也很好玩儿。",
-            "老师教得好，很好玩儿。"
+            "没问题！",
+            "好的，下课给你。"
           ],
           "answers_en": [
-            "Because the teacher's great and the class is fun.",
-            "The teacher's good, and it's fun."
-          ]
-        },
-        {
-          "partner_zh": "我觉得这正是好的教育。",
-          "partner_en": "I think that's exactly what good education is.",
-          "prompt_en": "Agree with them.",
-          "answers_zh": [
-            "对，我也这样觉得。",
-            "你说得很对。"
-          ],
-          "answers_en": [
-            "Yes, I think so too.",
-            "You're right."
+            "No problem!",
+            "Sure, I'll give it back after class."
           ]
         }
       ],
-      "closing_zh": "走吧，要上课了！",
-      "closing_en": "Come on, class is starting!"
+      "closing_zh": "好，上课了！",
+      "closing_en": "OK, class is starting!"
+    },
+    {
+      "id": "2026-12-18-m2",
+      "level": 2,
+      "title": "My leg hurts",
+      "role": "医生",
+      "goal": "Your leg hurts after football. See the doctor.",
+      "new_words": [
+        {
+          "word": "腿",
+          "english": "leg"
+        },
+        {
+          "word": "习惯",
+          "english": "habit; to be used to"
+        },
+        {
+          "word": "留下",
+          "english": "to stay"
+        }
+      ],
+      "steps": [
+        {
+          "partner_zh": "你好，哪儿不舒服？",
+          "partner_en": "Hello, what's the problem?",
+          "prompt_en": "Say your leg hurts.",
+          "answers_zh": [
+            "我的腿很疼。",
+            "医生，我腿疼。"
+          ],
+          "answers_en": [
+            "My leg really hurts.",
+            "Doctor, my leg hurts."
+          ]
+        },
+        {
+          "partner_zh": "怎么弄的？",
+          "partner_en": "How did it happen?",
+          "prompt_en": "Say you were playing football yesterday.",
+          "answers_zh": [
+            "昨天打球的时候。",
+            "我昨天打球了。"
+          ],
+          "answers_en": [
+            "Playing football yesterday.",
+            "I played football yesterday."
+          ]
+        },
+        {
+          "partner_zh": "你打球以前跑一跑吗？",
+          "partner_en": "Do you warm up before playing?",
+          "prompt_en": "Say no, you don't have that habit.",
+          "answers_zh": [
+            "没有，我没有这个习惯。",
+            "不跑，我不习惯。"
+          ],
+          "answers_en": [
+            "No, I'm not in the habit.",
+            "No, I don't usually."
+          ]
+        },
+        {
+          "partner_zh": "以后要跑一跑。今天你留下来，我们再检查一下。",
+          "partner_en": "You should from now on. Stay here today and we'll check it again.",
+          "prompt_en": "Say OK, thank you.",
+          "answers_zh": [
+            "好的，谢谢医生。",
+            "知道了，谢谢。"
+          ],
+          "answers_en": [
+            "OK, thank you, doctor.",
+            "Got it, thanks."
+          ]
+        }
+      ],
+      "closing_zh": "好好休息！",
+      "closing_en": "Rest well!"
     }
   ]
 }
