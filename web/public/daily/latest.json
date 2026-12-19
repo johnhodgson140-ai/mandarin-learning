@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "level": 2,
   "plan": {
-    "focus_en": "心里 (in one's heart) for inner feelings: 我心里很高兴.",
+    "focus_en": "听说 (I hear that…) to pass on news; 喂 (hello?) when answering the phone.",
     "items": [
       {
         "kind": "cards",
@@ -14,415 +14,432 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 老街上的鞋",
-        "ref": "2026-12-18-s1"
+        "title_en": "Read and read aloud: 爱科学的男孩儿",
+        "ref": "2026-12-19-s1"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: my leg hurts",
-        "ref": "2026-12-18-m2"
+        "title_en": "Guided mission: a weekend phone call",
+        "ref": "2026-12-19-m1"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-18-s1",
+      "id": "2026-12-19-s1",
       "level": 2,
-      "topic": "archive fashion",
-      "title_zh": "老街上的鞋",
-      "title_en": "Shoes from the old street",
+      "topic": "anime",
+      "title_zh": "爱科学的男孩儿",
+      "title_en": "The boy who loves science",
       "paragraphs": [
         [
           "我",
+          "听说",
           "有",
           "一",
           "个",
-          "习惯",
-          "：",
-          "星期天",
-          "去",
-          "老",
-          "街",
-          "上",
-          "走",
-          "走",
-          "。"
-        ],
-        [
-          "那",
-          "条",
-          "街",
-          "上",
-          "有",
-          "许多",
-          "卖",
-          "老",
-          "衣服",
+          "新",
           "的",
-          "店",
+          "中国",
+          "节目",
+          "很",
+          "好看",
           "。"
         ],
         [
-          "今天",
+          "周末",
           "，",
           "我",
           "在",
+          "家",
+          "看",
+          "了",
+          "一",
+          "天",
+          "。"
+        ],
+        [
+          "节目",
+          "里",
+          "有",
           "一",
           "个",
-          "小",
-          "店",
-          "里",
-          "看到",
-          "了",
-          "很",
-          "有名",
-          "的",
-          "老",
-          "鞋",
-          "。"
-        ],
-        [
-          "它",
-          "是",
-          "白",
-          "的",
+          "男孩儿",
           "，",
-          "已经",
-          "三十",
-          "岁",
-          "了",
-          "，",
-          "可是",
-          "还",
+          "他",
           "很",
-          "好看",
-          "。"
-        ],
-        [
-          "我",
-          "马上",
-          "买",
-          "了",
+          "喜欢",
+          "科学",
           "。",
-          "现在",
+          "他",
+          "想",
+          "用",
+          "科学",
+          "帮助",
+          "大家",
+          "。"
+        ],
+        [
+          "有",
+          "一",
+          "次",
           "，",
-          "我",
-          "穿",
-          "着",
-          "它",
-          "去",
-          "上课",
-          "，",
+          "他",
+          "帮",
+          "一",
+          "个",
+          "老人",
+          "找到",
+          "了",
+          "家",
+          "。",
           "大家",
           "都",
           "说",
-          "很",
-          "好看",
+          "他",
+          "是",
+          "小",
+          "老师",
+          "。"
+        ],
+        [
+          "看",
+          "完",
+          "以后",
+          "，",
+          "我",
+          "也",
+          "想",
+          "多",
+          "学",
+          "一点儿",
+          "科学",
           "。"
         ]
       ],
       "translations": [
-        "I have a habit: on Sundays I go for a wander down the old street.",
-        "There are lots of vintage clothes shops on that street.",
-        "Today, in a little shop, I saw some famous old shoes.",
-        "They're white and already thirty years old, but they still look great.",
-        "I bought them straight away. Now I wear them to class, and everyone says they look great."
+        "I heard there's a great new Chinese show.",
+        "At the weekend I watched it all day at home.",
+        "There's a boy in it who loves science. He wants to use science to help everyone.",
+        "Once he helped an old man find his way home. Everyone calls him 'the little teacher'.",
+        "After watching it, I want to learn a bit more science too."
       ],
       "names": [],
       "new_words": [
-        "习惯",
-        "街",
-        "鞋"
+        "听说",
+        "周末",
+        "科学"
       ],
       "glossary": [
         {
-          "word": "习惯",
-          "english": "habit"
+          "word": "听说",
+          "english": "to hear (that)"
         },
         {
-          "word": "街",
-          "english": "street"
+          "word": "周末",
+          "english": "weekend"
         },
         {
-          "word": "鞋",
-          "english": "shoes"
+          "word": "科学",
+          "english": "science"
         }
       ]
     },
     {
-      "id": "2026-12-18-s2",
+      "id": "2026-12-19-s2",
       "level": 2,
-      "topic": "business & finance",
-      "title_zh": "公司的通知",
-      "title_en": "The company notice",
+      "topic": "travel",
+      "title_zh": "在国际机场",
+      "title_en": "At the international airport",
       "paragraphs": [
         [
-          "今天",
-          "早上",
-          "，",
-          "我",
-          "收到",
-          "了",
-          "公司",
-          "的",
-          "通知",
-          "。"
-        ],
-        [
-          "通知",
-          "说",
-          "：",
-          "我们",
-          "的",
-          "手机",
-          "卖",
-          "得",
-          "很",
-          "好",
-          "，",
-          "全国",
-          "都",
-          "有",
-          "人",
-          "买",
-          "。"
-        ],
-        [
-          "所以",
-          "，",
-          "下",
+          "上",
           "个",
-          "月",
-          "大家",
-          "都",
-          "能",
-          "多",
-          "拿",
-          "一点儿",
-          "钱",
+          "星期",
+          "，",
+          "我",
+          "到",
+          "了",
+          "北京",
+          "的",
+          "国际",
+          "机场",
           "。"
         ],
         [
-          "我",
-          "心里",
+          "机场",
           "很",
-          "高兴",
-          "。",
-          "我",
-          "给",
-          "妈妈",
-          "打电话",
+          "大",
           "，",
-          "她",
+          "人",
           "也",
           "很",
-          "高兴",
+          "多",
+          "。",
+          "我",
+          "坐",
+          "了",
+          "十",
+          "个",
+          "小时",
+          "的",
+          "飞机",
+          "，",
+          "有",
+          "一点儿",
+          "累",
           "。"
         ],
         [
-          "晚上",
+          "我",
+          "推",
+          "着",
+          "我",
+          "的",
+          "东西",
           "，",
-          "我们",
-          "公司",
+          "走",
+          "了",
+          "很",
+          "长",
+          "时间",
+          "才",
+          "出去",
+          "。"
+        ],
+        [
+          "一",
+          "个",
+          "工作",
           "的",
           "人",
-          "一起",
-          "去",
-          "吃饭",
-          "。",
-          "大家",
-          "都",
-          "说",
-          "，",
-          "这",
-          "是",
-          "最",
-          "好",
+          "问",
+          "我",
+          "：",
+          "“",
+          "你",
+          "来",
+          "北京",
           "的",
-          "一",
-          "天",
-          "。"
+          "目的",
+          "是",
+          "什么",
+          "？",
+          "”"
+        ],
+        [
+          "我",
+          "说",
+          "：",
+          "“",
+          "我",
+          "来",
+          "看",
+          "朋友",
+          "，",
+          "也",
+          "来",
+          "学",
+          "中文",
+          "。",
+          "”",
+          "他",
+          "笑",
+          "了",
+          "，",
+          "说",
+          "：",
+          "“",
+          "欢迎",
+          "！",
+          "”"
         ]
       ],
       "translations": [
-        "This morning I got a notice from the company.",
-        "It said: our phone is selling really well — people all over the country are buying it.",
-        "So next month everyone gets a bit more money.",
-        "I was really happy inside. I called Mum, and she was happy too.",
-        "In the evening everyone from the company went out to eat together. Everyone said it was the best day."
+        "Last week I arrived at Beijing's international airport.",
+        "The airport is huge, and very busy. I'd been on the plane for ten hours and was a bit tired.",
+        "I pushed my things along and walked for ages before I got out.",
+        "Someone who worked there asked me: “What's the purpose of your visit to Beijing?”",
+        "I said: “I'm visiting friends and learning Chinese.” He smiled and said: “Welcome!”"
       ],
-      "names": [],
+      "names": [
+        "北京"
+      ],
       "new_words": [
-        "通知",
-        "全国",
-        "心里"
+        "国际",
+        "推",
+        "目的"
       ],
       "glossary": [
         {
-          "word": "通知",
-          "english": "notice; to notify"
+          "word": "北京",
+          "english": "Beijing"
         },
         {
-          "word": "全国",
-          "english": "the whole country"
+          "word": "国际",
+          "english": "international"
         },
         {
-          "word": "心里",
-          "english": "in one's heart; inside"
+          "word": "推",
+          "english": "to push"
+        },
+        {
+          "word": "目的",
+          "english": "purpose"
         }
       ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-18-m1",
+      "id": "2026-12-19-m1",
       "level": 2,
-      "title": "Borrowing a pen",
-      "role": "同学",
-      "goal": "You've forgotten your pen before class. Ask a classmate to lend you one.",
+      "title": "A weekend phone call",
+      "role": "朋友",
+      "goal": "A friend phones to make weekend plans.",
       "new_words": [
         {
-          "word": "笔",
-          "english": "pen"
+          "word": "喂",
+          "english": "hello? (on the phone)"
         },
         {
-          "word": "节",
-          "english": "(measure word for lessons)"
+          "word": "周末",
+          "english": "weekend"
+        },
+        {
+          "word": "听说",
+          "english": "to hear (that)"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你在找什么？",
-          "partner_en": "What are you looking for?",
-          "prompt_en": "Say your pen — you didn't bring it.",
+          "partner_zh": "喂，是我！",
+          "partner_en": "Hello, it's me!",
+          "prompt_en": "Answer the phone: hello, what's up?",
           "answers_zh": [
-            "我的笔，我没带。",
-            "我忘了带笔。"
+            "喂，你好！有什么事？",
+            "喂！怎么了？"
           ],
           "answers_en": [
-            "My pen — I didn't bring it.",
-            "I forgot my pen."
+            "Hello! What's up?",
+            "Hello! What is it?"
           ]
         },
         {
-          "partner_zh": "我有两支，给你一支。",
-          "partner_en": "I've got two — have one.",
-          "prompt_en": "Thank them.",
+          "partner_zh": "这个周末你有时间吗？",
+          "partner_en": "Are you free this weekend?",
+          "prompt_en": "Say yes, on Sunday.",
           "answers_zh": [
-            "太好了，谢谢你！",
-            "谢谢！"
+            "有，星期天有时间。",
+            "星期天可以。"
           ],
           "answers_en": [
-            "Brilliant, thank you!",
-            "Thanks!"
+            "Yes, I'm free on Sunday.",
+            "Sunday works."
           ]
         },
         {
-          "partner_zh": "下一节是什么课？",
-          "partner_en": "What's the next lesson?",
-          "prompt_en": "Say Chinese.",
+          "partner_zh": "我听说有一个新电影很好看。",
+          "partner_en": "I heard there's a great new film.",
+          "prompt_en": "Say you heard that too — let's go.",
           "answers_zh": [
-            "中文课。",
-            "下一节是中文。"
+            "我也听说了，我们去看吧！",
+            "我也听说了，一起去吧。"
           ],
           "answers_en": [
-            "Chinese.",
-            "Next lesson's Chinese."
+            "I heard that too — let's go!",
+            "Me too — let's go together."
           ]
         },
         {
-          "partner_zh": "那这节课以后，你再还我吧。",
-          "partner_en": "Then give it back after this lesson.",
-          "prompt_en": "Say no problem.",
+          "partner_zh": "好，星期天下午两点，电影院门口。",
+          "partner_en": "Great — Sunday, two o'clock, outside the cinema.",
+          "prompt_en": "Say OK, see you then.",
           "answers_zh": [
-            "没问题！",
-            "好的，下课给你。"
+            "好，星期天见！",
+            "没问题，到时候见。"
           ],
           "answers_en": [
-            "No problem!",
-            "Sure, I'll give it back after class."
+            "OK, see you Sunday!",
+            "No problem, see you then."
           ]
         }
       ],
-      "closing_zh": "好，上课了！",
-      "closing_en": "OK, class is starting!"
+      "closing_zh": "拜拜！",
+      "closing_en": "Bye!"
     },
     {
-      "id": "2026-12-18-m2",
+      "id": "2026-12-19-m2",
       "level": 2,
-      "title": "My leg hurts",
-      "role": "医生",
-      "goal": "Your leg hurts after football. See the doctor.",
+      "title": "Less oil, please",
+      "role": "服务员",
+      "goal": "Order a dish and ask the waiter to make it with less oil.",
       "new_words": [
         {
-          "word": "腿",
-          "english": "leg"
+          "word": "油",
+          "english": "oil"
         },
         {
           "word": "习惯",
-          "english": "habit; to be used to"
-        },
-        {
-          "word": "留下",
-          "english": "to stay"
+          "english": "to be used to"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你好，哪儿不舒服？",
-          "partner_en": "Hello, what's the problem?",
-          "prompt_en": "Say your leg hurts.",
+          "partner_zh": "你好，要吃什么？",
+          "partner_en": "Hello, what would you like?",
+          "prompt_en": "Ask what's good here.",
           "answers_zh": [
-            "我的腿很疼。",
-            "医生，我腿疼。"
+            "这里什么菜好吃？",
+            "有什么好吃的？"
           ],
           "answers_en": [
-            "My leg really hurts.",
-            "Doctor, my leg hurts."
+            "What's good here?",
+            "What do you recommend?"
           ]
         },
         {
-          "partner_zh": "怎么弄的？",
-          "partner_en": "How did it happen?",
-          "prompt_en": "Say you were playing football yesterday.",
+          "partner_zh": "这个鱼大家都喜欢。",
+          "partner_en": "Everyone loves this fish.",
+          "prompt_en": "Say OK, but ask for less oil.",
           "answers_zh": [
-            "昨天打球的时候。",
-            "我昨天打球了。"
+            "好，可以少放一点儿油吗？",
+            "要一个，油少一点儿。"
           ],
           "answers_en": [
-            "Playing football yesterday.",
-            "I played football yesterday."
+            "OK — could you use a bit less oil?",
+            "One please, with less oil."
           ]
         },
         {
-          "partner_zh": "你打球以前跑一跑吗？",
-          "partner_en": "Do you warm up before playing?",
-          "prompt_en": "Say no, you don't have that habit.",
+          "partner_zh": "可以。你不喜欢油吗？",
+          "partner_en": "Sure. Don't you like oil?",
+          "prompt_en": "Say you're not used to a lot of oil.",
           "answers_zh": [
-            "没有，我没有这个习惯。",
-            "不跑，我不习惯。"
+            "我不习惯吃太多油。",
+            "太多油我不习惯。"
           ],
           "answers_en": [
-            "No, I'm not in the habit.",
-            "No, I don't usually."
+            "I'm not used to eating much oil.",
+            "I'm not used to a lot of oil."
           ]
         },
         {
-          "partner_zh": "以后要跑一跑。今天你留下来，我们再检查一下。",
-          "partner_en": "You should from now on. Stay here today and we'll check it again.",
-          "prompt_en": "Say OK, thank you.",
+          "partner_zh": "没问题，马上就好。",
+          "partner_en": "No problem, it'll be right up.",
+          "prompt_en": "Thank them.",
           "answers_zh": [
-            "好的，谢谢医生。",
-            "知道了，谢谢。"
+            "谢谢！",
+            "好的，谢谢你。"
           ],
           "answers_en": [
-            "OK, thank you, doctor.",
-            "Got it, thanks."
+            "Thanks!",
+            "OK, thank you."
           ]
         }
       ],
-      "closing_zh": "好好休息！",
-      "closing_en": "Rest well!"
+      "closing_zh": "不客气！",
+      "closing_en": "You're welcome!"
     }
   ]
 }
