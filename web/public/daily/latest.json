@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "level": 2,
   "plan": {
-    "focus_en": "一…就… (as soon as… then…): 鸡一看到我，就跑过来了.",
+    "focus_en": "Verb + 遍 (all over): 我找遍了所有的店 (I searched every shop).",
     "items": [
       {
         "kind": "cards",
@@ -14,329 +14,322 @@
       },
       {
         "kind": "story",
-        "title_en": "Read and read aloud: 爷爷的鸡",
-        "ref": "2026-12-20-s2"
+        "title_en": "Read and read aloud: 不普通的衣服",
+        "ref": "2026-12-21-s1"
       },
       {
         "kind": "mission",
-        "title_en": "Guided mission: a boat trip",
-        "ref": "2026-12-20-m1"
+        "title_en": "Guided mission: planning a trip",
+        "ref": "2026-12-21-m2"
       }
     ]
   },
   "stories": [
     {
-      "id": "2026-12-20-s1",
+      "id": "2026-12-21-s1",
       "level": 2,
-      "topic": "football",
-      "title_zh": "下雨的周末",
-      "title_en": "A rainy weekend",
+      "topic": "archive fashion",
+      "title_zh": "不普通的衣服",
+      "title_en": "Not your ordinary jacket",
       "paragraphs": [
         [
-          "这",
-          "个",
           "周末",
-          "，",
-          "我们",
-          "队",
-          "和",
-          "别的",
-          "学校",
-          "打球",
-          "。"
-        ],
-        [
-          "那",
-          "天",
-          "下",
-          "大",
-          "雨",
-          "，",
-          "大家",
-          "的",
-          "心情",
-          "都",
-          "不",
-          "好",
-          "。"
-        ],
-        [
-          "第一",
-          "个",
-          "小时",
-          "，",
-          "我们",
-          "一直",
-          "没有",
-          "进",
-          "球",
-          "。"
-        ],
-        [
-          "可是",
-          "我们",
-          "没有",
-          "停",
-          "，",
-          "接着",
-          "打",
-          "。",
-          "最后",
-          "十",
-          "分钟",
-          "，",
-          "我",
-          "进",
-          "了",
-          "一",
-          "个",
-          "球",
-          "！"
-        ],
-        [
-          "大家",
-          "的",
-          "心情",
-          "马上",
-          "好",
-          "了",
-          "。",
-          "我们",
-          "一起",
-          "在",
-          "雨",
-          "里",
-          "跑",
-          "，",
-          "都",
-          "笑",
-          "了",
-          "。"
-        ]
-      ],
-      "translations": [
-        "This weekend our team played another school.",
-        "It poured with rain that day, and everyone was in a bad mood.",
-        "For the first hour we just couldn't score.",
-        "But we didn't stop — we kept playing. In the last ten minutes, I scored!",
-        "Everyone cheered up straight away. We ran around in the rain together, laughing."
-      ],
-      "names": [],
-      "new_words": [
-        "周末",
-        "心情",
-        "接着"
-      ],
-      "glossary": [
-        {
-          "word": "周末",
-          "english": "weekend"
-        },
-        {
-          "word": "心情",
-          "english": "mood"
-        },
-        {
-          "word": "接着",
-          "english": "to carry on; next"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-s2",
-      "level": 2,
-      "topic": "daily life",
-      "title_zh": "爷爷的鸡",
-      "title_en": "Grandpa's chickens",
-      "paragraphs": [
-        [
-          "我",
-          "爷爷",
-          "住",
-          "在",
-          "山",
-          "里",
-          "，",
-          "他",
-          "养",
-          "了",
-          "很",
-          "多",
-          "鸡",
-          "。"
-        ],
-        [
-          "早上",
-          "，",
-          "他",
-          "很",
-          "早",
-          "就",
-          "起床",
-          "，",
-          "给",
-          "鸡",
-          "吃",
-          "东西",
-          "。",
-          "他",
-          "说",
-          "，",
-          "这样",
-          "的",
-          "鸡蛋",
-          "最",
-          "好吃",
-          "。"
-        ],
-        [
-          "上",
-          "个",
-          "星期",
           "，",
           "我",
           "去",
-          "看",
-          "爷爷",
-          "。",
-          "鸡",
-          "一",
-          "看到",
-          "我",
-          "，",
-          "就",
-          "跑",
-          "过来",
-          "了",
+          "老",
+          "街",
+          "上",
+          "找",
+          "衣服",
           "。"
         ],
         [
           "我",
-          "实在",
-          "太",
-          "怕",
+          "找",
+          "遍",
           "了",
+          "所有",
+          "的",
+          "店",
           "，",
-          "马上",
-          "跑",
-          "进",
-          "了",
-          "房间",
-          "。"
-        ],
-        [
-          "爷爷",
-          "笑",
-          "着",
-          "说",
-          "：",
-          "“",
-          "它们",
+          "可是",
+          "都",
+          "是",
           "很",
-          "喜欢",
-          "你",
-          "！",
-          "”",
-          "我",
+          "普通",
+          "的",
+          "衣服",
+          "。"
+        ],
+        [
+          "最后",
+          "，",
           "在",
-          "房间",
+          "一",
+          "个",
+          "小",
+          "店",
           "里",
           "，",
-          "也",
-          "笑",
+          "我",
+          "看到",
           "了",
+          "一",
+          "件",
+          "红",
+          "的",
+          "老",
+          "衣服",
+          "。"
+        ],
+        [
+          "它",
+          "实在",
+          "太",
+          "好看",
+          "了",
+          "！",
+          "我",
+          "马上",
+          "买",
+          "了",
+          "。",
+          "它",
+          "也",
+          "不",
+          "贵",
+          "，",
+          "只",
+          "要",
+          "两百",
+          "块",
+          "。"
+        ],
+        [
+          "回家",
+          "以后",
+          "，",
+          "我",
+          "的",
+          "心情",
+          "十分",
+          "好",
+          "。",
+          "我",
+          "想",
+          "明天",
+          "就",
+          "穿",
+          "它",
           "。"
         ]
       ],
       "translations": [
-        "My grandpa lives in the mountains, and he keeps lots of chickens.",
-        "He gets up really early in the morning to feed them. He says their eggs are the tastiest.",
-        "Last week I went to see Grandpa. As soon as the chickens saw me, they came running over.",
-        "I was so scared I ran straight into the house.",
-        "Grandpa laughed and said: “They really like you!” Inside, I laughed too."
+        "At the weekend I went to the old street looking for clothes.",
+        "I searched every shop, but it was all very ordinary stuff.",
+        "In the end, in a little shop, I saw an old red jacket.",
+        "It was just too good! I bought it straight away. And it wasn't expensive — only two hundred kuai.",
+        "When I got home I was in a brilliant mood. I want to wear it tomorrow."
       ],
       "names": [],
       "new_words": [
-        "养",
-        "鸡",
+        "遍",
+        "普通",
         "实在"
       ],
       "glossary": [
         {
-          "word": "养",
-          "english": "to keep (animals)"
+          "word": "遍",
+          "english": "all over"
         },
         {
-          "word": "鸡",
-          "english": "chicken"
+          "word": "普通",
+          "english": "ordinary"
         },
         {
           "word": "实在",
           "english": "really; truly"
         }
       ]
+    },
+    {
+      "id": "2026-12-21-s2",
+      "level": 2,
+      "topic": "business & finance",
+      "title_zh": "明年的打算",
+      "title_en": "Next year's plans",
+      "paragraphs": [
+        [
+          "今天",
+          "，",
+          "公司",
+          "的",
+          "人",
+          "一起",
+          "开会",
+          "，",
+          "讨论",
+          "明年",
+          "的",
+          "打算",
+          "。"
+        ],
+        [
+          "一",
+          "个",
+          "人",
+          "说",
+          "：",
+          "“",
+          "咱们",
+          "应该",
+          "在",
+          "网上",
+          "卖",
+          "东西",
+          "。",
+          "”"
+        ],
+        [
+          "还",
+          "有",
+          "一",
+          "个",
+          "人",
+          "说",
+          "：",
+          "“",
+          "重点",
+          "是",
+          "让",
+          "更",
+          "多",
+          "人",
+          "知道",
+          "我们",
+          "。",
+          "”"
+        ],
+        [
+          "大家",
+          "都",
+          "说",
+          "了",
+          "自己",
+          "的",
+          "意见",
+          "，",
+          "讨论",
+          "了",
+          "两",
+          "个",
+          "小时",
+          "。"
+        ],
+        [
+          "最后",
+          "，",
+          "大家",
+          "都",
+          "说",
+          "：",
+          "“",
+          "好",
+          "，",
+          "就",
+          "这样",
+          "做",
+          "！",
+          "”",
+          "我",
+          "很",
+          "高兴",
+          "，",
+          "明年",
+          "一定",
+          "会",
+          "更",
+          "好",
+          "。"
+        ]
+      ],
+      "translations": [
+        "Today everyone at the company had a meeting to discuss next year's plans.",
+        "One person said: “We should sell online.”",
+        "Another said: “The key thing is getting more people to know about us.”",
+        "Everyone gave their opinion, and we talked for two hours.",
+        "In the end everyone said: “Right, let's do it!” I'm really happy — next year is going to be even better."
+      ],
+      "names": [],
+      "new_words": [
+        "打算",
+        "咱们",
+        "重点"
+      ],
+      "glossary": [
+        {
+          "word": "打算",
+          "english": "plan"
+        },
+        {
+          "word": "咱们",
+          "english": "we; us (including you)"
+        },
+        {
+          "word": "重点",
+          "english": "key point"
+        }
+      ]
     }
   ],
   "missions": [
     {
-      "id": "2026-12-20-m1",
+      "id": "2026-12-21-m1",
       "level": 2,
-      "title": "A boat trip",
-      "role": "卖票的",
-      "goal": "Buy tickets for a boat trip on the river.",
+      "title": "A bottle of water",
+      "role": "卖东西的",
+      "goal": "Buy water at a little shop on a hot day.",
       "new_words": [
         {
-          "word": "船",
-          "english": "boat"
+          "word": "瓶",
+          "english": "bottle"
         },
         {
-          "word": "接着",
-          "english": "next; then"
+          "word": "小心",
+          "english": "to be careful"
         }
       ],
       "steps": [
         {
-          "partner_zh": "你好，坐船吗？",
-          "partner_en": "Hi, taking the boat?",
-          "prompt_en": "Say yes, two tickets.",
+          "partner_zh": "你好，要什么？",
+          "partner_en": "Hi, what would you like?",
+          "prompt_en": "Say two bottles of water.",
           "answers_zh": [
-            "对，两张票。",
-            "坐，要两张票。"
+            "两瓶水。",
+            "我要两瓶水。"
           ],
           "answers_en": [
-            "Yes, two tickets.",
-            "Yes, two please."
+            "Two bottles of water.",
+            "Two bottles of water, please."
           ]
         },
         {
-          "partner_zh": "这条船已经满了，你们坐接着的那条吧。",
-          "partner_en": "This boat's full — take the next one.",
-          "prompt_en": "Ask what time the next one leaves.",
+          "partner_zh": "要冷的吗？",
+          "partner_en": "Cold ones?",
+          "prompt_en": "Say yes, cold please.",
           "answers_zh": [
-            "下一条几点开？",
-            "接着的船几点走？"
+            "要冷的。",
+            "对，冷的，谢谢。"
           ],
           "answers_en": [
-            "What time does the next one leave?",
-            "When does the next boat go?"
+            "Cold, please.",
+            "Yes, cold ones, thanks."
           ]
         },
         {
-          "partner_zh": "二十分钟以后。",
-          "partner_en": "In twenty minutes.",
-          "prompt_en": "Say OK, and ask how much.",
-          "answers_zh": [
-            "好，多少钱？",
-            "可以。一共多少钱？"
-          ],
-          "answers_en": [
-            "OK, how much?",
-            "Fine. How much altogether?"
-          ]
-        },
-        {
-          "partner_zh": "一个人五十，两个人一百。",
-          "partner_en": "Fifty each, a hundred for two.",
+          "partner_zh": "一共六块。",
+          "partner_en": "Six kuai altogether.",
           "prompt_en": "Say here you go.",
           "answers_zh": [
             "给你。",
@@ -346,87 +339,100 @@
             "Here you go.",
             "OK, here's the money."
           ]
+        },
+        {
+          "partner_zh": "小心，地上有水。",
+          "partner_en": "Careful, there's water on the floor.",
+          "prompt_en": "Thank them.",
+          "answers_zh": [
+            "好的，谢谢！",
+            "谢谢你！"
+          ],
+          "answers_en": [
+            "OK, thanks!",
+            "Thank you!"
+          ]
         }
       ],
-      "closing_zh": "好，在那边等船吧。",
-      "closing_en": "Right — wait for the boat over there."
+      "closing_zh": "不客气，慢走！",
+      "closing_en": "You're welcome — take care!"
     },
     {
-      "id": "2026-12-20-m2",
+      "id": "2026-12-21-m2",
       "level": 2,
-      "title": "Science class",
-      "role": "老师",
-      "goal": "Your teacher asks a question in science class. Answer and ask a follow-up.",
+      "title": "Planning a trip",
+      "role": "朋友",
+      "goal": "Plan a holiday trip with a friend.",
       "new_words": [
         {
-          "word": "科学",
-          "english": "science"
+          "word": "打算",
+          "english": "to plan"
         },
         {
-          "word": "流",
-          "english": "to flow"
+          "word": "咱们",
+          "english": "we (including you)"
         },
         {
-          "word": "实在",
-          "english": "really"
+          "word": "普通",
+          "english": "ordinary"
         }
       ],
       "steps": [
         {
-          "partner_zh": "今天的科学课，我们讲水。",
-          "partner_en": "In today's science class, we're talking about water.",
-          "prompt_en": "Say great, you like science.",
+          "partner_zh": "放假你打算做什么？",
+          "partner_en": "What are you planning for the holidays?",
+          "prompt_en": "Say you want to go somewhere — suggest going together.",
           "answers_zh": [
-            "太好了，我喜欢科学。",
-            "好，我很喜欢科学课。"
+            "我想去玩。咱们一起去吧？",
+            "咱们一起去旅行，怎么样？"
           ],
           "answers_en": [
-            "Great, I like science.",
-            "Good — I really like science class."
+            "I want to go somewhere. Shall we go together?",
+            "How about we travel together?"
           ]
         },
         {
-          "partner_zh": "河里的水往哪儿流？",
-          "partner_en": "Which way does river water flow?",
-          "prompt_en": "Say it flows to the sea.",
+          "partner_zh": "好啊！去哪儿？",
+          "partner_en": "Great! Where?",
+          "prompt_en": "Say the sea.",
           "answers_zh": [
-            "往海里流。",
-            "流到海里。"
+            "咱们去海边吧。",
+            "去海边！"
           ],
           "answers_en": [
-            "Into the sea.",
-            "It flows to the sea."
+            "Let's go to the seaside.",
+            "The seaside!"
           ]
         },
         {
-          "partner_zh": "对！你说得很好。",
-          "partner_en": "Right! Well said.",
-          "prompt_en": "Ask why the sea is salty — say you really don't understand.",
+          "partner_zh": "住哪儿？",
+          "partner_en": "Where shall we stay?",
+          "prompt_en": "Say an ordinary hotel is fine — cheaper.",
           "answers_zh": [
-            "老师，我实在不明白，海水为什么不能喝？",
-            "为什么海水不能喝？我实在不懂。"
+            "普通的酒店就可以，钱少一点儿。",
+            "住普通的就好，省钱。"
           ],
           "answers_en": [
-            "Teacher, I really don't get it — why can't you drink seawater?",
-            "Why can't you drink seawater? I really don't understand."
+            "An ordinary hotel is fine — cheaper.",
+            "Somewhere ordinary — saves money."
           ]
         },
         {
-          "partner_zh": "好问题！我们明天讲。",
-          "partner_en": "Good question! We'll cover that tomorrow.",
-          "prompt_en": "Say OK, thank you.",
+          "partner_zh": "好，我在网上看看。",
+          "partner_en": "OK, I'll look online.",
+          "prompt_en": "Say great, send it to you.",
           "answers_zh": [
-            "好的，谢谢老师！",
-            "太好了，谢谢！"
+            "好，发给我看看。",
+            "太好了，找到了告诉我。"
           ],
           "answers_en": [
-            "OK, thank you!",
-            "Great, thanks!"
+            "Great, send it to me.",
+            "Brilliant — tell me when you find one."
           ]
         }
       ],
-      "closing_zh": "不客气。",
-      "closing_en": "You're welcome."
+      "closing_zh": "没问题！",
+      "closing_en": "No problem!"
     }
   ]
 }
